@@ -551,6 +551,8 @@ same reference in BibTeX and APA.
 ## Related
 
 - [tgden.com](https://tgden.com/en?utm_source=github&utm_medium=referral&utm_campaign=demand-index) — search across 1.8M+ Telegram channels, 448k+ group chats and 228k+ bots
+- [telegram-market-prices](https://github.com/JustJuice55/telegram-market-prices) — daily median prices for rentals, real estate, vehicles and services from public Telegram chats across 6 countries
+- [tgden Open Datasets Hub](https://tgden.com/en/datasets?utm_source=github&utm_medium=referral&utm_campaign=demand-index) — downloadable CSV/JSON feeds, live price cards, and citation info
 - [tgden-api](https://github.com/JustJuice55/tgden-api) — free REST API and MCP server for the same catalog
 - [telegram-link-checker](https://github.com/JustJuice55/telegram-link-checker) — check that public Telegram links still lead to a live chat
 
