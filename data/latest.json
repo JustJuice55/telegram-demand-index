@@ -1,65 +1,70 @@
 {
- "computedAt": "2026-12-10T17:54:04.552324+00:00",
+ "computedAt": "2026-12-11T14:24:04.094446+00:00",
  "windowDays": 7,
  "methodologyVersion": "2.1-coverage-normalized",
  "observation": {
   "methodologyVersion": "2.1-coverage-normalized",
   "normalization": "coverage_adjusted",
   "current7d": {
-   "windowStart": "2026-12-03T17:24:05.534964+00:00",
-   "windowEnd": "2026-12-10T17:24:05.534964+00:00",
-   "messagesObserved": 592118,
-   "messagesLabeled": 160003,
-   "coveragePct": 27.0
+   "windowStart": "2026-12-04T14:24:04.094446+00:00",
+   "windowEnd": "2026-12-11T14:24:04.094446+00:00",
+   "messagesObserved": 601081,
+   "messagesLabeled": 150886,
+   "coveragePct": 25.1
   },
   "prev7d": {
-   "windowStart": "2026-11-26T17:24:05.534964+00:00",
-   "windowEnd": "2026-12-03T17:24:05.534964+00:00",
-   "messagesObserved": 544920,
-   "messagesLabeled": 183997,
-   "coveragePct": 33.8
+   "windowStart": "2026-11-27T14:24:04.094446+00:00",
+   "windowEnd": "2026-12-04T14:24:04.094446+00:00",
+   "messagesObserved": 568098,
+   "messagesLabeled": 183761,
+   "coveragePct": 32.3
   },
-  "normalizationFactor": 0.8696
+  "normalizationFactor": 0.8211
  },
  "method": "classified demand passing the lead acceptance gate; week-over-week dynamics normalized by observation coverage; deduplicated within country × niche × 30-day window",
  "items": [
   {
    "country": "ru",
    "niche": "services",
-   "requests7d": 15264,
-   "requestsPrev7d": 18337,
-   "requestsPrev7dNormalized": 15946,
-   "changePct": -4.3,
-   "requests30d": 60855,
-   "chats": 8665,
+   "requests7d": 14488,
+   "requestsPrev7d": 18185,
+   "requestsPrev7dNormalized": 14932,
+   "changePct": -3.0,
+   "requests30d": 62120,
+   "chats": 8845,
    "topChats": [
     {
      "username": "boevayaclassica_baraholka",
      "title": "boevayaclassica_baraholka",
-     "requests30d": 1916
+     "requests30d": 1969
     },
     {
      "username": "drift_ekb",
      "title": "drift_ekb",
-     "requests30d": 920
+     "requests30d": 919
     },
     {
      "username": "tun_ing",
      "title": "tun_ing",
-     "requests30d": 605
+     "requests30d": 616
     }
    ]
   },
   {
    "country": "ru",
    "niche": "goods",
-   "requests7d": 12756,
-   "requestsPrev7d": 13760,
-   "requestsPrev7dNormalized": 11966,
-   "changePct": 6.6,
-   "requests30d": 49827,
-   "chats": 4577,
+   "requests7d": 12010,
+   "requestsPrev7d": 13908,
+   "requestsPrev7dNormalized": 11420,
+   "changePct": 5.2,
+   "requests30d": 50742,
+   "chats": 4649,
    "topChats": [
+    {
+     "username": "gorbushka_digital",
+     "title": "gorbushka_digital",
+     "requests30d": 1240
+    },
     {
      "username": "arzmarket_vice",
      "title": "arzmarket_vice",
@@ -68,56 +73,51 @@
     {
      "username": "gorbushka_chat2",
      "title": "gorbushka_chat2",
-     "requests30d": 1097
-    },
-    {
-     "username": "gorbushka_digital",
-     "title": "gorbushka_digital",
-     "requests30d": 1085
+     "requests30d": 1092
     }
    ]
   },
   {
    "country": "uz",
    "niche": "services",
-   "requests7d": 7577,
-   "requestsPrev7d": 6923,
-   "requestsPrev7dNormalized": 6020,
-   "changePct": 25.9,
-   "requests30d": 24290,
-   "chats": 1882,
+   "requests7d": 6991,
+   "requestsPrev7d": 7360,
+   "requestsPrev7dNormalized": 6043,
+   "changePct": 15.7,
+   "requests30d": 24919,
+   "chats": 1927,
    "topChats": [
     {
      "username": "kukdalasity",
      "title": "kukdalasity",
-     "requests30d": 1089
+     "requests30d": 1151
     },
     {
      "username": "toshkentangren",
      "title": "toshkentangren",
-     "requests30d": 885
+     "requests30d": 910
     },
     {
      "username": "taxi_marhmat",
      "title": "taxi_marhmat",
-     "requests30d": 630
+     "requests30d": 648
     }
    ]
   },
   {
    "country": "uz",
    "niche": "freight",
-   "requests7d": 5967,
-   "requestsPrev7d": 5096,
-   "requestsPrev7dNormalized": 4431,
-   "changePct": 34.7,
-   "requests30d": 23471,
-   "chats": 481,
+   "requests7d": 5790,
+   "requestsPrev7d": 5172,
+   "requestsPrev7dNormalized": 4247,
+   "changePct": 36.3,
+   "requests30d": 24050,
+   "chats": 491,
    "topChats": [
     {
      "username": "yuk_markazi_gruupa",
      "title": "yuk_markazi_gruupa",
-     "requests30d": 8120
+     "requests30d": 8116
     },
     {
      "username": "yuk_markazi_yuk_yukla",
@@ -134,44 +134,44 @@
   {
    "country": "ru",
    "niche": "jobs",
-   "requests7d": 4942,
-   "requestsPrev7d": 6689,
-   "requestsPrev7dNormalized": 5817,
-   "changePct": -15.0,
-   "requests30d": 22544,
-   "chats": 4545,
+   "requests7d": 4613,
+   "requestsPrev7d": 6661,
+   "requestsPrev7dNormalized": 5469,
+   "changePct": -15.7,
+   "requests30d": 23033,
+   "chats": 4652,
    "topChats": [
     {
      "username": "tayanch_moskvaishlar",
      "title": "tayanch_moskvaishlar",
-     "requests30d": 651
+     "requests30d": 683
     },
     {
      "username": "maskivada_ish",
      "title": "maskivada_ish",
-     "requests30d": 579
+     "requests30d": 611
     },
     {
      "username": "dennochiw",
      "title": "dennochiw",
-     "requests30d": 488
+     "requests30d": 487
     }
    ]
   },
   {
    "country": "uz",
    "niche": "goods",
-   "requests7d": 4503,
-   "requestsPrev7d": 4456,
-   "requestsPrev7dNormalized": 3875,
-   "changePct": 16.2,
-   "requests30d": 14552,
-   "chats": 1613,
+   "requests7d": 4153,
+   "requestsPrev7d": 4623,
+   "requestsPrev7dNormalized": 3796,
+   "changePct": 9.4,
+   "requests30d": 14844,
+   "chats": 1644,
    "topChats": [
     {
      "username": "onlayn_kutubxona_pdfo",
      "title": "onlayn_kutubxona_pdfo",
-     "requests30d": 1107
+     "requests30d": 1218
     },
     {
      "username": "bizbop_chat",
@@ -181,29 +181,56 @@
     {
      "username": "zamzampharm_uz",
      "title": "zamzampharm_uz",
-     "requests30d": 312
+     "requests30d": 316
+    }
+   ]
+  },
+  {
+   "country": "sg",
+   "niche": "services",
+   "requests7d": 4145,
+   "requestsPrev7d": 3634,
+   "requestsPrev7dNormalized": 2984,
+   "changePct": 38.9,
+   "requests30d": 14024,
+   "chats": 42,
+   "topChats": [
+    {
+     "username": "sgphitch",
+     "title": "sgphitch",
+     "requests30d": 5075
+    },
+    {
+     "username": "hitchsg",
+     "title": "hitchsg",
+     "requests30d": 2567
+    },
+    {
+     "username": "sghitch",
+     "title": "sghitch",
+     "requests30d": 1940
     }
    ]
   },
   {
    "country": "ua",
    "niche": "services",
-   "requests7d": 4154,
-   "requestsPrev7d": 4803,
-   "requestsPrev7dNormalized": 4177,
-   "changePct": -0.6,
-   "requests30d": 16922,
-   "chats": 1340,
+   "requests7d": 3788,
+   "requestsPrev7d": 4831,
+   "requestsPrev7dNormalized": 3967,
+   "changePct": -4.5,
+   "requests30d": 17099,
+   "chats": 1360,
    "topChats": [
     {
      "username": "search_buy",
      "title": "search_buy",
-     "requests30d": 1246
+     "requests30d": 1284
     },
     {
      "username": "izmail_golovnui",
      "title": "izmail_golovnui",
-     "requests30d": 423
+     "requests30d": 431
     },
     {
      "username": "blablacarnikopol",
@@ -213,46 +240,19 @@
    ]
   },
   {
-   "country": "sg",
-   "niche": "services",
-   "requests7d": 4124,
-   "requestsPrev7d": 3685,
-   "requestsPrev7dNormalized": 3204,
-   "changePct": 28.7,
-   "requests30d": 13613,
-   "chats": 42,
-   "topChats": [
-    {
-     "username": "sgphitch",
-     "title": "sgphitch",
-     "requests30d": 4963
-    },
-    {
-     "username": "hitchsg",
-     "title": "hitchsg",
-     "requests30d": 2482
-    },
-    {
-     "username": "sghitch",
-     "title": "sghitch",
-     "requests30d": 1860
-    }
-   ]
-  },
-  {
    "country": "ua",
    "niche": "goods",
-   "requests7d": 2817,
-   "requestsPrev7d": 2858,
-   "requestsPrev7dNormalized": 2485,
-   "changePct": 13.4,
-   "requests30d": 9944,
-   "chats": 1013,
+   "requests7d": 2545,
+   "requestsPrev7d": 2941,
+   "requestsPrev7dNormalized": 2415,
+   "changePct": 5.4,
+   "requests30d": 10030,
+   "chats": 1017,
    "topChats": [
     {
      "username": "bazar_sto",
      "title": "bazar_sto",
-     "requests30d": 1200
+     "requests30d": 1199
     },
     {
      "username": "grand_rynok",
@@ -262,19 +262,19 @@
     {
      "username": "berdiansk_me",
      "title": "berdiansk_me",
-     "requests30d": 201
+     "requests30d": 212
     }
    ]
   },
   {
    "country": "ru",
    "niche": "real-estate",
-   "requests7d": 2008,
-   "requestsPrev7d": 2493,
-   "requestsPrev7dNormalized": 2168,
-   "changePct": -7.4,
-   "requests30d": 8283,
-   "chats": 1453,
+   "requests7d": 1848,
+   "requestsPrev7d": 2459,
+   "requestsPrev7dNormalized": 2019,
+   "changePct": -8.5,
+   "requests30d": 8373,
+   "chats": 1467,
    "topChats": [
     {
      "username": "grand_rynok",
@@ -296,22 +296,22 @@
   {
    "country": "by",
    "niche": "services",
-   "requests7d": 1563,
-   "requestsPrev7d": 1787,
-   "requestsPrev7dNormalized": 1554,
-   "changePct": 0.6,
-   "requests30d": 6644,
-   "chats": 299,
+   "requests7d": 1482,
+   "requestsPrev7d": 1798,
+   "requestsPrev7dNormalized": 1476,
+   "changePct": 0.4,
+   "requests30d": 6763,
+   "chats": 303,
    "topChats": [
     {
      "username": "granica_bypl",
      "title": "granica_bypl",
-     "requests30d": 922
+     "requests30d": 954
     },
     {
      "username": "automarket",
      "title": "automarket",
-     "requests30d": 555
+     "requests30d": 572
     },
     {
      "username": "granica_belarus_chat",
@@ -323,17 +323,17 @@
   {
    "country": "by",
    "niche": "goods",
-   "requests7d": 1380,
-   "requestsPrev7d": 1435,
-   "requestsPrev7dNormalized": 1248,
-   "changePct": 10.6,
-   "requests30d": 5240,
-   "chats": 183,
+   "requests7d": 1347,
+   "requestsPrev7d": 1472,
+   "requestsPrev7dNormalized": 1209,
+   "changePct": 11.4,
+   "requests30d": 5376,
+   "chats": 189,
    "topChats": [
     {
      "username": "shop_eu",
      "title": "shop_eu",
-     "requests30d": 580
+     "requests30d": 595
     },
     {
      "username": "gomel_vaper",
@@ -343,29 +343,29 @@
     {
      "username": "grodno_vapers",
      "title": "grodno_vapers",
-     "requests30d": 435
+     "requests30d": 434
     }
    ]
   },
   {
    "country": "uz",
    "niche": "real-estate",
-   "requests7d": 1312,
-   "requestsPrev7d": 1999,
-   "requestsPrev7dNormalized": 1738,
-   "changePct": -24.5,
-   "requests30d": 4807,
-   "chats": 474,
+   "requests7d": 1171,
+   "requestsPrev7d": 2000,
+   "requestsPrev7dNormalized": 1642,
+   "changePct": -28.7,
+   "requests30d": 4871,
+   "chats": 479,
    "topChats": [
-    {
-     "username": "kvartira_termiz_kvartir",
-     "title": "kvartira_termiz_kvartir",
-     "requests30d": 409
-    },
     {
      "username": "navoiy_ijarala",
      "title": "navoiy_ijarala",
-     "requests30d": 407
+     "requests30d": 423
+    },
+    {
+     "username": "kvartira_termiz_kvartir",
+     "title": "kvartira_termiz_kvartir",
+     "requests30d": 418
     },
     {
      "username": "orginal_perfu_me",
@@ -377,12 +377,12 @@
   {
    "country": "kg",
    "niche": "services",
-   "requests7d": 1302,
-   "requestsPrev7d": 1485,
-   "requestsPrev7dNormalized": 1291,
-   "changePct": 0.9,
-   "requests30d": 5677,
-   "chats": 142,
+   "requests7d": 1123,
+   "requestsPrev7d": 1514,
+   "requestsPrev7dNormalized": 1243,
+   "changePct": -9.7,
+   "requests30d": 5698,
+   "chats": 144,
    "topChats": [
     {
      "username": "pharmacysearch",
@@ -397,56 +397,29 @@
     {
      "username": "advtusa",
      "title": "advtusa",
-     "requests30d": 282
-    }
-   ]
-  },
-  {
-   "country": "de",
-   "niche": "services",
-   "requests7d": 1088,
-   "requestsPrev7d": 1468,
-   "requestsPrev7dNormalized": 1277,
-   "changePct": -14.8,
-   "requests30d": 5083,
-   "chats": 459,
-   "topChats": [
-    {
-     "username": "germaniyadagi_uzbeklarr",
-     "title": "germaniyadagi_uzbeklarr",
-     "requests30d": 180
-    },
-    {
-     "username": "ukr_augsburg_help",
-     "title": "ukr_augsburg_help",
-     "requests30d": 153
-    },
-    {
-     "username": "perevodchiki_dresden",
-     "title": "perevodchiki_dresden",
-     "requests30d": 132
+     "requests30d": 295
     }
    ]
   },
   {
    "country": "ae",
    "niche": "services",
-   "requests7d": 1059,
-   "requestsPrev7d": 979,
-   "requestsPrev7dNormalized": 851,
-   "changePct": 24.4,
-   "requests30d": 3877,
+   "requests7d": 1000,
+   "requestsPrev7d": 1009,
+   "requestsPrev7dNormalized": 828,
+   "changePct": 20.8,
+   "requests30d": 3960,
    "chats": 222,
    "topChats": [
     {
      "username": "taxi_indubai",
      "title": "taxi_indubai",
-     "requests30d": 1216
+     "requests30d": 1259
     },
     {
      "username": "kazakhindubai",
      "title": "kazakhindubai",
-     "requests30d": 818
+     "requests30d": 832
     },
     {
      "username": "chat_dubai_group",
@@ -456,14 +429,68 @@
    ]
   },
   {
+   "country": "de",
+   "niche": "services",
+   "requests7d": 990,
+   "requestsPrev7d": 1429,
+   "requestsPrev7dNormalized": 1173,
+   "changePct": -15.6,
+   "requests30d": 5115,
+   "chats": 466,
+   "topChats": [
+    {
+     "username": "germaniyadagi_uzbeklarr",
+     "title": "germaniyadagi_uzbeklarr",
+     "requests30d": 180
+    },
+    {
+     "username": "ukr_augsburg_help",
+     "title": "ukr_augsburg_help",
+     "requests30d": 155
+    },
+    {
+     "username": "perevodchiki_dresden",
+     "title": "perevodchiki_dresden",
+     "requests30d": 136
+    }
+   ]
+  },
+  {
+   "country": "vn",
+   "niche": "services",
+   "requests7d": 928,
+   "requestsPrev7d": 1023,
+   "requestsPrev7dNormalized": 840,
+   "changePct": 10.5,
+   "requests30d": 4017,
+   "chats": 249,
+   "topChats": [
+    {
+     "username": "nhatranggirls_ask",
+     "title": "nhatranggirls_ask",
+     "requests30d": 205
+    },
+    {
+     "username": "danang_women",
+     "title": "danang_women",
+     "requests30d": 199
+    },
+    {
+     "username": "parcel_vietnam",
+     "title": "parcel_vietnam",
+     "requests30d": 181
+    }
+   ]
+  },
+  {
    "country": "tr",
    "niche": "services",
-   "requests7d": 968,
-   "requestsPrev7d": 1109,
-   "requestsPrev7dNormalized": 964,
-   "changePct": 0.4,
-   "requests30d": 3966,
-   "chats": 550,
+   "requests7d": 896,
+   "requestsPrev7d": 1131,
+   "requestsPrev7dNormalized": 929,
+   "changePct": -3.6,
+   "requests30d": 4039,
+   "chats": 558,
    "topChats": [
     {
      "username": "ansor_muhojiriyn",
@@ -476,48 +503,75 @@
      "requests30d": 144
     },
     {
-     "username": "russiansinturkey_antalya",
-     "title": "russiansinturkey_antalya",
-     "requests30d": 137
+     "username": "alanyaukraine",
+     "title": "alanyaukraine",
+     "requests30d": 139
     }
    ]
   },
   {
-   "country": "vn",
+   "country": "th",
    "niche": "services",
-   "requests7d": 961,
-   "requestsPrev7d": 1000,
-   "requestsPrev7dNormalized": 870,
-   "changePct": 10.5,
-   "requests30d": 3922,
-   "chats": 248,
+   "requests7d": 825,
+   "requestsPrev7d": 835,
+   "requestsPrev7dNormalized": 686,
+   "changePct": 20.3,
+   "requests30d": 3460,
+   "chats": 366,
    "topChats": [
     {
-     "username": "danang_women",
-     "title": "danang_women",
-     "requests30d": 199
+     "username": "zhenskiy_chat_bangkok",
+     "title": "zhenskiy_chat_bangkok",
+     "requests30d": 149
     },
     {
-     "username": "nhatranggirls_ask",
-     "title": "nhatranggirls_ask",
-     "requests30d": 194
+     "username": "phuketchat_inf",
+     "title": "phuketchat_inf",
+     "requests30d": 133
     },
     {
-     "username": "parcel_vietnam",
-     "title": "parcel_vietnam",
-     "requests30d": 171
+     "username": "pattaiachat_ask",
+     "title": "pattaiachat_ask",
+     "requests30d": 116
+    }
+   ]
+  },
+  {
+   "country": "pl",
+   "niche": "services",
+   "requests7d": 748,
+   "requestsPrev7d": 956,
+   "requestsPrev7dNormalized": 785,
+   "changePct": -4.7,
+   "requests30d": 3311,
+   "chats": 203,
+   "topChats": [
+    {
+     "username": "terespol",
+     "title": "terespol",
+     "requests30d": 1322
+    },
+    {
+     "username": "granica_by_lt_pl",
+     "title": "granica_by_lt_pl",
+     "requests30d": 280
+    },
+    {
+     "username": "belgranica",
+     "title": "belgranica",
+     "requests30d": 222
     }
    ]
   },
   {
    "country": "uz",
    "niche": "jobs",
-   "requests7d": 849,
-   "requestsPrev7d": 1232,
-   "requestsPrev7dNormalized": 1071,
-   "changePct": -20.7,
-   "requests30d": 3989,
-   "chats": 653,
+   "requests7d": 731,
+   "requestsPrev7d": 1227,
+   "requestsPrev7dNormalized": 1007,
+   "changePct": -27.4,
+   "requests30d": 4001,
+   "chats": 660,
    "topChats": [
     {
      "username": "workinrestaurant",
@@ -537,41 +591,14 @@
    ]
   },
   {
-   "country": "th",
-   "niche": "services",
-   "requests7d": 844,
-   "requestsPrev7d": 849,
-   "requestsPrev7dNormalized": 738,
-   "changePct": 14.4,
-   "requests30d": 3377,
-   "chats": 356,
-   "topChats": [
-    {
-     "username": "zhenskiy_chat_bangkok",
-     "title": "zhenskiy_chat_bangkok",
-     "requests30d": 143
-    },
-    {
-     "username": "phuketchat_inf",
-     "title": "phuketchat_inf",
-     "requests30d": 133
-    },
-    {
-     "username": "pattaiachat_ask",
-     "title": "pattaiachat_ask",
-     "requests30d": 111
-    }
-   ]
-  },
-  {
    "country": "ua",
    "niche": "jobs",
-   "requests7d": 776,
-   "requestsPrev7d": 1233,
-   "requestsPrev7dNormalized": 1072,
-   "changePct": -27.6,
-   "requests30d": 4120,
-   "chats": 1008,
+   "requests7d": 712,
+   "requestsPrev7d": 1177,
+   "requestsPrev7dNormalized": 966,
+   "changePct": -26.3,
+   "requests30d": 4173,
+   "chats": 1018,
    "topChats": [
     {
      "username": "v_kharkove7",
@@ -591,68 +618,14 @@
    ]
   },
   {
-   "country": "pl",
-   "niche": "services",
-   "requests7d": 764,
-   "requestsPrev7d": 968,
-   "requestsPrev7dNormalized": 842,
-   "changePct": -9.3,
-   "requests30d": 3227,
-   "chats": 201,
-   "topChats": [
-    {
-     "username": "terespol",
-     "title": "terespol",
-     "requests30d": 1274
-    },
-    {
-     "username": "granica_by_lt_pl",
-     "title": "granica_by_lt_pl",
-     "requests30d": 280
-    },
-    {
-     "username": "belgranica",
-     "title": "belgranica",
-     "requests30d": 212
-    }
-   ]
-  },
-  {
-   "country": "ua",
-   "niche": "real-estate",
-   "requests7d": 711,
-   "requestsPrev7d": 734,
-   "requestsPrev7dNormalized": 638,
-   "changePct": 11.4,
-   "requests30d": 2520,
-   "chats": 427,
-   "topChats": [
-    {
-     "username": "grand_rynok",
-     "title": "grand_rynok",
-     "requests30d": 197
-    },
-    {
-     "username": "berdiansk_me",
-     "title": "berdiansk_me",
-     "requests30d": 176
-    },
-    {
-     "username": "chuguev_life_love",
-     "title": "chuguev_life_love",
-     "requests30d": 95
-    }
-   ]
-  },
-  {
    "country": "ru",
    "niche": "freight",
-   "requests7d": 705,
-   "requestsPrev7d": 862,
-   "requestsPrev7dNormalized": 750,
-   "changePct": -6.0,
-   "requests30d": 3552,
-   "chats": 798,
+   "requests7d": 668,
+   "requestsPrev7d": 843,
+   "requestsPrev7dNormalized": 692,
+   "changePct": -3.5,
+   "requests30d": 3634,
+   "chats": 830,
    "topChats": [
     {
      "username": "rossia1_2",
@@ -672,19 +645,46 @@
    ]
   },
   {
+   "country": "ua",
+   "niche": "real-estate",
+   "requests7d": 636,
+   "requestsPrev7d": 771,
+   "requestsPrev7dNormalized": 633,
+   "changePct": 0.5,
+   "requests30d": 2546,
+   "chats": 428,
+   "topChats": [
+    {
+     "username": "grand_rynok",
+     "title": "grand_rynok",
+     "requests30d": 197
+    },
+    {
+     "username": "berdiansk_me",
+     "title": "berdiansk_me",
+     "requests30d": 178
+    },
+    {
+     "username": "chuguev_life_love",
+     "title": "chuguev_life_love",
+     "requests30d": 95
+    }
+   ]
+  },
+  {
    "country": "tr",
    "niche": "goods",
-   "requests7d": 696,
-   "requestsPrev7d": 817,
-   "requestsPrev7dNormalized": 710,
-   "changePct": -2.0,
-   "requests30d": 2935,
-   "chats": 375,
+   "requests7d": 635,
+   "requestsPrev7d": 866,
+   "requestsPrev7dNormalized": 711,
+   "changePct": -10.7,
+   "requests30d": 2985,
+   "chats": 389,
    "topChats": [
     {
      "username": "sirnak_memur",
      "title": "sirnak_memur",
-     "requests30d": 163
+     "requests30d": 167
     },
     {
      "username": "sigaradenizli",
@@ -701,12 +701,12 @@
   {
    "country": "us",
    "niche": "services",
-   "requests7d": 644,
-   "requestsPrev7d": 664,
-   "requestsPrev7dNormalized": 577,
-   "changePct": 11.6,
-   "requests30d": 2475,
-   "chats": 349,
+   "requests7d": 607,
+   "requestsPrev7d": 700,
+   "requestsPrev7dNormalized": 575,
+   "changePct": 5.6,
+   "requests30d": 2525,
+   "chats": 359,
    "topChats": [
     {
      "username": "fleetmanagers",
@@ -728,17 +728,17 @@
   {
    "country": "id",
    "niche": "services",
-   "requests7d": 608,
-   "requestsPrev7d": 806,
-   "requestsPrev7dNormalized": 701,
-   "changePct": -13.3,
-   "requests30d": 2795,
-   "chats": 187,
+   "requests7d": 560,
+   "requestsPrev7d": 769,
+   "requestsPrev7dNormalized": 631,
+   "changePct": -11.3,
+   "requests30d": 2825,
+   "chats": 190,
    "topChats": [
     {
      "username": "balichat",
      "title": "balichat",
-     "requests30d": 503
+     "requests30d": 521
     },
     {
      "username": "lpmjasaedit",
@@ -748,19 +748,19 @@
     {
      "username": "baliktoletit",
      "title": "baliktoletit",
-     "requests30d": 198
+     "requests30d": 204
     }
    ]
   },
   {
    "country": "kz",
    "niche": "goods",
-   "requests7d": 522,
-   "requestsPrev7d": 505,
-   "requestsPrev7dNormalized": 439,
-   "changePct": 18.9,
-   "requests30d": 1886,
-   "chats": 228,
+   "requests7d": 486,
+   "requestsPrev7d": 528,
+   "requestsPrev7dNormalized": 434,
+   "changePct": 12.0,
+   "requests30d": 1924,
+   "chats": 230,
    "topChats": [
     {
      "username": "prodamukachat",
@@ -782,66 +782,39 @@
   {
    "country": "sa",
    "niche": "services",
-   "requests7d": 504,
-   "requestsPrev7d": 560,
-   "requestsPrev7dNormalized": 487,
-   "changePct": 3.5,
-   "requests30d": 2020,
+   "requests7d": 466,
+   "requestsPrev7d": 575,
+   "requestsPrev7dNormalized": 472,
+   "changePct": -1.3,
+   "requests30d": 2059,
    "chats": 33,
    "topChats": [
     {
      "username": "saudiyaxizmatlar",
      "title": "saudiyaxizmatlar",
-     "requests30d": 995
+     "requests30d": 1029
     },
     {
      "username": "saudiaru",
      "title": "saudiaru",
-     "requests30d": 343
+     "requests30d": 342
     },
     {
      "username": "mekka_medina_hijaz",
      "title": "mekka_medina_hijaz",
-     "requests30d": 168
-    }
-   ]
-  },
-  {
-   "country": "vn",
-   "niche": "goods",
-   "requests7d": 503,
-   "requestsPrev7d": 601,
-   "requestsPrev7dNormalized": 523,
-   "changePct": -3.8,
-   "requests30d": 2189,
-   "chats": 189,
-   "topChats": [
-    {
-     "username": "danang_women",
-     "title": "danang_women",
-     "requests30d": 140
-    },
-    {
-     "username": "sosedi_okeanus",
-     "title": "sosedi_okeanus",
-     "requests30d": 112
-    },
-    {
-     "username": "nhatranggirls_ask",
-     "title": "nhatranggirls_ask",
-     "requests30d": 99
+     "requests30d": 175
     }
    ]
   },
   {
    "country": "kz",
    "niche": "services",
-   "requests7d": 501,
-   "requestsPrev7d": 434,
-   "requestsPrev7dNormalized": 377,
-   "changePct": 32.9,
-   "requests30d": 1700,
-   "chats": 383,
+   "requests7d": 465,
+   "requestsPrev7d": 450,
+   "requestsPrev7dNormalized": 369,
+   "changePct": 26.0,
+   "requests30d": 1729,
+   "chats": 389,
    "topChats": [
     {
      "username": "almatada_ish_rabota",
@@ -863,12 +836,12 @@
   {
    "country": "de",
    "niche": "goods",
-   "requests7d": 494,
-   "requestsPrev7d": 722,
-   "requestsPrev7dNormalized": 628,
-   "changePct": -21.3,
-   "requests30d": 2489,
-   "chats": 292,
+   "requests7d": 451,
+   "requestsPrev7d": 702,
+   "requestsPrev7dNormalized": 576,
+   "changePct": -21.7,
+   "requests30d": 2512,
+   "chats": 296,
    "topChats": [
     {
      "username": "natuerlicheressourcengoe",
@@ -888,14 +861,41 @@
    ]
   },
   {
+   "country": "vn",
+   "niche": "goods",
+   "requests7d": 444,
+   "requestsPrev7d": 611,
+   "requestsPrev7dNormalized": 502,
+   "changePct": -11.6,
+   "requests30d": 2217,
+   "chats": 189,
+   "topChats": [
+    {
+     "username": "danang_women",
+     "title": "danang_women",
+     "requests30d": 140
+    },
+    {
+     "username": "sosedi_okeanus",
+     "title": "sosedi_okeanus",
+     "requests30d": 112
+    },
+    {
+     "username": "nhatranggirls_ask",
+     "title": "nhatranggirls_ask",
+     "requests30d": 101
+    }
+   ]
+  },
+  {
    "country": "kg",
    "niche": "goods",
-   "requests7d": 423,
-   "requestsPrev7d": 533,
-   "requestsPrev7dNormalized": 463,
-   "changePct": -8.6,
-   "requests30d": 2200,
-   "chats": 116,
+   "requests7d": 383,
+   "requestsPrev7d": 512,
+   "requestsPrev7dNormalized": 420,
+   "changePct": -8.8,
+   "requests30d": 2212,
+   "chats": 119,
    "topChats": [
     {
      "username": "pharmacysearch",
@@ -915,41 +915,68 @@
    ]
   },
   {
-   "country": "es",
-   "niche": "services",
-   "requests7d": 371,
-   "requestsPrev7d": 524,
-   "requestsPrev7dNormalized": 456,
-   "changePct": -18.6,
-   "requests30d": 1700,
-   "chats": 160,
+   "country": "id",
+   "niche": "goods",
+   "requests7d": 361,
+   "requestsPrev7d": 434,
+   "requestsPrev7dNormalized": 356,
+   "changePct": 1.4,
+   "requests30d": 1699,
+   "chats": 319,
    "topChats": [
     {
-     "username": "malagacosta",
-     "title": "malagacosta",
-     "requests30d": 106
+     "username": "adoptmeindooooo",
+     "title": "adoptmeindooooo",
+     "requests30d": 219
     },
     {
-     "username": "mamochkialicantespain",
-     "title": "mamochkialicantespain",
-     "requests30d": 92
+     "username": "balichat",
+     "title": "balichat",
+     "requests30d": 167
     },
     {
-     "username": "vecinos_alicante",
-     "title": "vecinos_alicante",
-     "requests30d": 82
+     "username": "marketplaceskyz0",
+     "title": "marketplaceskyz0",
+     "requests30d": 99
+    }
+   ]
+  },
+  {
+   "country": "md",
+   "niche": "goods",
+   "requests7d": 344,
+   "requestsPrev7d": 290,
+   "requestsPrev7dNormalized": 238,
+   "changePct": 44.5,
+   "requests30d": 1221,
+   "chats": 24,
+   "topChats": [
+    {
+     "username": "pmr_com",
+     "title": "pmr_com",
+     "requests30d": 782
+    },
+    {
+     "username": "beltsybaraholka",
+     "title": "beltsybaraholka",
+     "requests30d": 118
+    },
+    {
+     "username": "trademoldova",
+     "title": "trademoldova",
+     "requests30d": 95
     }
    ]
   },
   {
    "country": "tr",
    "niche": "real-estate",
-   "requests7d": 369,
-   "requestsPrev7d": 355,
+   "requests7d": 332,
+   "requestsPrev7d": 376,
    "requestsPrev7dNormalized": 309,
-   "changePct": 19.4,
-   "requests30d": 1393,
-   "chats": 235,
+   "changePct": 7.4,
+   "requests30d": 1409,
+   "chats": 239,
    "topChats": [
     {
      "username": "turkiya_savol",
@@ -969,41 +996,95 @@
    ]
   },
   {
-   "country": "id",
-   "niche": "goods",
-   "requests7d": 367,
-   "requestsPrev7d": 433,
-   "requestsPrev7dNormalized": 377,
-   "changePct": -2.7,
-   "requests30d": 1653,
-   "chats": 308,
+   "country": "es",
+   "niche": "services",
+   "requests7d": 325,
+   "requestsPrev7d": 510,
+   "requestsPrev7dNormalized": 419,
+   "changePct": -22.4,
+   "requests30d": 1708,
+   "chats": 165,
    "topChats": [
     {
-     "username": "adoptmeindooooo",
-     "title": "adoptmeindooooo",
-     "requests30d": 219
+     "username": "malagacosta",
+     "title": "malagacosta",
+     "requests30d": 106
     },
     {
-     "username": "balichat",
-     "title": "balichat",
-     "requests30d": 165
+     "username": "mamochkialicantespain",
+     "title": "mamochkialicantespain",
+     "requests30d": 92
     },
     {
-     "username": "marketplaceskyz0",
-     "title": "marketplaceskyz0",
-     "requests30d": 99
+     "username": "vecinos_alicante",
+     "title": "vecinos_alicante",
+     "requests30d": 82
+    }
+   ]
+  },
+  {
+   "country": "th",
+   "niche": "goods",
+   "requests7d": 323,
+   "requestsPrev7d": 354,
+   "requestsPrev7dNormalized": 291,
+   "changePct": 11.0,
+   "requests30d": 1431,
+   "chats": 213,
+   "topChats": [
+    {
+     "username": "phuket2nd",
+     "title": "phuket2nd",
+     "requests30d": 95
+    },
+    {
+     "username": "pattaiachat_ask",
+     "title": "pattaiachat_ask",
+     "requests30d": 56
+    },
+    {
+     "username": "moms_kids_phuket",
+     "title": "moms_kids_phuket",
+     "requests30d": 52
+    }
+   ]
+  },
+  {
+   "country": "ae",
+   "niche": "real-estate",
+   "requests7d": 321,
+   "requestsPrev7d": 337,
+   "requestsPrev7dNormalized": 277,
+   "changePct": 15.9,
+   "requests30d": 1425,
+   "chats": 151,
+   "topChats": [
+    {
+     "username": "rent_in_dubai",
+     "title": "rent_in_dubai",
+     "requests30d": 239
+    },
+    {
+     "username": "kazakhindubai",
+     "title": "kazakhindubai",
+     "requests30d": 218
+    },
+    {
+     "username": "buyer_request",
+     "title": "BUYER REQUESTS 🇦🇪 DUBAI UAE",
+     "requests30d": 102
     }
    ]
   },
   {
    "country": "in",
    "niche": "services",
-   "requests7d": 346,
-   "requestsPrev7d": 346,
-   "requestsPrev7dNormalized": 301,
-   "changePct": 15.0,
-   "requests30d": 1312,
-   "chats": 212,
+   "requests7d": 307,
+   "requestsPrev7d": 351,
+   "requestsPrev7dNormalized": 288,
+   "changePct": 6.6,
+   "requests30d": 1323,
+   "chats": 215,
    "topChats": [
     {
      "username": "goa_wheels",
@@ -1023,127 +1104,19 @@
    ]
   },
   {
-   "country": "md",
-   "niche": "goods",
-   "requests7d": 342,
-   "requestsPrev7d": 300,
-   "requestsPrev7dNormalized": 261,
-   "changePct": 31.0,
-   "requests30d": 1194,
-   "chats": 23,
-   "topChats": [
-    {
-     "username": "pmr_com",
-     "title": "pmr_com",
-     "requests30d": 765
-    },
-    {
-     "username": "beltsybaraholka",
-     "title": "beltsybaraholka",
-     "requests30d": 110
-    },
-    {
-     "username": "trademoldova",
-     "title": "trademoldova",
-     "requests30d": 96
-    }
-   ]
-  },
-  {
-   "country": "it",
-   "niche": "real-estate",
-   "requests7d": 338,
-   "requestsPrev7d": 403,
-   "requestsPrev7dNormalized": 350,
-   "changePct": -3.4,
-   "requests30d": 1513,
-   "chats": 43,
-   "topChats": [
-    {
-     "username": "studentlazio",
-     "title": "studentlazio",
-     "requests30d": 315
-    },
-    {
-     "username": "snginitaly2022",
-     "title": "snginitaly2022",
-     "requests30d": 288
-    },
-    {
-     "username": "affittipadova",
-     "title": "affittipadova",
-     "requests30d": 219
-    }
-   ]
-  },
-  {
-   "country": "th",
-   "niche": "goods",
-   "requests7d": 330,
-   "requestsPrev7d": 358,
-   "requestsPrev7dNormalized": 311,
-   "changePct": 6.1,
-   "requests30d": 1398,
-   "chats": 213,
-   "topChats": [
-    {
-     "username": "phuket2nd",
-     "title": "phuket2nd",
-     "requests30d": 92
-    },
-    {
-     "username": "pattaiachat_ask",
-     "title": "pattaiachat_ask",
-     "requests30d": 54
-    },
-    {
-     "username": "moms_kids_phuket",
-     "title": "moms_kids_phuket",
-     "requests30d": 47
-    }
-   ]
-  },
-  {
-   "country": "ae",
-   "niche": "real-estate",
-   "requests7d": 330,
-   "requestsPrev7d": 348,
-   "requestsPrev7dNormalized": 303,
-   "changePct": 8.9,
-   "requests30d": 1393,
-   "chats": 148,
-   "topChats": [
-    {
-     "username": "rent_in_dubai",
-     "title": "rent_in_dubai",
-     "requests30d": 232
-    },
-    {
-     "username": "kazakhindubai",
-     "title": "kazakhindubai",
-     "requests30d": 215
-    },
-    {
-     "username": "buyer_request",
-     "title": "BUYER REQUESTS 🇦🇪 DUBAI UAE",
-     "requests30d": 96
-    }
-   ]
-  },
-  {
    "country": "rs",
    "niche": "services",
-   "requests7d": 328,
-   "requestsPrev7d": 372,
-   "requestsPrev7dNormalized": 323,
-   "changePct": 1.5,
-   "requests30d": 1411,
+   "requests7d": 298,
+   "requestsPrev7d": 380,
+   "requestsPrev7dNormalized": 312,
+   "changePct": -4.5,
+   "requests30d": 1426,
    "chats": 92,
    "topChats": [
     {
      "username": "maeliachat",
      "title": "maeliachat",
-     "requests30d": 248
+     "requests30d": 257
     },
     {
      "username": "vrachivserbii",
@@ -1158,13 +1131,94 @@
    ]
   },
   {
+   "country": "it",
+   "niche": "real-estate",
+   "requests7d": 297,
+   "requestsPrev7d": 418,
+   "requestsPrev7dNormalized": 343,
+   "changePct": -13.4,
+   "requests30d": 1532,
+   "chats": 43,
+   "topChats": [
+    {
+     "username": "studentlazio",
+     "title": "studentlazio",
+     "requests30d": 325
+    },
+    {
+     "username": "snginitaly2022",
+     "title": "snginitaly2022",
+     "requests30d": 296
+    },
+    {
+     "username": "affittipadova",
+     "title": "affittipadova",
+     "requests30d": 219
+    }
+   ]
+  },
+  {
+   "country": "me",
+   "niche": "services",
+   "requests7d": 269,
+   "requestsPrev7d": 303,
+   "requestsPrev7dNormalized": 249,
+   "changePct": 8.0,
+   "requests30d": 1282,
+   "chats": 56,
+   "topChats": [
+    {
+     "username": "monteroad",
+     "title": "monteroad",
+     "requests30d": 241
+    },
+    {
+     "username": "poputn",
+     "title": "poputn",
+     "requests30d": 228
+    },
+    {
+     "username": "vhercegnovi",
+     "title": "vhercegnovi",
+     "requests30d": 165
+    }
+   ]
+  },
+  {
+   "country": "lk",
+   "niche": "services",
+   "requests7d": 254,
+   "requestsPrev7d": 228,
+   "requestsPrev7dNormalized": 187,
+   "changePct": 35.8,
+   "requests30d": 960,
+   "chats": 57,
+   "topChats": [
+    {
+     "username": "shri_lanka_tranfer",
+     "title": "shri_lanka_tranfer",
+     "requests30d": 322
+    },
+    {
+     "username": "shri_lanka_bike",
+     "title": "shri_lanka_bike",
+     "requests30d": 154
+    },
+    {
+     "username": "shri_lanka_ru",
+     "title": "shri_lanka_ru",
+     "requests30d": 111
+    }
+   ]
+  },
+  {
    "country": "bg",
    "niche": "services",
-   "requests7d": 302,
-   "requestsPrev7d": 348,
-   "requestsPrev7dNormalized": 303,
-   "changePct": -0.3,
-   "requests30d": 1330,
+   "requests7d": 251,
+   "requestsPrev7d": 368,
+   "requestsPrev7dNormalized": 302,
+   "changePct": -16.9,
+   "requests30d": 1335,
    "chats": 91,
    "topChats": [
     {
@@ -1175,7 +1229,7 @@
     {
      "username": "autochat_bulgaria_ukraine",
      "title": "autochat_bulgaria_ukraine",
-     "requests30d": 146
+     "requests30d": 151
     },
     {
      "username": "ukrainplovdiv",
@@ -1185,78 +1239,24 @@
    ]
   },
   {
-   "country": "it",
-   "niche": "services",
-   "requests7d": 292,
-   "requestsPrev7d": 239,
-   "requestsPrev7dNormalized": 208,
-   "changePct": 40.4,
-   "requests30d": 863,
-   "chats": 78,
-   "topChats": [
-    {
-     "username": "snginitaly2022",
-     "title": "snginitaly2022",
-     "requests30d": 254
-    },
-    {
-     "username": "studentlazio",
-     "title": "studentlazio",
-     "requests30d": 229
-    },
-    {
-     "username": "uzbekstudentsinitaly",
-     "title": "uzbekstudentsinitaly",
-     "requests30d": 47
-    }
-   ]
-  },
-  {
-   "country": "me",
-   "niche": "services",
-   "requests7d": 287,
-   "requestsPrev7d": 326,
-   "requestsPrev7dNormalized": 283,
-   "changePct": 1.4,
-   "requests30d": 1263,
-   "chats": 55,
-   "topChats": [
-    {
-     "username": "monteroad",
-     "title": "monteroad",
-     "requests30d": 232
-    },
-    {
-     "username": "poputn",
-     "title": "poputn",
-     "requests30d": 225
-    },
-    {
-     "username": "vhercegnovi",
-     "title": "vhercegnovi",
-     "requests30d": 160
-    }
-   ]
-  },
-  {
    "country": "kr",
    "niche": "jobs",
-   "requests7d": 271,
-   "requestsPrev7d": 408,
-   "requestsPrev7dNormalized": 355,
-   "changePct": -23.7,
-   "requests30d": 1202,
-   "chats": 63,
+   "requests7d": 250,
+   "requestsPrev7d": 402,
+   "requestsPrev7dNormalized": 330,
+   "changePct": -24.2,
+   "requests30d": 1216,
+   "chats": 64,
    "topChats": [
-    {
-     "username": "chinguru_chat",
-     "title": "chinguru_chat",
-     "requests30d": 109
-    },
     {
      "username": "dynamic_korea",
      "title": "dynamic_korea",
      "requests30d": 109
+    },
+    {
+     "username": "chinguru_chat",
+     "title": "chinguru_chat",
+     "requests30d": 108
     },
     {
      "username": "arbaytgyeongju",
@@ -1266,94 +1266,94 @@
    ]
   },
   {
-   "country": "by",
-   "niche": "jobs",
-   "requests7d": 268,
-   "requestsPrev7d": 397,
-   "requestsPrev7dNormalized": 345,
-   "changePct": -22.3,
-   "requests30d": 1424,
-   "chats": 107,
+   "country": "it",
+   "niche": "services",
+   "requests7d": 243,
+   "requestsPrev7d": 274,
+   "requestsPrev7dNormalized": 225,
+   "changePct": 8.0,
+   "requests30d": 867,
+   "chats": 78,
    "topChats": [
     {
-     "username": "rabota_v_minske13",
-     "title": "rabota_v_minske13",
-     "requests30d": 270
+     "username": "snginitaly2022",
+     "title": "snginitaly2022",
+     "requests30d": 256
     },
     {
-     "username": "workkminsk",
-     "title": "workkminsk",
-     "requests30d": 170
+     "username": "studentlazio",
+     "title": "studentlazio",
+     "requests30d": 230
     },
     {
-     "username": "rabota_v_minske77",
-     "title": "rabota_v_minske77",
-     "requests30d": 152
+     "username": "uzbekstudentsinitaly",
+     "title": "uzbekstudentsinitaly",
+     "requests30d": 47
     }
    ]
   },
   {
-   "country": "lk",
-   "niche": "services",
-   "requests7d": 266,
-   "requestsPrev7d": 234,
-   "requestsPrev7dNormalized": 203,
-   "changePct": 31.0,
-   "requests30d": 947,
-   "chats": 57,
+   "country": "vn",
+   "niche": "real-estate",
+   "requests7d": 231,
+   "requestsPrev7d": 292,
+   "requestsPrev7dNormalized": 240,
+   "changePct": -3.8,
+   "requests30d": 1144,
+   "chats": 140,
    "topChats": [
     {
-     "username": "shri_lanka_tranfer",
-     "title": "shri_lanka_tranfer",
-     "requests30d": 318
+     "username": "rent_vietnam",
+     "title": "rent_vietnam",
+     "requests30d": 252
     },
     {
-     "username": "shri_lanka_bike",
-     "title": "shri_lanka_bike",
-     "requests30d": 151
+     "username": "rent_on_phuquoc",
+     "title": "rent_on_phuquoc",
+     "requests30d": 67
     },
     {
-     "username": "shri_lanka_ru",
-     "title": "shri_lanka_ru",
-     "requests30d": 111
+     "username": "dalatrus",
+     "title": "dalatrus",
+     "requests30d": 55
     }
    ]
   },
   {
-   "country": "cy",
-   "niche": "services",
-   "requests7d": 265,
-   "requestsPrev7d": 394,
-   "requestsPrev7dNormalized": 343,
-   "changePct": -22.7,
-   "requests30d": 1273,
-   "chats": 87,
+   "country": "id",
+   "niche": "real-estate",
+   "requests7d": 228,
+   "requestsPrev7d": 244,
+   "requestsPrev7dNormalized": 200,
+   "changePct": 14.0,
+   "requests30d": 887,
+   "chats": 51,
    "topChats": [
     {
-     "username": "uacyprus",
-     "title": "uacyprus",
-     "requests30d": 216
+     "username": "balichatarenda",
+     "title": "balichatarenda",
+     "requests30d": 498
     },
     {
-     "username": "cuprushelpers",
-     "title": "cuprushelpers",
-     "requests30d": 180
+     "username": "balichatroommates",
+     "title": "balichatroommates",
+     "requests30d": 146
     },
     {
-     "username": "cyprus_femchat",
-     "title": "cyprus_femchat",
-     "requests30d": 135
+     "username": "balichat",
+     "title": "balichat",
+     "requests30d": 64
     }
    ]
   },
   {
    "country": "il",
    "niche": "services",
-   "requests7d": 263,
-   "requestsPrev7d": 234,
-   "requestsPrev7dNormalized": 203,
-   "changePct": 29.6,
-   "requests30d": 697,
+   "requests7d": 223,
+   "requestsPrev7d": 265,
+   "requestsPrev7dNormalized": 218,
+   "changePct": 2.3,
+   "requests30d": 700,
    "chats": 38,
    "topChats": [
     {
@@ -1374,127 +1374,46 @@
    ]
   },
   {
-   "country": "md",
-   "niche": "services",
-   "requests7d": 256,
-   "requestsPrev7d": 282,
-   "requestsPrev7dNormalized": 245,
-   "changePct": 4.5,
-   "requests30d": 740,
-   "chats": 45,
+   "country": "by",
+   "niche": "jobs",
+   "requests7d": 222,
+   "requestsPrev7d": 390,
+   "requestsPrev7dNormalized": 320,
+   "changePct": -30.6,
+   "requests30d": 1428,
+   "chats": 109,
    "topChats": [
     {
-     "username": "poputchik_pmr",
-     "title": "poputchik_pmr",
-     "requests30d": 217
+     "username": "rabota_v_minske13",
+     "title": "rabota_v_minske13",
+     "requests30d": 270
     },
     {
-     "username": "pmr_com",
-     "title": "pmr_com",
-     "requests30d": 192
+     "username": "workkminsk",
+     "title": "workkminsk",
+     "requests30d": 170
     },
     {
-     "username": "poputchiki_pmr",
-     "title": "poputchiki_pmr",
-     "requests30d": 86
-    }
-   ]
-  },
-  {
-   "country": "vn",
-   "niche": "real-estate",
-   "requests7d": 239,
-   "requestsPrev7d": 304,
-   "requestsPrev7dNormalized": 264,
-   "changePct": -9.5,
-   "requests30d": 1125,
-   "chats": 140,
-   "topChats": [
-    {
-     "username": "rent_vietnam",
-     "title": "rent_vietnam",
-     "requests30d": 246
-    },
-    {
-     "username": "rent_on_phuquoc",
-     "title": "rent_on_phuquoc",
-     "requests30d": 67
-    },
-    {
-     "username": "dalatrus",
-     "title": "dalatrus",
-     "requests30d": 55
-    }
-   ]
-  },
-  {
-   "country": "ro",
-   "niche": "services",
-   "requests7d": 237,
-   "requestsPrev7d": 301,
-   "requestsPrev7dNormalized": 262,
-   "changePct": -9.5,
-   "requests30d": 1121,
-   "chats": 63,
-   "topChats": [
-    {
-     "username": "medicinabucuresti",
-     "title": "medicinabucuresti",
-     "requests30d": 156
-    },
-    {
-     "username": "ukraineconstanta",
-     "title": "ukraineconstanta",
-     "requests30d": 132
-    },
-    {
-     "username": "mamaia_ua",
-     "title": "mamaia_ua",
-     "requests30d": 120
-    }
-   ]
-  },
-  {
-   "country": "id",
-   "niche": "real-estate",
-   "requests7d": 233,
-   "requestsPrev7d": 241,
-   "requestsPrev7dNormalized": 210,
-   "changePct": 11.0,
-   "requests30d": 860,
-   "chats": 50,
-   "topChats": [
-    {
-     "username": "balichatarenda",
-     "title": "balichatarenda",
-     "requests30d": 481
-    },
-    {
-     "username": "balichatroommates",
-     "title": "balichatroommates",
-     "requests30d": 138
-    },
-    {
-     "username": "balichat",
-     "title": "balichat",
-     "requests30d": 63
+     "username": "rabota_v_minske77",
+     "title": "rabota_v_minske77",
+     "requests30d": 152
     }
    ]
   },
   {
    "country": "nl",
    "niche": "services",
-   "requests7d": 230,
+   "requests7d": 221,
    "requestsPrev7d": 251,
-   "requestsPrev7dNormalized": 218,
-   "changePct": 5.5,
-   "requests30d": 854,
+   "requestsPrev7dNormalized": 206,
+   "changePct": 7.3,
+   "requests30d": 875,
    "chats": 36,
    "topChats": [
     {
      "username": "choyxonacommm",
      "title": "choyxonacommm",
-     "requests30d": 539
+     "requests30d": 560
     },
     {
      "username": "benelux_post_pool",
@@ -1509,14 +1428,68 @@
    ]
   },
   {
+   "country": "cy",
+   "niche": "services",
+   "requests7d": 219,
+   "requestsPrev7d": 395,
+   "requestsPrev7dNormalized": 324,
+   "changePct": -32.4,
+   "requests30d": 1274,
+   "chats": 88,
+   "topChats": [
+    {
+     "username": "uacyprus",
+     "title": "uacyprus",
+     "requests30d": 216
+    },
+    {
+     "username": "cuprushelpers",
+     "title": "cuprushelpers",
+     "requests30d": 180
+    },
+    {
+     "username": "cyprus_femchat",
+     "title": "cyprus_femchat",
+     "requests30d": 135
+    }
+   ]
+  },
+  {
+   "country": "ro",
+   "niche": "services",
+   "requests7d": 216,
+   "requestsPrev7d": 289,
+   "requestsPrev7dNormalized": 237,
+   "changePct": -8.9,
+   "requests30d": 1128,
+   "chats": 63,
+   "topChats": [
+    {
+     "username": "medicinabucuresti",
+     "title": "medicinabucuresti",
+     "requests30d": 162
+    },
+    {
+     "username": "ukraineconstanta",
+     "title": "ukraineconstanta",
+     "requests30d": 133
+    },
+    {
+     "username": "mamaia_ua",
+     "title": "mamaia_ua",
+     "requests30d": 120
+    }
+   ]
+  },
+  {
    "country": "de",
    "niche": "real-estate",
-   "requests7d": 221,
-   "requestsPrev7d": 334,
-   "requestsPrev7dNormalized": 290,
-   "changePct": -23.8,
-   "requests30d": 1135,
-   "chats": 227,
+   "requests7d": 213,
+   "requestsPrev7d": 299,
+   "requestsPrev7dNormalized": 246,
+   "changePct": -13.4,
+   "requests30d": 1145,
+   "chats": 228,
    "topChats": [
     {
      "username": "berlin_appartment",
@@ -1526,7 +1499,7 @@
     {
      "username": "ukr_augsburg_help",
      "title": "ukr_augsburg_help",
-     "requests30d": 68
+     "requests30d": 70
     },
     {
      "username": "wohnungenundzimmerberlin",
@@ -1538,22 +1511,22 @@
   {
    "country": "th",
    "niche": "real-estate",
-   "requests7d": 218,
-   "requestsPrev7d": 245,
-   "requestsPrev7dNormalized": 213,
-   "changePct": 2.3,
-   "requests30d": 936,
-   "chats": 212,
+   "requests7d": 201,
+   "requestsPrev7d": 247,
+   "requestsPrev7dNormalized": 203,
+   "changePct": -1.0,
+   "requests30d": 947,
+   "chats": 213,
    "topChats": [
+    {
+     "username": "housepattayago",
+     "title": "housepattayago",
+     "requests30d": 50
+    },
     {
      "username": "dcondo_phuket",
      "title": "dcondo_phuket",
      "requests30d": 48
-    },
-    {
-     "username": "housepattayago",
-     "title": "housepattayago",
-     "requests30d": 47
     },
     {
      "username": "phuketchat_inf",
@@ -1565,12 +1538,12 @@
   {
    "country": "us",
    "niche": "jobs",
-   "requests7d": 206,
-   "requestsPrev7d": 254,
-   "requestsPrev7dNormalized": 221,
-   "changePct": -6.8,
-   "requests30d": 895,
-   "chats": 244,
+   "requests7d": 201,
+   "requestsPrev7d": 252,
+   "requestsPrev7dNormalized": 207,
+   "changePct": -2.9,
+   "requests30d": 916,
+   "chats": 248,
    "topChats": [
     {
      "username": "phillyuzb",
@@ -1580,7 +1553,7 @@
     {
      "username": "jobmiami",
      "title": "jobmiami",
-     "requests30d": 37
+     "requests30d": 36
     },
     {
      "username": "cdldrivers_bazar",
@@ -1590,13 +1563,40 @@
    ]
   },
   {
+   "country": "md",
+   "niche": "services",
+   "requests7d": 199,
+   "requestsPrev7d": 322,
+   "requestsPrev7dNormalized": 264,
+   "changePct": -24.6,
+   "requests30d": 747,
+   "chats": 46,
+   "topChats": [
+    {
+     "username": "poputchik_pmr",
+     "title": "poputchik_pmr",
+     "requests30d": 217
+    },
+    {
+     "username": "pmr_com",
+     "title": "pmr_com",
+     "requests30d": 197
+    },
+    {
+     "username": "poputchiki_pmr",
+     "title": "poputchiki_pmr",
+     "requests30d": 86
+    }
+   ]
+  },
+  {
    "country": "us",
    "niche": "real-estate",
-   "requests7d": 183,
-   "requestsPrev7d": 166,
-   "requestsPrev7dNormalized": 144,
-   "changePct": 27.1,
-   "requests30d": 648,
+   "requests7d": 164,
+   "requestsPrev7d": 171,
+   "requestsPrev7dNormalized": 140,
+   "changePct": 17.1,
+   "requests30d": 652,
    "chats": 117,
    "topChats": [
     {
@@ -1619,22 +1619,22 @@
   {
    "country": "cn",
    "niche": "services",
-   "requests7d": 172,
-   "requestsPrev7d": 209,
-   "requestsPrev7dNormalized": 182,
-   "changePct": -5.5,
-   "requests30d": 752,
-   "chats": 82,
+   "requests7d": 162,
+   "requestsPrev7d": 213,
+   "requestsPrev7dNormalized": 175,
+   "changePct": -7.4,
+   "requests30d": 768,
+   "chats": 83,
    "topChats": [
     {
      "username": "guangzhouchina",
      "title": "guangzhouchina",
-     "requests30d": 172
+     "requests30d": 181
     },
     {
      "username": "hainan_kitaj",
      "title": "hainan_kitaj",
-     "requests30d": 128
+     "requests30d": 133
     },
     {
      "username": "kazakhi_v_kitae",
@@ -1644,73 +1644,19 @@
    ]
   },
   {
-   "country": "es",
-   "niche": "real-estate",
-   "requests7d": 165,
-   "requestsPrev7d": 172,
-   "requestsPrev7dNormalized": 150,
-   "changePct": 10.0,
-   "requests30d": 674,
-   "chats": 88,
-   "topChats": [
-    {
-     "username": "tfnedviga",
-     "title": "tfnedviga",
-     "requests30d": 123
-    },
-    {
-     "username": "malagacosta",
-     "title": "malagacosta",
-     "requests30d": 45
-    },
-    {
-     "username": "valencia_chat_spain",
-     "title": "valencia_chat_spain",
-     "requests30d": 36
-    }
-   ]
-  },
-  {
-   "country": "eg",
-   "niche": "services",
-   "requests7d": 160,
-   "requestsPrev7d": 175,
-   "requestsPrev7dNormalized": 152,
-   "changePct": 5.3,
-   "requests30d": 672,
-   "chats": 47,
-   "topChats": [
-    {
-     "username": "dahabchat",
-     "title": "dahabchat",
-     "requests30d": 187
-    },
-    {
-     "username": "hurghadalive",
-     "title": "hurghadalive",
-     "requests30d": 62
-    },
-    {
-     "username": "egypt_hotels_travelask",
-     "title": "egypt_hotels_travelask",
-     "requests30d": 62
-    }
-   ]
-  },
-  {
    "country": "in",
    "niche": "real-estate",
-   "requests7d": 159,
-   "requestsPrev7d": 144,
-   "requestsPrev7dNormalized": 125,
-   "changePct": 27.2,
-   "requests30d": 502,
-   "chats": 51,
+   "requests7d": 156,
+   "requestsPrev7d": 149,
+   "requestsPrev7dNormalized": 122,
+   "changePct": 27.9,
+   "requests30d": 516,
+   "chats": 52,
    "topChats": [
     {
      "username": "mhroomsindelhi",
      "title": "mhroomsindelhi",
-     "requests30d": 234
+     "requests30d": 245
     },
     {
      "username": "delhiroomforrent",
@@ -1725,13 +1671,40 @@
    ]
   },
   {
+   "country": "eg",
+   "niche": "services",
+   "requests7d": 152,
+   "requestsPrev7d": 177,
+   "requestsPrev7dNormalized": 145,
+   "changePct": 4.8,
+   "requests30d": 683,
+   "chats": 47,
+   "topChats": [
+    {
+     "username": "dahabchat",
+     "title": "dahabchat",
+     "requests30d": 192
+    },
+    {
+     "username": "egypt_hotels_travelask",
+     "title": "egypt_hotels_travelask",
+     "requests30d": 64
+    },
+    {
+     "username": "hurghadalive",
+     "title": "hurghadalive",
+     "requests30d": 62
+    }
+   ]
+  },
+  {
    "country": "il",
    "niche": "jobs",
-   "requests7d": 158,
-   "requestsPrev7d": 202,
-   "requestsPrev7dNormalized": 176,
-   "changePct": -10.2,
-   "requests30d": 494,
+   "requests7d": 151,
+   "requestsPrev7d": 212,
+   "requestsPrev7dNormalized": 174,
+   "changePct": -13.2,
+   "requests30d": 499,
    "chats": 22,
    "topChats": [
     {
@@ -1752,73 +1725,73 @@
    ]
   },
   {
-   "country": "by",
+   "country": "es",
    "niche": "real-estate",
-   "requests7d": 139,
-   "requestsPrev7d": 204,
-   "requestsPrev7dNormalized": 177,
-   "changePct": -21.5,
+   "requests7d": 149,
+   "requestsPrev7d": 171,
+   "requestsPrev7dNormalized": 140,
+   "changePct": 6.4,
    "requests30d": 682,
-   "chats": 52,
+   "chats": 88,
    "topChats": [
     {
-     "username": "kvartira_minsk_by",
-     "title": "kvartira_minsk_by",
-     "requests30d": 373
+     "username": "tfnedviga",
+     "title": "tfnedviga",
+     "requests30d": 127
     },
     {
-     "username": "flattylocals",
-     "title": "flattylocals",
-     "requests30d": 107
+     "username": "malagacosta",
+     "title": "malagacosta",
+     "requests30d": 48
     },
     {
-     "username": "nedvizhimostnb",
-     "title": "nedvizhimostnb",
+     "username": "valencia_chat_spain",
+     "title": "valencia_chat_spain",
      "requests30d": 36
     }
    ]
   },
   {
-   "country": "am",
-   "niche": "services",
-   "requests7d": 131,
-   "requestsPrev7d": 127,
-   "requestsPrev7dNormalized": 110,
-   "changePct": 19.1,
-   "requests30d": 496,
-   "chats": 58,
+   "country": "kg",
+   "niche": "jobs",
+   "requests7d": 122,
+   "requestsPrev7d": 189,
+   "requestsPrev7dNormalized": 155,
+   "changePct": -21.3,
+   "requests30d": 670,
+   "chats": 90,
    "topChats": [
     {
-     "username": "rusarmenia",
-     "title": "rusarmenia",
-     "requests30d": 59
+     "username": "advtusa",
+     "title": "advtusa",
+     "requests30d": 96
     },
     {
-     "username": "erevanmoms",
-     "title": "erevanmoms",
-     "requests30d": 48
+     "username": "bishkek_jumush",
+     "title": "bishkek_jumush",
+     "requests30d": 72
     },
     {
-     "username": "lifeindilijan",
-     "title": "lifeindilijan",
-     "requests30d": 47
+     "username": "rabotavakanciibishkek",
+     "title": "rabotavakanciibishkek",
+     "requests30d": 70
     }
    ]
   },
   {
    "country": "rs",
    "niche": "goods",
-   "requests7d": 128,
-   "requestsPrev7d": 110,
-   "requestsPrev7dNormalized": 96,
-   "changePct": 33.3,
-   "requests30d": 431,
+   "requests7d": 121,
+   "requestsPrev7d": 105,
+   "requestsPrev7dNormalized": 86,
+   "changePct": 40.7,
+   "requests30d": 440,
    "chats": 54,
    "topChats": [
     {
      "username": "klubnovisada",
      "title": "klubnovisada",
-     "requests30d": 72
+     "requests30d": 76
     },
     {
      "username": "kuce_beograd",
@@ -1833,12 +1806,93 @@
    ]
   },
   {
+   "country": "kz",
+   "niche": "freight",
+   "requests7d": 116,
+   "requestsPrev7d": 119,
+   "requestsPrev7dNormalized": 98,
+   "changePct": 18.4,
+   "requests30d": 566,
+   "chats": 125,
+   "topChats": [
+    {
+     "username": "logistika_gruzov_dostavka",
+     "title": "logistika_gruzov_dostavka",
+     "requests30d": 106
+    },
+    {
+     "username": "logistics_kazakhstan",
+     "title": "logistics_kazakhstan",
+     "requests30d": 59
+    },
+    {
+     "username": "dellakz",
+     "title": "dellakz",
+     "requests30d": 48
+    }
+   ]
+  },
+  {
+   "country": "am",
+   "niche": "services",
+   "requests7d": 113,
+   "requestsPrev7d": 127,
+   "requestsPrev7dNormalized": 104,
+   "changePct": 8.7,
+   "requests30d": 498,
+   "chats": 58,
+   "topChats": [
+    {
+     "username": "rusarmenia",
+     "title": "rusarmenia",
+     "requests30d": 59
+    },
+    {
+     "username": "erevanmoms",
+     "title": "erevanmoms",
+     "requests30d": 50
+    },
+    {
+     "username": "lifeindilijan",
+     "title": "lifeindilijan",
+     "requests30d": 47
+    }
+   ]
+  },
+  {
+   "country": "ae",
+   "niche": "goods",
+   "requests7d": 112,
+   "requestsPrev7d": 119,
+   "requestsPrev7dNormalized": 98,
+   "changePct": 14.3,
+   "requests30d": 517,
+   "chats": 99,
+   "topChats": [
+    {
+     "username": "kazakhindubai",
+     "title": "kazakhindubai",
+     "requests30d": 127
+    },
+    {
+     "username": "dubaibaraholka",
+     "title": "dubaibaraholka",
+     "requests30d": 60
+    },
+    {
+     "username": "chat_dubai_group",
+     "title": "chat_dubai_group",
+     "requests30d": 44
+    }
+   ]
+  },
+  {
    "country": "at",
    "niche": "services",
-   "requests7d": 126,
-   "requestsPrev7d": 134,
-   "requestsPrev7dNormalized": 117,
-   "changePct": 7.7,
+   "requests7d": 112,
+   "requestsPrev7d": 140,
+   "requestsPrev7dNormalized": 115,
+   "changePct": -2.6,
    "requests30d": 491,
    "chats": 42,
    "topChats": [
@@ -1860,121 +1914,67 @@
    ]
   },
   {
-   "country": "kz",
-   "niche": "freight",
-   "requests7d": 123,
-   "requestsPrev7d": 126,
-   "requestsPrev7dNormalized": 110,
-   "changePct": 11.8,
-   "requests30d": 559,
-   "chats": 120,
+   "country": "by",
+   "niche": "real-estate",
+   "requests7d": 111,
+   "requestsPrev7d": 204,
+   "requestsPrev7dNormalized": 168,
+   "changePct": -33.9,
+   "requests30d": 682,
+   "chats": 52,
    "topChats": [
     {
-     "username": "logistika_gruzov_dostavka",
-     "title": "logistika_gruzov_dostavka",
-     "requests30d": 106
+     "username": "kvartira_minsk_by",
+     "title": "kvartira_minsk_by",
+     "requests30d": 373
     },
     {
-     "username": "logistics_kazakhstan",
-     "title": "logistics_kazakhstan",
-     "requests30d": 59
+     "username": "flattylocals",
+     "title": "flattylocals",
+     "requests30d": 107
     },
     {
-     "username": "dellakz",
-     "title": "dellakz",
-     "requests30d": 48
+     "username": "nedvizhimostnb",
+     "title": "nedvizhimostnb",
+     "requests30d": 36
     }
    ]
   },
   {
-   "country": "ae",
+   "country": "in",
    "niche": "goods",
-   "requests7d": 118,
-   "requestsPrev7d": 128,
-   "requestsPrev7dNormalized": 111,
-   "changePct": 6.3,
-   "requests30d": 510,
-   "chats": 97,
+   "requests7d": 106,
+   "requestsPrev7d": 149,
+   "requestsPrev7dNormalized": 122,
+   "changePct": -13.1,
+   "requests30d": 526,
+   "chats": 140,
    "topChats": [
     {
-     "username": "kazakhindubai",
-     "title": "kazakhindubai",
-     "requests30d": 126
+     "username": "magicpinofferss",
+     "title": "magicpinofferss",
+     "requests30d": 34
     },
     {
-     "username": "dubaibaraholka",
-     "title": "dubaibaraholka",
-     "requests30d": 60
+     "username": "magicpindealss",
+     "title": "magicpindealss",
+     "requests30d": 30
     },
     {
-     "username": "chat_dubai_group",
-     "title": "chat_dubai_group",
-     "requests30d": 44
-    }
-   ]
-  },
-  {
-   "country": "kg",
-   "niche": "jobs",
-   "requests7d": 115,
-   "requestsPrev7d": 199,
-   "requestsPrev7dNormalized": 173,
-   "changePct": -33.5,
-   "requests30d": 652,
-   "chats": 90,
-   "topChats": [
-    {
-     "username": "advtusa",
-     "title": "advtusa",
-     "requests30d": 91
-    },
-    {
-     "username": "bishkek_jumush",
-     "title": "bishkek_jumush",
-     "requests30d": 73
-    },
-    {
-     "username": "rabotavakanciibishkek",
-     "title": "rabotavakanciibishkek",
-     "requests30d": 70
-    }
-   ]
-  },
-  {
-   "country": "ph",
-   "niche": "services",
-   "requests7d": 112,
-   "requestsPrev7d": 175,
-   "requestsPrev7dNormalized": 152,
-   "changePct": -26.3,
-   "requests30d": 622,
-   "chats": 73,
-   "topChats": [
-    {
-     "username": "lookmosellers",
-     "title": "lookmosellers",
-     "requests30d": 88
-    },
-    {
-     "username": "br0wseandsearch",
-     "title": "br0wseandsearch",
-     "requests30d": 77
-    },
-    {
-     "username": "melyenesmarket",
-     "title": "melyenesmarket",
-     "requests30d": 69
+     "username": "shapoorjimarketplace",
+     "title": "shapoorjimarketplace",
+     "requests30d": 26
     }
    ]
   },
   {
    "country": "tr",
    "niche": "jobs",
-   "requests7d": 111,
-   "requestsPrev7d": 95,
-   "requestsPrev7dNormalized": 83,
-   "changePct": 33.7,
-   "requests30d": 426,
+   "requests7d": 105,
+   "requestsPrev7d": 89,
+   "requestsPrev7dNormalized": 73,
+   "changePct": 43.8,
+   "requests30d": 431,
    "chats": 142,
    "topChats": [
     {
@@ -1995,40 +1995,94 @@
    ]
   },
   {
-   "country": "in",
-   "niche": "goods",
-   "requests7d": 110,
-   "requestsPrev7d": 152,
-   "requestsPrev7dNormalized": 132,
-   "changePct": -16.7,
-   "requests30d": 513,
-   "chats": 139,
+   "country": "pl",
+   "niche": "jobs",
+   "requests7d": 102,
+   "requestsPrev7d": 135,
+   "requestsPrev7dNormalized": 111,
+   "changePct": -8.1,
+   "requests30d": 536,
+   "chats": 156,
    "topChats": [
     {
-     "username": "magicpinofferss",
-     "title": "magicpinofferss",
-     "requests30d": 34
+     "username": "polshadagi_ozbeklarr",
+     "title": "polshadagi_ozbeklarr",
+     "requests30d": 37
     },
     {
-     "username": "magicpindealss",
-     "title": "magicpindealss",
-     "requests30d": 30
+     "username": "pol_relocation",
+     "title": "pol_relocation",
+     "requests30d": 37
     },
     {
-     "username": "shapoorjimarketplace",
-     "title": "shapoorjimarketplace",
-     "requests30d": 26
+     "username": "lodz_poland1",
+     "title": "lodz_poland1",
+     "requests30d": 20
+    }
+   ]
+  },
+  {
+   "country": "ph",
+   "niche": "services",
+   "requests7d": 98,
+   "requestsPrev7d": 164,
+   "requestsPrev7dNormalized": 135,
+   "changePct": -27.4,
+   "requests30d": 627,
+   "chats": 74,
+   "topChats": [
+    {
+     "username": "lookmosellers",
+     "title": "lookmosellers",
+     "requests30d": 90
+    },
+    {
+     "username": "br0wseandsearch",
+     "title": "br0wseandsearch",
+     "requests30d": 78
+    },
+    {
+     "username": "melyenesmarket",
+     "title": "melyenesmarket",
+     "requests30d": 69
+    }
+   ]
+  },
+  {
+   "country": "sa",
+   "niche": "real-estate",
+   "requests7d": 93,
+   "requestsPrev7d": 132,
+   "requestsPrev7dNormalized": 108,
+   "changePct": -13.9,
+   "requests30d": 460,
+   "chats": 14,
+   "topChats": [
+    {
+     "username": "saudiyaxizmatlar",
+     "title": "saudiyaxizmatlar",
+     "requests30d": 264
+    },
+    {
+     "username": "saudiaru",
+     "title": "saudiaru",
+     "requests30d": 104
+    },
+    {
+     "username": "mekka_medina_hijaz",
+     "title": "mekka_medina_hijaz",
+     "requests30d": 40
     }
    ]
   },
   {
    "country": "cy",
    "niche": "goods",
-   "requests7d": 109,
-   "requestsPrev7d": 171,
-   "requestsPrev7dNormalized": 149,
-   "changePct": -26.8,
-   "requests30d": 514,
+   "requests7d": 92,
+   "requestsPrev7d": 168,
+   "requestsPrev7dNormalized": 138,
+   "changePct": -33.3,
+   "requests30d": 516,
    "chats": 64,
    "topChats": [
     {
@@ -2049,13 +2103,40 @@
    ]
   },
   {
+   "country": "cn",
+   "niche": "goods",
+   "requests7d": 90,
+   "requestsPrev7d": 110,
+   "requestsPrev7dNormalized": 90,
+   "changePct": 0.0,
+   "requests30d": 456,
+   "chats": 72,
+   "topChats": [
+    {
+     "username": "hainan_kitaj",
+     "title": "hainan_kitaj",
+     "requests30d": 120
+    },
+    {
+     "username": "guangzhouchina",
+     "title": "guangzhouchina",
+     "requests30d": 104
+    },
+    {
+     "username": "hainantravelme",
+     "title": "hainantravelme",
+     "requests30d": 27
+    }
+   ]
+  },
+  {
    "country": "fr",
    "niche": "services",
-   "requests7d": 106,
-   "requestsPrev7d": 149,
-   "requestsPrev7dNormalized": 130,
-   "changePct": -18.5,
-   "requests30d": 569,
+   "requests7d": 89,
+   "requestsPrev7d": 142,
+   "requestsPrev7dNormalized": 117,
+   "changePct": -23.9,
+   "requests30d": 570,
    "chats": 57,
    "topChats": [
     {
@@ -2076,41 +2157,41 @@
    ]
   },
   {
-   "country": "pl",
-   "niche": "jobs",
-   "requests7d": 106,
-   "requestsPrev7d": 147,
-   "requestsPrev7dNormalized": 128,
-   "changePct": -17.2,
-   "requests30d": 526,
-   "chats": 152,
+   "country": "es",
+   "niche": "goods",
+   "requests7d": 89,
+   "requestsPrev7d": 110,
+   "requestsPrev7dNormalized": 90,
+   "changePct": -1.1,
+   "requests30d": 415,
+   "chats": 85,
    "topChats": [
     {
-     "username": "polshadagi_ozbeklarr",
-     "title": "polshadagi_ozbeklarr",
-     "requests30d": 37
+     "username": "mercaperfume",
+     "title": "mercaperfume",
+     "requests30d": 109
     },
     {
-     "username": "pol_relocation",
-     "title": "pol_relocation",
-     "requests30d": 37
+     "username": "baraholkavalencia",
+     "title": "baraholkavalencia",
+     "requests30d": 21
     },
     {
-     "username": "lodz_poland1",
-     "title": "lodz_poland1",
-     "requests30d": 20
+     "username": "mamochkialicantespain",
+     "title": "mamochkialicantespain",
+     "requests30d": 19
     }
    ]
   },
   {
    "country": "kz",
    "niche": "jobs",
-   "requests7d": 105,
-   "requestsPrev7d": 173,
-   "requestsPrev7dNormalized": 150,
-   "changePct": -30.0,
-   "requests30d": 640,
-   "chats": 147,
+   "requests7d": 88,
+   "requestsPrev7d": 168,
+   "requestsPrev7dNormalized": 138,
+   "changePct": -36.2,
+   "requests30d": 643,
+   "chats": 149,
    "topChats": [
     {
      "username": "rabota_kosshy",
@@ -2132,11 +2213,11 @@
   {
    "country": "cz",
    "niche": "jobs",
-   "requests7d": 105,
-   "requestsPrev7d": 138,
-   "requestsPrev7dNormalized": 120,
-   "changePct": -12.5,
-   "requests30d": 417,
+   "requests7d": 88,
+   "requestsPrev7d": 135,
+   "requestsPrev7dNormalized": 111,
+   "changePct": -20.7,
+   "requests30d": 418,
    "chats": 78,
    "topChats": [
     {
@@ -2157,40 +2238,13 @@
    ]
   },
   {
-   "country": "pt",
-   "niche": "services",
-   "requests7d": 104,
-   "requestsPrev7d": 130,
-   "requestsPrev7dNormalized": 113,
-   "changePct": -8.0,
-   "requests30d": 491,
-   "chats": 49,
-   "topChats": [
-    {
-     "username": "devishnikportugal",
-     "title": "devishnikportugal",
-     "requests30d": 67
-    },
-    {
-     "username": "uainpt",
-     "title": "uainpt",
-     "requests30d": 58
-    },
-    {
-     "username": "ukrporto",
-     "title": "ukrporto",
-     "requests30d": 28
-    }
-   ]
-  },
-  {
    "country": "il",
    "niche": "goods",
-   "requests7d": 101,
-   "requestsPrev7d": 134,
-   "requestsPrev7dNormalized": 117,
-   "changePct": -13.7,
-   "requests30d": 368,
+   "requests7d": 88,
+   "requestsPrev7d": 137,
+   "requestsPrev7dNormalized": 112,
+   "changePct": -21.4,
+   "requests30d": 369,
    "chats": 23,
    "topChats": [
     {
@@ -2211,120 +2265,12 @@
    ]
   },
   {
-   "country": "gb",
-   "niche": "services",
-   "requests7d": 100,
-   "requestsPrev7d": 122,
-   "requestsPrev7dNormalized": 106,
-   "changePct": -5.7,
-   "requests30d": 492,
-   "chats": 95,
-   "topChats": [
-    {
-     "username": "uzbekistansocietyintheuk",
-     "title": "uzbekistansocietyintheuk",
-     "requests30d": 109
-    },
-    {
-     "username": "jobsinlondonua",
-     "title": "jobsinlondonua",
-     "requests30d": 39
-    },
-    {
-     "username": "britaniyadagiuzbeklar",
-     "title": "britaniyadagiuzbeklar",
-     "requests30d": 25
-    }
-   ]
-  },
-  {
-   "country": "ua",
-   "niche": "freight",
-   "requests7d": 100,
-   "requestsPrev7d": 98,
-   "requestsPrev7dNormalized": 85,
-   "changePct": 17.6,
-   "requests30d": 399,
-   "chats": 130,
-   "topChats": [
-    {
-     "username": "vantazhni_perevezennya_ua",
-     "title": "vantazhni_perevezennya_ua",
-     "requests30d": 57
-    },
-    {
-     "username": "gruzoperevozki_ukraina",
-     "title": "gruzoperevozki_ukraina",
-     "requests30d": 44
-    },
-    {
-     "username": "riznorobohi",
-     "title": "riznorobohi",
-     "requests30d": 41
-    }
-   ]
-  },
-  {
-   "country": "us",
-   "niche": "goods",
-   "requests7d": 99,
-   "requestsPrev7d": 134,
-   "requestsPrev7dNormalized": 117,
-   "changePct": -15.4,
-   "requests30d": 455,
-   "chats": 142,
-   "topChats": [
-    {
-     "username": "arzmarket_vice",
-     "title": "arzmarket_vice",
-     "requests30d": 167
-    },
-    {
-     "username": "uzbegimamerica",
-     "title": "uzbegimamerica",
-     "requests30d": 44
-    },
-    {
-     "username": "fleetmanagers",
-     "title": "fleetmanagers",
-     "requests30d": 17
-    }
-   ]
-  },
-  {
-   "country": "sa",
-   "niche": "real-estate",
-   "requests7d": 99,
-   "requestsPrev7d": 139,
-   "requestsPrev7dNormalized": 121,
-   "changePct": -18.2,
-   "requests30d": 454,
-   "chats": 14,
-   "topChats": [
-    {
-     "username": "saudiyaxizmatlar",
-     "title": "saudiyaxizmatlar",
-     "requests30d": 259
-    },
-    {
-     "username": "saudiaru",
-     "title": "saudiaru",
-     "requests30d": 104
-    },
-    {
-     "username": "mekka_medina_hijaz",
-     "title": "mekka_medina_hijaz",
-     "requests30d": 39
-    }
-   ]
-  },
-  {
    "country": "cz",
    "niche": "services",
-   "requests7d": 94,
-   "requestsPrev7d": 105,
-   "requestsPrev7dNormalized": 91,
-   "changePct": 3.3,
+   "requests7d": 88,
+   "requestsPrev7d": 97,
+   "requestsPrev7dNormalized": 80,
+   "changePct": 10.0,
    "requests30d": 337,
    "chats": 57,
    "topChats": [
@@ -2346,40 +2292,67 @@
    ]
   },
   {
-   "country": "cn",
+   "country": "us",
    "niche": "goods",
-   "requests7d": 92,
-   "requestsPrev7d": 122,
-   "requestsPrev7dNormalized": 106,
-   "changePct": -13.2,
-   "requests30d": 449,
-   "chats": 69,
+   "requests7d": 86,
+   "requestsPrev7d": 136,
+   "requestsPrev7dNormalized": 112,
+   "changePct": -23.2,
+   "requests30d": 461,
+   "chats": 147,
    "topChats": [
     {
-     "username": "hainan_kitaj",
-     "title": "hainan_kitaj",
-     "requests30d": 117
+     "username": "arzmarket_vice",
+     "title": "arzmarket_vice",
+     "requests30d": 167
     },
     {
-     "username": "guangzhouchina",
-     "title": "guangzhouchina",
-     "requests30d": 103
+     "username": "uzbegimamerica",
+     "title": "uzbegimamerica",
+     "requests30d": 44
     },
     {
-     "username": "hainantravelme",
-     "title": "hainantravelme",
-     "requests30d": 27
+     "username": "fleetmanagers",
+     "title": "fleetmanagers",
+     "requests30d": 17
+    }
+   ]
+  },
+  {
+   "country": "pt",
+   "niche": "services",
+   "requests7d": 85,
+   "requestsPrev7d": 140,
+   "requestsPrev7dNormalized": 115,
+   "changePct": -26.1,
+   "requests30d": 492,
+   "chats": 49,
+   "topChats": [
+    {
+     "username": "devishnikportugal",
+     "title": "devishnikportugal",
+     "requests30d": 67
+    },
+    {
+     "username": "uainpt",
+     "title": "uainpt",
+     "requests30d": 58
+    },
+    {
+     "username": "ukrporto",
+     "title": "ukrporto",
+     "requests30d": 28
     }
    ]
   },
   {
    "country": "kg",
    "niche": "real-estate",
-   "requests7d": 92,
-   "requestsPrev7d": 117,
-   "requestsPrev7dNormalized": 102,
-   "changePct": -9.8,
-   "requests30d": 409,
+   "requests7d": 85,
+   "requestsPrev7d": 114,
+   "requestsPrev7dNormalized": 94,
+   "changePct": -9.6,
+   "requests30d": 411,
    "chats": 40,
    "topChats": [
     {
@@ -2400,39 +2373,147 @@
    ]
   },
   {
-   "country": "es",
-   "niche": "goods",
-   "requests7d": 92,
-   "requestsPrev7d": 110,
-   "requestsPrev7dNormalized": 96,
-   "changePct": -4.2,
-   "requests30d": 407,
-   "chats": 81,
+   "country": "ua",
+   "niche": "freight",
+   "requests7d": 85,
+   "requestsPrev7d": 99,
+   "requestsPrev7dNormalized": 81,
+   "changePct": 4.9,
+   "requests30d": 402,
+   "chats": 132,
    "topChats": [
     {
-     "username": "mercaperfume",
-     "title": "mercaperfume",
+     "username": "vantazhni_perevezennya_ua",
+     "title": "vantazhni_perevezennya_ua",
+     "requests30d": 57
+    },
+    {
+     "username": "gruzoperevozki_ukraina",
+     "title": "gruzoperevozki_ukraina",
+     "requests30d": 44
+    },
+    {
+     "username": "riznorobohi",
+     "title": "riznorobohi",
+     "requests30d": 41
+    }
+   ]
+  },
+  {
+   "country": "gb",
+   "niche": "services",
+   "requests7d": 83,
+   "requestsPrev7d": 119,
+   "requestsPrev7dNormalized": 98,
+   "changePct": -15.3,
+   "requests30d": 494,
+   "chats": 95,
+   "topChats": [
+    {
+     "username": "uzbekistansocietyintheuk",
+     "title": "uzbekistansocietyintheuk",
      "requests30d": 109
     },
     {
-     "username": "baraholkavalencia",
-     "title": "baraholkavalencia",
-     "requests30d": 21
+     "username": "jobsinlondonua",
+     "title": "jobsinlondonua",
+     "requests30d": 39
     },
     {
-     "username": "mamochkialicantespain",
-     "title": "mamochkialicantespain",
-     "requests30d": 19
+     "username": "britaniyadagiuzbeklar",
+     "title": "britaniyadagiuzbeklar",
+     "requests30d": 25
+    }
+   ]
+  },
+  {
+   "country": "pl",
+   "niche": "goods",
+   "requests7d": 82,
+   "requestsPrev7d": 75,
+   "requestsPrev7dNormalized": 62,
+   "changePct": 32.3,
+   "requests30d": 315,
+   "chats": 99,
+   "topChats": [
+    {
+     "username": "shop_eu",
+     "title": "shop_eu",
+     "requests30d": 42
+    },
+    {
+     "username": "belastok_chat",
+     "title": "belastok_chat",
+     "requests30d": 25
+    },
+    {
+     "username": "divchata_katowice",
+     "title": "divchata_katowice",
+     "requests30d": 16
+    }
+   ]
+  },
+  {
+   "country": "ae",
+   "niche": "jobs",
+   "requests7d": 81,
+   "requestsPrev7d": 93,
+   "requestsPrev7dNormalized": 76,
+   "changePct": 6.6,
+   "requests30d": 378,
+   "chats": 131,
+   "topChats": [
+    {
+     "username": "kazakhindubai",
+     "title": "kazakhindubai",
+     "requests30d": 29
+    },
+    {
+     "username": "chat_dubai_group",
+     "title": "chat_dubai_group",
+     "requests30d": 24
+    },
+    {
+     "username": "igamingjobhub",
+     "title": "iGaming Job Hub™",
+     "requests30d": 21
+    }
+   ]
+  },
+  {
+   "country": "me",
+   "niche": "goods",
+   "requests7d": 75,
+   "requestsPrev7d": 86,
+   "requestsPrev7dNormalized": 71,
+   "changePct": 5.6,
+   "requests30d": 328,
+   "chats": 35,
+   "topChats": [
+    {
+     "username": "vhercegnovi",
+     "title": "vhercegnovi",
+     "requests30d": 64
+    },
+    {
+     "username": "women_women_pg",
+     "title": "women_women_pg",
+     "requests30d": 44
+    },
+    {
+     "username": "baraxolkamonte",
+     "title": "baraxolkamonte",
+     "requests30d": 28
     }
    ]
   },
   {
    "country": "br",
    "niche": "services",
-   "requests7d": 85,
-   "requestsPrev7d": 94,
-   "requestsPrev7dNormalized": 82,
-   "changePct": 3.7,
+   "requests7d": 73,
+   "requestsPrev7d": 99,
+   "requestsPrev7dNormalized": 81,
+   "changePct": -9.9,
    "requests30d": 362,
    "chats": 23,
    "topChats": [
@@ -2454,127 +2535,19 @@
    ]
   },
   {
-   "country": "me",
-   "niche": "goods",
-   "requests7d": 82,
-   "requestsPrev7d": 89,
-   "requestsPrev7dNormalized": 77,
-   "changePct": 6.5,
-   "requests30d": 322,
-   "chats": 33,
-   "topChats": [
-    {
-     "username": "vhercegnovi",
-     "title": "vhercegnovi",
-     "requests30d": 62
-    },
-    {
-     "username": "women_women_pg",
-     "title": "women_women_pg",
-     "requests30d": 44
-    },
-    {
-     "username": "baraxolkamonte",
-     "title": "baraxolkamonte",
-     "requests30d": 28
-    }
-   ]
-  },
-  {
-   "country": "ae",
-   "niche": "jobs",
-   "requests7d": 81,
-   "requestsPrev7d": 97,
-   "requestsPrev7dNormalized": 84,
-   "changePct": -3.6,
-   "requests30d": 368,
-   "chats": 130,
-   "topChats": [
-    {
-     "username": "kazakhindubai",
-     "title": "kazakhindubai",
-     "requests30d": 27
-    },
-    {
-     "username": "chat_dubai_group",
-     "title": "chat_dubai_group",
-     "requests30d": 24
-    },
-    {
-     "username": "igamingjobhub",
-     "title": "iGaming Job Hub™",
-     "requests30d": 21
-    }
-   ]
-  },
-  {
-   "country": "pl",
-   "niche": "goods",
-   "requests7d": 81,
-   "requestsPrev7d": 81,
-   "requestsPrev7dNormalized": 70,
-   "changePct": 15.7,
-   "requests30d": 309,
-   "chats": 98,
-   "topChats": [
-    {
-     "username": "shop_eu",
-     "title": "shop_eu",
-     "requests30d": 40
-    },
-    {
-     "username": "belastok_chat",
-     "title": "belastok_chat",
-     "requests30d": 25
-    },
-    {
-     "username": "divchata_katowice",
-     "title": "divchata_katowice",
-     "requests30d": 15
-    }
-   ]
-  },
-  {
-   "country": "ph",
-   "niche": "goods",
-   "requests7d": 78,
-   "requestsPrev7d": 132,
-   "requestsPrev7dNormalized": 115,
-   "changePct": -32.2,
-   "requests30d": 518,
-   "chats": 84,
-   "topChats": [
-    {
-     "username": "lookmosellers",
-     "title": "lookmosellers",
-     "requests30d": 75
-    },
-    {
-     "username": "buynsellred",
-     "title": "buynsellred",
-     "requests30d": 66
-    },
-    {
-     "username": "br0wseandsearch",
-     "title": "br0wseandsearch",
-     "requests30d": 54
-    }
-   ]
-  },
-  {
    "country": "sa",
    "niche": "goods",
-   "requests7d": 77,
-   "requestsPrev7d": 92,
-   "requestsPrev7dNormalized": 80,
-   "changePct": -3.8,
-   "requests30d": 319,
+   "requests7d": 73,
+   "requestsPrev7d": 94,
+   "requestsPrev7dNormalized": 77,
+   "changePct": -5.2,
+   "requests30d": 324,
    "chats": 17,
    "topChats": [
     {
      "username": "saudiyaxizmatlar",
      "title": "saudiyaxizmatlar",
-     "requests30d": 172
+     "requests30d": 177
     },
     {
      "username": "saudiaru",
@@ -2589,14 +2562,68 @@
    ]
   },
   {
+   "country": "ph",
+   "niche": "goods",
+   "requests7d": 72,
+   "requestsPrev7d": 129,
+   "requestsPrev7dNormalized": 106,
+   "changePct": -32.1,
+   "requests30d": 527,
+   "chats": 86,
+   "topChats": [
+    {
+     "username": "lookmosellers",
+     "title": "lookmosellers",
+     "requests30d": 77
+    },
+    {
+     "username": "buynsellred",
+     "title": "buynsellred",
+     "requests30d": 66
+    },
+    {
+     "username": "br0wseandsearch",
+     "title": "br0wseandsearch",
+     "requests30d": 55
+    }
+   ]
+  },
+  {
+   "country": "ar",
+   "niche": "services",
+   "requests7d": 68,
+   "requestsPrev7d": 82,
+   "requestsPrev7dNormalized": 67,
+   "changePct": 1.5,
+   "requests30d": 297,
+   "chats": 26,
+   "topChats": [
+    {
+     "username": "russkie_v_argentine",
+     "title": "russkie_v_argentine",
+     "requests30d": 50
+    },
+    {
+     "username": "rodyvargentine",
+     "title": "rodyvargentine",
+     "requests30d": 49
+    },
+    {
+     "username": "russians_in_buenosaires",
+     "title": "russians_in_buenosaires",
+     "requests30d": 27
+    }
+   ]
+  },
+  {
    "country": "kr",
    "niche": "services",
-   "requests7d": 77,
-   "requestsPrev7d": 110,
-   "requestsPrev7dNormalized": 96,
-   "changePct": -19.8,
-   "requests30d": 298,
-   "chats": 49,
+   "requests7d": 66,
+   "requestsPrev7d": 107,
+   "requestsPrev7dNormalized": 88,
+   "changePct": -25.0,
+   "requests30d": 300,
+   "chats": 51,
    "topChats": [
     {
      "username": "chinguru_chat",
@@ -2616,40 +2643,67 @@
    ]
   },
   {
-   "country": "ar",
-   "niche": "services",
-   "requests7d": 72,
-   "requestsPrev7d": 81,
-   "requestsPrev7dNormalized": 70,
-   "changePct": 2.9,
-   "requests30d": 296,
-   "chats": 26,
+   "country": "lk",
+   "niche": "real-estate",
+   "requests7d": 66,
+   "requestsPrev7d": 73,
+   "requestsPrev7dNormalized": 60,
+   "changePct": 10.0,
+   "requests30d": 271,
+   "chats": 21,
    "topChats": [
     {
-     "username": "russkie_v_argentine",
-     "title": "russkie_v_argentine",
-     "requests30d": 49
+     "username": "shri_lanka_rent",
+     "title": "shri_lanka_rent",
+     "requests30d": 182
     },
     {
-     "username": "rodyvargentine",
-     "title": "rodyvargentine",
-     "requests30d": 49
+     "username": "lankacoliving",
+     "title": "lankacoliving",
+     "requests30d": 20
     },
     {
-     "username": "russians_in_buenosaires",
-     "title": "russians_in_buenosaires",
+     "username": "shri_lanka_ru",
+     "title": "shri_lanka_ru",
+     "requests30d": 17
+    }
+   ]
+  },
+  {
+   "country": "am",
+   "niche": "goods",
+   "requests7d": 64,
+   "requestsPrev7d": 65,
+   "requestsPrev7dNormalized": 53,
+   "changePct": 20.8,
+   "requests30d": 235,
+   "chats": 34,
+   "topChats": [
+    {
+     "username": "yerevanplants",
+     "title": "yerevanplants",
      "requests30d": 27
+    },
+    {
+     "username": "erevan5",
+     "title": "erevan5",
+     "requests30d": 21
+    },
+    {
+     "username": "baraxolka_in_armenia",
+     "title": "baraxolka_in_armenia",
+     "requests30d": 19
     }
    ]
   },
   {
    "country": "al",
    "niche": "services",
-   "requests7d": 67,
-   "requestsPrev7d": 90,
-   "requestsPrev7dNormalized": 78,
-   "changePct": -14.1,
-   "requests30d": 325,
+   "requests7d": 63,
+   "requestsPrev7d": 92,
+   "requestsPrev7dNormalized": 76,
+   "changePct": -17.1,
+   "requests30d": 330,
    "chats": 17,
    "topChats": [
     {
@@ -2660,7 +2714,7 @@
     {
      "username": "albaniaukraine",
      "title": "albaniaukraine",
-     "requests30d": 85
+     "requests30d": 89
     },
     {
      "username": "durres_aktual",
@@ -2670,12 +2724,66 @@
    ]
   },
   {
+   "country": "lk",
+   "niche": "goods",
+   "requests7d": 60,
+   "requestsPrev7d": 63,
+   "requestsPrev7dNormalized": 52,
+   "changePct": 15.4,
+   "requests30d": 268,
+   "chats": 33,
+   "topChats": [
+    {
+     "username": "shri_lanka_by_sell",
+     "title": "shri_lanka_by_sell",
+     "requests30d": 82
+    },
+    {
+     "username": "shri_lanka_ru",
+     "title": "shri_lanka_ru",
+     "requests30d": 49
+    },
+    {
+     "username": "weligamnost",
+     "title": "weligamnost",
+     "requests30d": 24
+    }
+   ]
+  },
+  {
+   "country": "cy",
+   "niche": "real-estate",
+   "requests7d": 58,
+   "requestsPrev7d": 63,
+   "requestsPrev7dNormalized": 52,
+   "changePct": 11.5,
+   "requests30d": 293,
+   "chats": 41,
+   "topChats": [
+    {
+     "username": "uacyprus",
+     "title": "uacyprus",
+     "requests30d": 85
+    },
+    {
+     "username": "cyprusprop",
+     "title": "cyprusprop",
+     "requests30d": 51
+    },
+    {
+     "username": "kibrisogrencileri",
+     "title": "kibrisogrencileri",
+     "requests30d": 33
+    }
+   ]
+  },
+  {
    "country": "am",
    "niche": "real-estate",
-   "requests7d": 67,
-   "requestsPrev7d": 62,
+   "requests7d": 57,
+   "requestsPrev7d": 66,
    "requestsPrev7dNormalized": 54,
-   "changePct": 24.1,
+   "changePct": 5.6,
    "requests30d": 266,
    "chats": 21,
    "topChats": [
@@ -2697,93 +2805,12 @@
    ]
   },
   {
-   "country": "lk",
-   "niche": "real-estate",
-   "requests7d": 66,
-   "requestsPrev7d": 78,
-   "requestsPrev7dNormalized": 68,
-   "changePct": -2.9,
-   "requests30d": 266,
-   "chats": 21,
-   "topChats": [
-    {
-     "username": "shri_lanka_rent",
-     "title": "shri_lanka_rent",
-     "requests30d": 177
-    },
-    {
-     "username": "lankacoliving",
-     "title": "lankacoliving",
-     "requests30d": 20
-    },
-    {
-     "username": "shri_lanka_ru",
-     "title": "shri_lanka_ru",
-     "requests30d": 17
-    }
-   ]
-  },
-  {
-   "country": "lk",
-   "niche": "goods",
-   "requests7d": 65,
-   "requestsPrev7d": 66,
-   "requestsPrev7dNormalized": 57,
-   "changePct": 14.0,
-   "requests30d": 266,
-   "chats": 32,
-   "topChats": [
-    {
-     "username": "shri_lanka_by_sell",
-     "title": "shri_lanka_by_sell",
-     "requests30d": 82
-    },
-    {
-     "username": "shri_lanka_ru",
-     "title": "shri_lanka_ru",
-     "requests30d": 49
-    },
-    {
-     "username": "weligamnost",
-     "title": "weligamnost",
-     "requests30d": 24
-    }
-   ]
-  },
-  {
-   "country": "am",
-   "niche": "goods",
-   "requests7d": 64,
-   "requestsPrev7d": 68,
-   "requestsPrev7dNormalized": 59,
-   "changePct": 8.5,
-   "requests30d": 232,
-   "chats": 34,
-   "topChats": [
-    {
-     "username": "yerevanplants",
-     "title": "yerevanplants",
-     "requests30d": 27
-    },
-    {
-     "username": "erevan5",
-     "title": "erevan5",
-     "requests30d": 21
-    },
-    {
-     "username": "baraxolka_in_armenia",
-     "title": "baraxolka_in_armenia",
-     "requests30d": 19
-    }
-   ]
-  },
-  {
    "country": "bg",
    "niche": "goods",
-   "requests7d": 62,
-   "requestsPrev7d": 74,
-   "requestsPrev7dNormalized": 64,
-   "changePct": -3.1,
+   "requests7d": 57,
+   "requestsPrev7d": 70,
+   "requestsPrev7dNormalized": 57,
+   "changePct": 0.0,
    "requests30d": 257,
    "chats": 46,
    "topChats": [
@@ -2807,10 +2834,10 @@
   {
    "country": "my",
    "niche": "services",
-   "requests7d": 61,
-   "requestsPrev7d": 56,
+   "requests7d": 55,
+   "requestsPrev7d": 60,
    "requestsPrev7dNormalized": 49,
-   "changePct": 24.5,
+   "changePct": 12.2,
    "requests30d": 255,
    "chats": 22,
    "topChats": [
@@ -2832,40 +2859,121 @@
    ]
   },
   {
-   "country": "cy",
-   "niche": "real-estate",
-   "requests7d": 60,
-   "requestsPrev7d": 76,
-   "requestsPrev7dNormalized": 66,
-   "changePct": -9.1,
-   "requests30d": 292,
-   "chats": 41,
+   "country": "vn",
+   "niche": "jobs",
+   "requests7d": 55,
+   "requestsPrev7d": 61,
+   "requestsPrev7dNormalized": 50,
+   "changePct": 10.0,
+   "requests30d": 237,
+   "chats": 55,
    "topChats": [
     {
-     "username": "uacyprus",
-     "title": "uacyprus",
-     "requests30d": 85
+     "username": "nhatrangwork",
+     "title": "nhatrangwork",
+     "requests30d": 52
     },
     {
-     "username": "cyprusprop",
-     "title": "cyprusprop",
-     "requests30d": 51
+     "username": "nhatrang_rabota",
+     "title": "Нячанг 🇻🇳 Работа, вакансии",
+     "requests30d": 41
     },
     {
-     "username": "kibrisogrencileri",
-     "title": "kibrisogrencileri",
-     "requests30d": 33
+     "username": "rabota_vietnam",
+     "title": "rabota_vietnam",
+     "requests30d": 25
+    }
+   ]
+  },
+  {
+   "country": "eg",
+   "niche": "goods",
+   "requests7d": 54,
+   "requestsPrev7d": 67,
+   "requestsPrev7dNormalized": 55,
+   "changePct": -1.8,
+   "requests30d": 249,
+   "chats": 31,
+   "topChats": [
+    {
+     "username": "dahabchat",
+     "title": "dahabchat",
+     "requests30d": 104
+    },
+    {
+     "username": "hurghadalive",
+     "title": "hurghadalive",
+     "requests30d": 21
+    },
+    {
+     "username": "khurgadab",
+     "title": "khurgadab",
+     "requests30d": 17
+    }
+   ]
+  },
+  {
+   "country": "br",
+   "niche": "goods",
+   "requests7d": 54,
+   "requestsPrev7d": 56,
+   "requestsPrev7dNormalized": 46,
+   "changePct": 17.4,
+   "requests30d": 224,
+   "chats": 32,
+   "topChats": [
+    {
+     "username": "brfloripa",
+     "title": "brfloripa",
+     "requests30d": 159
+    },
+    {
+     "username": "baraholka_brazil_for_you",
+     "title": "baraholka_brazil_for_you",
+     "requests30d": 11
+    },
+    {
+     "username": "pcdofafa",
+     "title": "pcdofafa",
+     "requests30d": 6
+    }
+   ]
+  },
+  {
+   "country": "nl",
+   "niche": "real-estate",
+   "requests7d": 52,
+   "requestsPrev7d": 81,
+   "requestsPrev7dNormalized": 67,
+   "changePct": -22.4,
+   "requests30d": 272,
+   "chats": 14,
+   "topChats": [
+    {
+     "username": "choyxonacommm",
+     "title": "choyxonacommm",
+     "requests30d": 238
+    },
+    {
+     "username": "chat_ukrainians_nl",
+     "title": "chat_ukrainians_nl",
+     "requests30d": 4
+    },
+    {
+     "username": "helpuainnlv2",
+     "title": "helpuainnlv2",
+     "requests30d": 4
     }
    ]
   },
   {
    "country": "bg",
    "niche": "real-estate",
-   "requests7d": 60,
-   "requestsPrev7d": 75,
-   "requestsPrev7dNormalized": 65,
-   "changePct": -7.7,
-   "requests30d": 240,
+   "requests7d": 52,
+   "requestsPrev7d": 77,
+   "requestsPrev7dNormalized": 63,
+   "changePct": -17.5,
+   "requests30d": 244,
    "chats": 54,
    "topChats": [
     {
@@ -2886,39 +2994,39 @@
    ]
   },
   {
-   "country": "br",
-   "niche": "goods",
-   "requests7d": 60,
-   "requestsPrev7d": 54,
-   "requestsPrev7dNormalized": 47,
-   "changePct": 27.7,
-   "requests30d": 223,
-   "chats": 32,
+   "country": "ch",
+   "niche": "services",
+   "requests7d": 50,
+   "requestsPrev7d": 59,
+   "requestsPrev7dNormalized": 48,
+   "changePct": 4.2,
+   "requests30d": 235,
+   "chats": 35,
    "topChats": [
     {
-     "username": "brfloripa",
-     "title": "brfloripa",
-     "requests30d": 159
+     "username": "bernukraine",
+     "title": "bernukraine",
+     "requests30d": 29
     },
     {
-     "username": "baraholka_brazil_for_you",
-     "title": "baraholka_brazil_for_you",
-     "requests30d": 11
+     "username": "stgallenukraine",
+     "title": "stgallenukraine",
+     "requests30d": 26
     },
     {
-     "username": "pcdofafa",
-     "title": "pcdofafa",
-     "requests30d": 5
+     "username": "refugeesinswitzerland",
+     "title": "refugeesinswitzerland",
+     "requests30d": 25
     }
    ]
   },
   {
    "country": "ro",
    "niche": "goods",
-   "requests7d": 60,
-   "requestsPrev7d": 56,
+   "requests7d": 50,
+   "requestsPrev7d": 60,
    "requestsPrev7dNormalized": 49,
-   "changePct": 22.4,
+   "changePct": 2.0,
    "requests30d": 204,
    "chats": 37,
    "topChats": [
@@ -2940,41 +3048,14 @@
    ]
   },
   {
-   "country": "eg",
-   "niche": "goods",
-   "requests7d": 59,
-   "requestsPrev7d": 63,
-   "requestsPrev7dNormalized": 55,
-   "changePct": 7.3,
-   "requests30d": 248,
-   "chats": 31,
-   "topChats": [
-    {
-     "username": "dahabchat",
-     "title": "dahabchat",
-     "requests30d": 103
-    },
-    {
-     "username": "hurghadalive",
-     "title": "hurghadalive",
-     "requests30d": 21
-    },
-    {
-     "username": "khurgadab",
-     "title": "khurgadab",
-     "requests30d": 17
-    }
-   ]
-  },
-  {
    "country": "de",
    "niche": "jobs",
-   "requests7d": 55,
-   "requestsPrev7d": 103,
-   "requestsPrev7dNormalized": 90,
-   "changePct": -38.9,
-   "requests30d": 360,
-   "chats": 144,
+   "requests7d": 49,
+   "requestsPrev7d": 97,
+   "requestsPrev7dNormalized": 80,
+   "changePct": -38.8,
+   "requests30d": 363,
+   "chats": 146,
    "topChats": [
     {
      "username": "jobinde",
@@ -2984,7 +3065,7 @@
     {
      "username": "agenturfurarbeit",
      "title": "agenturfurarbeit",
-     "requests30d": 19
+     "requests30d": 20
     },
     {
      "username": "nash_berlin_jobs",
@@ -2994,149 +3075,14 @@
    ]
   },
   {
-   "country": "vn",
-   "niche": "jobs",
-   "requests7d": 52,
-   "requestsPrev7d": 61,
-   "requestsPrev7dNormalized": 53,
-   "changePct": -1.9,
-   "requests30d": 230,
-   "chats": 55,
-   "topChats": [
-    {
-     "username": "nhatrangwork",
-     "title": "nhatrangwork",
-     "requests30d": 49
-    },
-    {
-     "username": "nhatrang_rabota",
-     "title": "Нячанг 🇻🇳 Работа, вакансии",
-     "requests30d": 41
-    },
-    {
-     "username": "rabota_vietnam",
-     "title": "rabota_vietnam",
-     "requests30d": 21
-    }
-   ]
-  },
-  {
-   "country": "nl",
-   "niche": "real-estate",
-   "requests7d": 51,
-   "requestsPrev7d": 96,
-   "requestsPrev7dNormalized": 83,
-   "changePct": -38.6,
-   "requests30d": 266,
-   "chats": 14,
-   "topChats": [
-    {
-     "username": "choyxonacommm",
-     "title": "choyxonacommm",
-     "requests30d": 232
-    },
-    {
-     "username": "chat_ukrainians_nl",
-     "title": "chat_ukrainians_nl",
-     "requests30d": 4
-    },
-    {
-     "username": "helpuainnlv2",
-     "title": "helpuainnlv2",
-     "requests30d": 4
-    }
-   ]
-  },
-  {
-   "country": "cy",
-   "niche": "jobs",
-   "requests7d": 50,
-   "requestsPrev7d": 93,
-   "requestsPrev7dNormalized": 81,
-   "changePct": -38.3,
-   "requests30d": 313,
-   "chats": 27,
-   "topChats": [
-    {
-     "username": "cyprusithr",
-     "title": "cyprusithr",
-     "requests30d": 158
-    },
-    {
-     "username": "uacyprus",
-     "title": "uacyprus",
-     "requests30d": 60
-    },
-    {
-     "username": "cuprushelpers",
-     "title": "cuprushelpers",
-     "requests30d": 26
-    }
-   ]
-  },
-  {
-   "country": "ch",
-   "niche": "services",
-   "requests7d": 50,
-   "requestsPrev7d": 65,
-   "requestsPrev7dNormalized": 57,
-   "changePct": -12.3,
-   "requests30d": 231,
-   "chats": 35,
-   "topChats": [
-    {
-     "username": "bernukraine",
-     "title": "bernukraine",
-     "requests30d": 29
-    },
-    {
-     "username": "stgallenukraine",
-     "title": "stgallenukraine",
-     "requests30d": 26
-    },
-    {
-     "username": "refugeesinswitzerland",
-     "title": "refugeesinswitzerland",
-     "requests30d": 24
-    }
-   ]
-  },
-  {
-   "country": "cz",
-   "niche": "goods",
-   "requests7d": 50,
-   "requestsPrev7d": 64,
-   "requestsPrev7dNormalized": 56,
-   "changePct": -10.7,
-   "requests30d": 215,
-   "chats": 42,
-   "topChats": [
-    {
-     "username": "otdamdarompraha",
-     "title": "otdamdarompraha",
-     "requests30d": 95
-    },
-    {
-     "username": "bazarplz",
-     "title": "bazarplz",
-     "requests30d": 16
-    },
-    {
-     "username": "pruzbegim",
-     "title": "pruzbegim",
-     "requests30d": 14
-    }
-   ]
-  },
-  {
    "country": "cn",
    "niche": "freight",
-   "requests7d": 50,
-   "requestsPrev7d": 33,
-   "requestsPrev7dNormalized": 29,
-   "changePct": 72.4,
-   "requests30d": 128,
-   "chats": 43,
+   "requests7d": 47,
+   "requestsPrev7d": 36,
+   "requestsPrev7dNormalized": 30,
+   "changePct": 56.7,
+   "requests30d": 130,
+   "chats": 45,
    "topChats": [
     {
      "username": "guangzhouchina",
@@ -3156,28 +3102,28 @@
    ]
   },
   {
-   "country": "ee",
-   "niche": "services",
-   "requests7d": 49,
-   "requestsPrev7d": 43,
-   "requestsPrev7dNormalized": 37,
-   "changePct": 32.4,
-   "requests30d": 150,
-   "chats": 20,
+   "country": "rs",
+   "niche": "real-estate",
+   "requests7d": 44,
+   "requestsPrev7d": 19,
+   "requestsPrev7dNormalized": 16,
+   "changePct": 175.0,
+   "requests30d": 103,
+   "chats": 33,
    "topChats": [
     {
-     "username": "otvezut",
-     "title": "otvezut",
-     "requests30d": 66
+     "username": "serbska_baraholka",
+     "title": "serbska_baraholka",
+     "requests30d": 19
     },
     {
-     "username": "perekupchat777",
-     "title": "perekupchat777",
-     "requests30d": 33
+     "username": "kvartiranovisad",
+     "title": "kvartiranovisad",
+     "requests30d": 14
     },
     {
-     "username": "estrusbus",
-     "title": "estrusbus",
+     "username": "kuce_beograd",
+     "title": "kuce_beograd",
      "requests30d": 6
     }
    ]
@@ -3185,12 +3131,12 @@
   {
    "country": "sk",
    "niche": "services",
-   "requests7d": 48,
+   "requests7d": 43,
    "requestsPrev7d": 79,
-   "requestsPrev7dNormalized": 69,
-   "changePct": -30.4,
-   "requests30d": 230,
-   "chats": 30,
+   "requestsPrev7dNormalized": 65,
+   "changePct": -33.8,
+   "requests30d": 232,
+   "chats": 31,
    "topChats": [
     {
      "username": "arendabratislava",
@@ -3210,39 +3156,39 @@
    ]
   },
   {
-   "country": "it",
-   "niche": "goods",
-   "requests7d": 48,
-   "requestsPrev7d": 66,
-   "requestsPrev7dNormalized": 57,
-   "changePct": -15.8,
-   "requests30d": 226,
-   "chats": 49,
+   "country": "ca",
+   "niche": "services",
+   "requests7d": 43,
+   "requestsPrev7d": 44,
+   "requestsPrev7dNormalized": 36,
+   "changePct": 19.4,
+   "requests30d": 230,
+   "chats": 44,
    "topChats": [
     {
-     "username": "studentlazio",
-     "title": "studentlazio",
-     "requests30d": 54
+     "username": "uu_calgary",
+     "title": "uu_calgary",
+     "requests30d": 32
     },
     {
-     "username": "pkmnmillennium",
-     "title": "pkmnmillennium",
-     "requests30d": 28
+     "username": "prcuaet",
+     "title": "prcuaet",
+     "requests30d": 30
     },
     {
-     "username": "cianfrusacci",
-     "title": "cianfrusacci",
-     "requests30d": 19
+     "username": "ukrkanada",
+     "title": "ukrkanada",
+     "requests30d": 22
     }
    ]
   },
   {
    "country": "lt",
    "niche": "services",
-   "requests7d": 48,
-   "requestsPrev7d": 57,
-   "requestsPrev7dNormalized": 50,
-   "changePct": -4.0,
+   "requests7d": 43,
+   "requestsPrev7d": 58,
+   "requestsPrev7dNormalized": 48,
+   "changePct": -10.4,
    "requests30d": 164,
    "chats": 21,
    "topChats": [
@@ -3264,12 +3210,228 @@
    ]
   },
   {
+   "country": "by",
+   "niche": "freight",
+   "requests7d": 43,
+   "requestsPrev7d": 41,
+   "requestsPrev7dNormalized": 34,
+   "changePct": 26.5,
+   "requests30d": 157,
+   "chats": 77,
+   "topChats": [
+    {
+     "username": "travelersminsk",
+     "title": "travelersminsk",
+     "requests30d": 24
+    },
+    {
+     "username": "dostawka_eu_by",
+     "title": "dostawka_eu_by",
+     "requests30d": 14
+    },
+    {
+     "username": "dl_baraholka",
+     "title": "dl_baraholka",
+     "requests30d": 12
+    }
+   ]
+  },
+  {
+   "country": "gb",
+   "niche": "jobs",
+   "requests7d": 42,
+   "requestsPrev7d": 67,
+   "requestsPrev7dNormalized": 55,
+   "changePct": -23.6,
+   "requests30d": 272,
+   "chats": 48,
+   "topChats": [
+    {
+     "username": "jobs_uauk",
+     "title": "jobs_uauk",
+     "requests30d": 61
+    },
+    {
+     "username": "uzbekistansocietyintheuk",
+     "title": "uzbekistansocietyintheuk",
+     "requests30d": 36
+    },
+    {
+     "username": "jobsinlondonua",
+     "title": "jobsinlondonua",
+     "requests30d": 27
+    }
+   ]
+  },
+  {
+   "country": "it",
+   "niche": "goods",
+   "requests7d": 42,
+   "requestsPrev7d": 64,
+   "requestsPrev7dNormalized": 53,
+   "changePct": -20.8,
+   "requests30d": 228,
+   "chats": 49,
+   "topChats": [
+    {
+     "username": "studentlazio",
+     "title": "studentlazio",
+     "requests30d": 55
+    },
+    {
+     "username": "pkmnmillennium",
+     "title": "pkmnmillennium",
+     "requests30d": 28
+    },
+    {
+     "username": "cianfrusacci",
+     "title": "cianfrusacci",
+     "requests30d": 19
+    }
+   ]
+  },
+  {
+   "country": "ee",
+   "niche": "services",
+   "requests7d": 42,
+   "requestsPrev7d": 48,
+   "requestsPrev7dNormalized": 39,
+   "changePct": 7.7,
+   "requests30d": 150,
+   "chats": 20,
+   "topChats": [
+    {
+     "username": "otvezut",
+     "title": "otvezut",
+     "requests30d": 66
+    },
+    {
+     "username": "perekupchat777",
+     "title": "perekupchat777",
+     "requests30d": 33
+    },
+    {
+     "username": "estrusbus",
+     "title": "estrusbus",
+     "requests30d": 6
+    }
+   ]
+  },
+  {
+   "country": "cy",
+   "niche": "jobs",
+   "requests7d": 40,
+   "requestsPrev7d": 91,
+   "requestsPrev7dNormalized": 75,
+   "changePct": -46.7,
+   "requests30d": 313,
+   "chats": 27,
+   "topChats": [
+    {
+     "username": "cyprusithr",
+     "title": "cyprusithr",
+     "requests30d": 158
+    },
+    {
+     "username": "uacyprus",
+     "title": "uacyprus",
+     "requests30d": 60
+    },
+    {
+     "username": "cuprushelpers",
+     "title": "cuprushelpers",
+     "requests30d": 26
+    }
+   ]
+  },
+  {
+   "country": "cz",
+   "niche": "goods",
+   "requests7d": 40,
+   "requestsPrev7d": 59,
+   "requestsPrev7dNormalized": 48,
+   "changePct": -16.7,
+   "requests30d": 215,
+   "chats": 42,
+   "topChats": [
+    {
+     "username": "otdamdarompraha",
+     "title": "otdamdarompraha",
+     "requests30d": 95
+    },
+    {
+     "username": "bazarplz",
+     "title": "bazarplz",
+     "requests30d": 16
+    },
+    {
+     "username": "pruzbegim",
+     "title": "pruzbegim",
+     "requests30d": 14
+    }
+   ]
+  },
+  {
+   "country": "md",
+   "niche": "real-estate",
+   "requests7d": 39,
+   "requestsPrev7d": 47,
+   "requestsPrev7dNormalized": 39,
+   "changePct": 0.0,
+   "requests30d": 128,
+   "chats": 14,
+   "topChats": [
+    {
+     "username": "chiriechisinaurent",
+     "title": "chiriechisinaurent",
+     "requests30d": 49
+    },
+    {
+     "username": "pmr_com",
+     "title": "pmr_com",
+     "requests30d": 47
+    },
+    {
+     "username": "ua_kishinev",
+     "title": "ua_kishinev",
+     "requests30d": 14
+    }
+   ]
+  },
+  {
+   "country": "sg",
+   "niche": "goods",
+   "requests7d": 38,
+   "requestsPrev7d": 54,
+   "requestsPrev7dNormalized": 44,
+   "changePct": -13.6,
+   "requests30d": 192,
+   "chats": 32,
+   "topChats": [
+    {
+     "username": "xmaxsingapuramarketplace",
+     "title": "xmaxsingapuramarketplace",
+     "requests30d": 42
+    },
+    {
+     "username": "sgreef",
+     "title": "sgreef",
+     "requests30d": 34
+    },
+    {
+     "username": "sgclubbing",
+     "title": "sgclubbing",
+     "requests30d": 26
+    }
+   ]
+  },
+  {
    "country": "ie",
    "niche": "services",
-   "requests7d": 45,
-   "requestsPrev7d": 35,
-   "requestsPrev7dNormalized": 30,
-   "changePct": 50.0,
+   "requests7d": 38,
+   "requestsPrev7d": 40,
+   "requestsPrev7dNormalized": 33,
+   "changePct": 15.2,
    "requests30d": 153,
    "chats": 26,
    "topChats": [
@@ -3291,255 +3453,39 @@
    ]
   },
   {
-   "country": "at",
-   "niche": "real-estate",
-   "requests7d": 44,
-   "requestsPrev7d": 69,
-   "requestsPrev7dNormalized": 60,
-   "changePct": -26.7,
-   "requests30d": 221,
-   "chats": 26,
-   "topChats": [
-    {
-     "username": "immowien",
-     "title": "immowien",
-     "requests30d": 86
-    },
-    {
-     "username": "qgzojezjescwnjzk",
-     "title": "qgzojezjescwnjzk",
-     "requests30d": 38
-    },
-    {
-     "username": "wzaemodopomoga",
-     "title": "wzaemodopomoga",
-     "requests30d": 31
-    }
-   ]
-  },
-  {
-   "country": "sg",
-   "niche": "goods",
-   "requests7d": 44,
-   "requestsPrev7d": 52,
-   "requestsPrev7dNormalized": 45,
-   "changePct": -2.2,
-   "requests30d": 190,
-   "chats": 31,
-   "topChats": [
-    {
-     "username": "xmaxsingapuramarketplace",
-     "title": "xmaxsingapuramarketplace",
-     "requests30d": 42
-    },
-    {
-     "username": "sgreef",
-     "title": "sgreef",
-     "requests30d": 34
-    },
-    {
-     "username": "sgclubbing",
-     "title": "sgclubbing",
-     "requests30d": 26
-    }
-   ]
-  },
-  {
-   "country": "by",
+   "country": "tr",
    "niche": "freight",
-   "requests7d": 44,
-   "requestsPrev7d": 40,
-   "requestsPrev7dNormalized": 35,
-   "changePct": 25.7,
-   "requests30d": 153,
-   "chats": 74,
+   "requests7d": 37,
+   "requestsPrev7d": 34,
+   "requestsPrev7dNormalized": 28,
+   "changePct": 32.1,
+   "requests30d": 159,
+   "chats": 98,
    "topChats": [
     {
-     "username": "travelersminsk",
-     "title": "travelersminsk",
-     "requests30d": 24
+     "username": "ansor_muhojiriyn",
+     "title": "ansor_muhojiriyn",
+     "requests30d": 11
     },
     {
-     "username": "dostawka_eu_by",
-     "title": "dostawka_eu_by",
-     "requests30d": 14
-    },
-    {
-     "username": "dl_baraholka",
-     "title": "dl_baraholka",
-     "requests30d": 12
-    }
-   ]
-  },
-  {
-   "country": "ca",
-   "niche": "services",
-   "requests7d": 42,
-   "requestsPrev7d": 47,
-   "requestsPrev7dNormalized": 41,
-   "changePct": 2.4,
-   "requests30d": 223,
-   "chats": 41,
-   "topChats": [
-    {
-     "username": "uu_calgary",
-     "title": "uu_calgary",
-     "requests30d": 32
-    },
-    {
-     "username": "prcuaet",
-     "title": "prcuaet",
-     "requests30d": 30
-    },
-    {
-     "username": "ukrkanada",
-     "title": "ukrkanada",
-     "requests30d": 22
-    }
-   ]
-  },
-  {
-   "country": "md",
-   "niche": "real-estate",
-   "requests7d": 42,
-   "requestsPrev7d": 45,
-   "requestsPrev7dNormalized": 39,
-   "changePct": 7.7,
-   "requests30d": 126,
-   "chats": 14,
-   "topChats": [
-    {
-     "username": "chiriechisinaurent",
-     "title": "chiriechisinaurent",
-     "requests30d": 49
-    },
-    {
-     "username": "pmr_com",
-     "title": "pmr_com",
-     "requests30d": 46
-    },
-    {
-     "username": "ua_kishinev",
-     "title": "ua_kishinev",
-     "requests30d": 14
-    }
-   ]
-  },
-  {
-   "country": "gb",
-   "niche": "jobs",
-   "requests7d": 41,
-   "requestsPrev7d": 75,
-   "requestsPrev7dNormalized": 65,
-   "changePct": -36.9,
-   "requests30d": 267,
-   "chats": 48,
-   "topChats": [
-    {
-     "username": "jobs_uauk",
-     "title": "jobs_uauk",
-     "requests30d": 61
-    },
-    {
-     "username": "uzbekistansocietyintheuk",
-     "title": "uzbekistansocietyintheuk",
-     "requests30d": 36
-    },
-    {
-     "username": "jobsinlondonua",
-     "title": "jobsinlondonua",
-     "requests30d": 27
-    }
-   ]
-  },
-  {
-   "country": "al",
-   "niche": "goods",
-   "requests7d": 40,
-   "requestsPrev7d": 39,
-   "requestsPrev7dNormalized": 34,
-   "changePct": 17.6,
-   "requests30d": 164,
-   "chats": 15,
-   "topChats": [
-    {
-     "username": "albaniavlore",
-     "title": "albaniavlore",
-     "requests30d": 52
-    },
-    {
-     "username": "ukraine_in_durres",
-     "title": "ukraine_in_durres",
-     "requests30d": 33
-    },
-    {
-     "username": "albaniaukraine",
-     "title": "albaniaukraine",
-     "requests30d": 31
-    }
-   ]
-  },
-  {
-   "country": "rs",
-   "niche": "real-estate",
-   "requests7d": 40,
-   "requestsPrev7d": 19,
-   "requestsPrev7dNormalized": 17,
-   "changePct": 135.3,
-   "requests30d": 99,
-   "chats": 32,
-   "topChats": [
-    {
-     "username": "serbska_baraholka",
-     "title": "serbska_baraholka",
-     "requests30d": 17
-    },
-    {
-     "username": "kvartiranovisad",
-     "title": "kvartiranovisad",
-     "requests30d": 14
-    },
-    {
-     "username": "kuce_beograd",
-     "title": "kuce_beograd",
-     "requests30d": 6
-    }
-   ]
-  },
-  {
-   "country": "ar",
-   "niche": "goods",
-   "requests7d": 39,
-   "requestsPrev7d": 39,
-   "requestsPrev7dNormalized": 34,
-   "changePct": 14.7,
-   "requests30d": 118,
-   "chats": 22,
-   "topChats": [
-    {
-     "username": "rodyvargentine",
-     "title": "rodyvargentine",
-     "requests30d": 17
-    },
-    {
-     "username": "ruargentinabuy",
-     "title": "ruargentinabuy",
-     "requests30d": 12
-    },
-    {
-     "username": "baraholka1baires",
-     "title": "baraholka1baires",
+     "username": "turkiya_savol",
+     "title": "turkiya_savol",
      "requests30d": 10
+    },
+    {
+     "username": "kavkaz_gruzi",
+     "title": "kavkaz_gruzi",
+     "requests30d": 8
     }
    ]
   },
   {
    "country": "fr",
    "niche": "real-estate",
-   "requests7d": 38,
-   "requestsPrev7d": 55,
-   "requestsPrev7dNormalized": 48,
-   "changePct": -20.8,
+   "requests7d": 34,
+   "requestsPrev7d": 54,
+   "requestsPrev7dNormalized": 44,
+   "changePct": -22.7,
    "requests30d": 200,
    "chats": 36,
    "topChats": [
@@ -3561,39 +3507,66 @@
    ]
   },
   {
-   "country": "us",
-   "niche": "freight",
-   "requests7d": 38,
-   "requestsPrev7d": 46,
-   "requestsPrev7dNormalized": 40,
-   "changePct": -5.0,
-   "requests30d": 191,
-   "chats": 34,
+   "country": "al",
+   "niche": "goods",
+   "requests7d": 34,
+   "requestsPrev7d": 42,
+   "requestsPrev7dNormalized": 34,
+   "changePct": 0.0,
+   "requests30d": 164,
+   "chats": 15,
    "topChats": [
     {
-     "username": "fleetmanagers",
-     "title": "fleetmanagers",
-     "requests30d": 56
+     "username": "albaniavlore",
+     "title": "albaniavlore",
+     "requests30d": 52
     },
     {
-     "username": "uzbegimamerica",
-     "title": "uzbegimamerica",
-     "requests30d": 48
+     "username": "ukraine_in_durres",
+     "title": "ukraine_in_durres",
+     "requests30d": 33
     },
     {
-     "username": "truck_driver_us",
-     "title": "truck_driver_us",
-     "requests30d": 29
+     "username": "albaniaukraine",
+     "title": "albaniaukraine",
+     "requests30d": 31
+    }
+   ]
+  },
+  {
+   "country": "ar",
+   "niche": "goods",
+   "requests7d": 34,
+   "requestsPrev7d": 41,
+   "requestsPrev7dNormalized": 34,
+   "changePct": 0.0,
+   "requests30d": 119,
+   "chats": 23,
+   "topChats": [
+    {
+     "username": "rodyvargentine",
+     "title": "rodyvargentine",
+     "requests30d": 17
+    },
+    {
+     "username": "ruargentinabuy",
+     "title": "ruargentinabuy",
+     "requests30d": 12
+    },
+    {
+     "username": "baraholka1baires",
+     "title": "baraholka1baires",
+     "requests30d": 10
     }
    ]
   },
   {
    "country": "kr",
    "niche": "goods",
-   "requests7d": 38,
-   "requestsPrev7d": 48,
-   "requestsPrev7dNormalized": 42,
-   "changePct": -9.5,
+   "requests7d": 34,
+   "requestsPrev7d": 42,
+   "requestsPrev7dNormalized": 34,
+   "changePct": 0.0,
    "requests30d": 108,
    "chats": 23,
    "topChats": [
@@ -3615,13 +3588,40 @@
    ]
   },
   {
+   "country": "us",
+   "niche": "freight",
+   "requests7d": 33,
+   "requestsPrev7d": 49,
+   "requestsPrev7dNormalized": 40,
+   "changePct": -17.5,
+   "requests30d": 193,
+   "chats": 34,
+   "topChats": [
+    {
+     "username": "fleetmanagers",
+     "title": "fleetmanagers",
+     "requests30d": 56
+    },
+    {
+     "username": "uzbegimamerica",
+     "title": "uzbegimamerica",
+     "requests30d": 48
+    },
+    {
+     "username": "truck_driver_us",
+     "title": "truck_driver_us",
+     "requests30d": 30
+    }
+   ]
+  },
+  {
    "country": "kz",
    "niche": "real-estate",
-   "requests7d": 37,
+   "requests7d": 33,
    "requestsPrev7d": 51,
-   "requestsPrev7dNormalized": 44,
-   "changePct": -15.9,
-   "requests30d": 173,
+   "requestsPrev7dNormalized": 42,
+   "changePct": -21.4,
+   "requests30d": 176,
    "chats": 41,
    "topChats": [
     {
@@ -3642,46 +3642,19 @@
    ]
   },
   {
-   "country": "tr",
-   "niche": "freight",
-   "requests7d": 37,
-   "requestsPrev7d": 35,
-   "requestsPrev7dNormalized": 30,
-   "changePct": 23.3,
-   "requests30d": 154,
-   "chats": 95,
-   "topChats": [
-    {
-     "username": "ansor_muhojiriyn",
-     "title": "ansor_muhojiriyn",
-     "requests30d": 11
-    },
-    {
-     "username": "turkiya_savol",
-     "title": "turkiya_savol",
-     "requests30d": 10
-    },
-    {
-     "username": "kavkaz_gruzi",
-     "title": "kavkaz_gruzi",
-     "requests30d": 8
-    }
-   ]
-  },
-  {
    "country": "hu",
    "niche": "services",
-   "requests7d": 36,
-   "requestsPrev7d": 35,
-   "requestsPrev7dNormalized": 30,
-   "changePct": 20.0,
-   "requests30d": 147,
+   "requests7d": 33,
+   "requestsPrev7d": 33,
+   "requestsPrev7dNormalized": 27,
+   "changePct": 22.2,
+   "requests30d": 148,
    "chats": 13,
    "topChats": [
     {
      "username": "helpukraine_hungary",
      "title": "helpukraine_hungary",
-     "requests30d": 45
+     "requests30d": 46
     },
     {
      "username": "budapestchatik",
@@ -3696,122 +3669,14 @@
    ]
   },
   {
-   "country": "in",
-   "niche": "jobs",
-   "requests7d": 34,
-   "requestsPrev7d": 36,
-   "requestsPrev7dNormalized": 31,
-   "changePct": 9.7,
-   "requests30d": 154,
-   "chats": 76,
-   "topChats": [
-    {
-     "username": "jobs_in_bangalore",
-     "title": "jobs_in_bangalore",
-     "requests30d": 17
-    },
-    {
-     "username": "mhroomsindelhi",
-     "title": "mhroomsindelhi",
-     "requests30d": 10
-    },
-    {
-     "username": "only_traff",
-     "title": "only_traff",
-     "requests30d": 9
-    }
-   ]
-  },
-  {
-   "country": "sk",
-   "niche": "goods",
-   "requests7d": 34,
-   "requestsPrev7d": 24,
-   "requestsPrev7dNormalized": 21,
-   "changePct": 61.9,
-   "requests30d": 107,
-   "chats": 17,
-   "topChats": [
-    {
-     "username": "arendabratislava",
-     "title": "arendabratislava",
-     "requests30d": 16
-    },
-    {
-     "username": "slovakiatop1",
-     "title": "slovakiatop1",
-     "requests30d": 16
-    },
-    {
-     "username": "tuke_hack",
-     "title": "tuke_hack",
-     "requests30d": 15
-    }
-   ]
-  },
-  {
-   "country": "gb",
-   "niche": "real-estate",
-   "requests7d": 32,
-   "requestsPrev7d": 37,
-   "requestsPrev7dNormalized": 32,
-   "changePct": 0.0,
-   "requests30d": 178,
-   "chats": 34,
-   "topChats": [
-    {
-     "username": "uzbekistansocietyintheuk",
-     "title": "uzbekistansocietyintheuk",
-     "requests30d": 55
-    },
-    {
-     "username": "house_uauk",
-     "title": "house_uauk",
-     "requests30d": 23
-    },
-    {
-     "username": "jobsinlondonua",
-     "title": "jobsinlondonua",
-     "requests30d": 15
-    }
-   ]
-  },
-  {
-   "country": "pl",
-   "niche": "real-estate",
-   "requests7d": 32,
-   "requestsPrev7d": 49,
-   "requestsPrev7dNormalized": 43,
-   "changePct": -25.6,
-   "requests30d": 150,
-   "chats": 63,
-   "topChats": [
-    {
-     "username": "polshadagi_ozbeklar",
-     "title": "polshadagi_ozbeklar",
-     "requests30d": 14
-    },
-    {
-     "username": "warszawakvartira",
-     "title": "warszawakvartira",
-     "requests30d": 12
-    },
-    {
-     "username": "belastok_chat",
-     "title": "belastok_chat",
-     "requests30d": 12
-    }
-   ]
-  },
-  {
    "country": "tj",
    "niche": "services",
-   "requests7d": 32,
-   "requestsPrev7d": 23,
-   "requestsPrev7dNormalized": 20,
-   "changePct": 60.0,
-   "requests30d": 83,
-   "chats": 38,
+   "requests7d": 33,
+   "requestsPrev7d": 18,
+   "requestsPrev7dNormalized": 15,
+   "changePct": 120.0,
+   "requests30d": 84,
+   "chats": 39,
    "topChats": [
     {
      "username": "sokin_makon_tjm",
@@ -3831,14 +3696,95 @@
    ]
   },
   {
+   "country": "nl",
+   "niche": "goods",
+   "requests7d": 32,
+   "requestsPrev7d": 43,
+   "requestsPrev7dNormalized": 35,
+   "changePct": -8.6,
+   "requests30d": 130,
+   "chats": 27,
+   "topChats": [
+    {
+     "username": "choyxonacommm",
+     "title": "choyxonacommm",
+     "requests30d": 46
+    },
+    {
+     "username": "bnl_baraholka",
+     "title": "bnl_baraholka",
+     "requests30d": 20
+    },
+    {
+     "username": "parentsinbenelux",
+     "title": "parentsinbenelux",
+     "requests30d": 14
+    }
+   ]
+  },
+  {
+   "country": "at",
+   "niche": "real-estate",
+   "requests7d": 31,
+   "requestsPrev7d": 73,
+   "requestsPrev7dNormalized": 60,
+   "changePct": -48.3,
+   "requests30d": 221,
+   "chats": 26,
+   "topChats": [
+    {
+     "username": "immowien",
+     "title": "immowien",
+     "requests30d": 86
+    },
+    {
+     "username": "qgzojezjescwnjzk",
+     "title": "qgzojezjescwnjzk",
+     "requests30d": 38
+    },
+    {
+     "username": "wzaemodopomoga",
+     "title": "wzaemodopomoga",
+     "requests30d": 31
+    }
+   ]
+  },
+  {
+   "country": "sk",
+   "niche": "goods",
+   "requests7d": 30,
+   "requestsPrev7d": 28,
+   "requestsPrev7dNormalized": 23,
+   "changePct": 30.4,
+   "requests30d": 108,
+   "chats": 18,
+   "topChats": [
+    {
+     "username": "arendabratislava",
+     "title": "arendabratislava",
+     "requests30d": 16
+    },
+    {
+     "username": "slovakiatop1",
+     "title": "slovakiatop1",
+     "requests30d": 15
+    },
+    {
+     "username": "tuke_hack",
+     "title": "tuke_hack",
+     "requests30d": 15
+    }
+   ]
+  },
+  {
    "country": "es",
    "niche": "jobs",
-   "requests7d": 31,
-   "requestsPrev7d": 55,
-   "requestsPrev7dNormalized": 48,
-   "changePct": -35.4,
-   "requests30d": 202,
-   "chats": 61,
+   "requests7d": 29,
+   "requestsPrev7d": 48,
+   "requestsPrev7dNormalized": 39,
+   "changePct": -25.6,
+   "requests30d": 203,
+   "chats": 62,
    "topChats": [
     {
      "username": "alicantetop",
@@ -3858,66 +3804,39 @@
    ]
   },
   {
-   "country": "th",
-   "niche": "jobs",
-   "requests7d": 31,
+   "country": "pl",
+   "niche": "real-estate",
+   "requests7d": 29,
    "requestsPrev7d": 46,
-   "requestsPrev7dNormalized": 40,
-   "changePct": -22.5,
-   "requests30d": 155,
-   "chats": 87,
+   "requestsPrev7dNormalized": 38,
+   "changePct": -23.7,
+   "requests30d": 151,
+   "chats": 63,
    "topChats": [
     {
-     "username": "tailand_rabota",
-     "title": "tailand_rabota",
-     "requests30d": 15
-    },
-    {
-     "username": "nannyphuket23",
-     "title": "nannyphuket23",
-     "requests30d": 9
-    },
-    {
-     "username": "phuket_work",
-     "title": "phuket_work",
-     "requests30d": 9
-    }
-   ]
-  },
-  {
-   "country": "nl",
-   "niche": "goods",
-   "requests7d": 31,
-   "requestsPrev7d": 47,
-   "requestsPrev7dNormalized": 41,
-   "changePct": -24.4,
-   "requests30d": 126,
-   "chats": 27,
-   "topChats": [
-    {
-     "username": "choyxonacommm",
-     "title": "choyxonacommm",
-     "requests30d": 42
-    },
-    {
-     "username": "bnl_baraholka",
-     "title": "bnl_baraholka",
-     "requests30d": 20
-    },
-    {
-     "username": "parentsinbenelux",
-     "title": "parentsinbenelux",
+     "username": "polshadagi_ozbeklar",
+     "title": "polshadagi_ozbeklar",
      "requests30d": 14
+    },
+    {
+     "username": "warszawakvartira",
+     "title": "warszawakvartira",
+     "requests30d": 13
+    },
+    {
+     "username": "belastok_chat",
+     "title": "belastok_chat",
+     "requests30d": 12
     }
    ]
   },
   {
    "country": "pt",
    "niche": "goods",
-   "requests7d": 30,
-   "requestsPrev7d": 24,
-   "requestsPrev7dNormalized": 21,
-   "changePct": 42.9,
+   "requests7d": 28,
+   "requestsPrev7d": 22,
+   "requestsPrev7dNormalized": 18,
+   "changePct": 55.6,
    "requests30d": 161,
    "chats": 23,
    "topChats": [
@@ -3939,46 +3858,19 @@
    ]
   },
   {
-   "country": "md",
-   "niche": "jobs",
-   "requests7d": 30,
-   "requestsPrev7d": 16,
-   "requestsPrev7dNormalized": 14,
-   "changePct": 114.3,
-   "requests30d": 75,
-   "chats": 21,
-   "topChats": [
-    {
-     "username": "rabota_v_pmr",
-     "title": "rabota_v_pmr",
-     "requests30d": 29
-    },
-    {
-     "username": "pmr_com",
-     "title": "pmr_com",
-     "requests30d": 9
-    },
-    {
-     "username": "lucruchisinaumoldova",
-     "title": "lucruchisinaumoldova",
-     "requests30d": 6
-    }
-   ]
-  },
-  {
    "country": "eg",
    "niche": "real-estate",
-   "requests7d": 29,
-   "requestsPrev7d": 52,
-   "requestsPrev7dNormalized": 45,
-   "changePct": -35.6,
-   "requests30d": 190,
+   "requests7d": 27,
+   "requestsPrev7d": 45,
+   "requestsPrev7dNormalized": 37,
+   "changePct": -27.0,
+   "requests30d": 191,
    "chats": 23,
    "topChats": [
     {
      "username": "dahabchat",
      "title": "dahabchat",
-     "requests30d": 63
+     "requests30d": 64
     },
     {
      "username": "hurghadalive",
@@ -3993,83 +3885,56 @@
    ]
   },
   {
-   "country": "ch",
-   "niche": "goods",
-   "requests7d": 29,
-   "requestsPrev7d": 21,
-   "requestsPrev7dNormalized": 18,
-   "changePct": 61.1,
-   "requests30d": 95,
-   "chats": 21,
-   "topChats": [
-    {
-     "username": "uncommercial_bielbienne",
-     "title": "uncommercial_bielbienne",
-     "requests30d": 23
-    },
-    {
-     "username": "buyandsellzh",
-     "title": "buyandsellzh",
-     "requests30d": 20
-    },
-    {
-     "username": "unkommerziellermarktsg",
-     "title": "unkommerziellermarktsg",
-     "requests30d": 9
-    }
-   ]
-  },
-  {
-   "country": "kh",
-   "niche": "jobs",
-   "requests7d": 27,
-   "requestsPrev7d": 30,
-   "requestsPrev7dNormalized": 26,
-   "changePct": 3.8,
-   "requests30d": 118,
-   "chats": 14,
-   "topChats": [
-    {
-     "username": "teachingjobinphnompenh",
-     "title": "teachingjobinphnompenh",
-     "requests30d": 41
-    },
-    {
-     "username": "firsthr",
-     "title": "firsthr",
-     "requests30d": 23
-    },
-    {
-     "username": "jobs_cambodia",
-     "title": "jobs_cambodia",
-     "requests30d": 18
-    }
-   ]
-  },
-  {
-   "country": "be",
+   "country": "gb",
    "niche": "real-estate",
    "requests7d": 27,
-   "requestsPrev7d": 37,
-   "requestsPrev7dNormalized": 32,
-   "changePct": -15.6,
-   "requests30d": 108,
-   "chats": 13,
+   "requestsPrev7d": 36,
+   "requestsPrev7dNormalized": 30,
+   "changePct": -10.0,
+   "requests30d": 178,
+   "chats": 34,
    "topChats": [
     {
-     "username": "belgiumforall",
-     "title": "belgiumforall",
-     "requests30d": 24
+     "username": "uzbekistansocietyintheuk",
+     "title": "uzbekistansocietyintheuk",
+     "requests30d": 55
     },
     {
-     "username": "ua_belgium",
-     "title": "ua_belgium",
-     "requests30d": 21
+     "username": "house_uauk",
+     "title": "house_uauk",
+     "requests30d": 23
     },
     {
-     "username": "belgiumtop1",
-     "title": "belgiumtop1",
-     "requests30d": 13
+     "username": "jobsinlondonua",
+     "title": "jobsinlondonua",
+     "requests30d": 15
+    }
+   ]
+  },
+  {
+   "country": "in",
+   "niche": "jobs",
+   "requests7d": 27,
+   "requestsPrev7d": 39,
+   "requestsPrev7dNormalized": 32,
+   "changePct": -15.6,
+   "requests30d": 154,
+   "chats": 76,
+   "topChats": [
+    {
+     "username": "jobs_in_bangalore",
+     "title": "jobs_in_bangalore",
+     "requests30d": 17
+    },
+    {
+     "username": "mhroomsindelhi",
+     "title": "mhroomsindelhi",
+     "requests30d": 10
+    },
+    {
+     "username": "only_traff",
+     "title": "only_traff",
+     "requests30d": 9
     }
    ]
   },
@@ -4077,9 +3942,9 @@
    "country": "ie",
    "niche": "real-estate",
    "requests7d": 27,
-   "requestsPrev7d": 32,
-   "requestsPrev7dNormalized": 28,
-   "changePct": -3.6,
+   "requestsPrev7d": 29,
+   "requestsPrev7dNormalized": 24,
+   "changePct": 12.5,
    "requests30d": 93,
    "chats": 12,
    "topChats": [
@@ -4101,29 +3966,29 @@
    ]
   },
   {
-   "country": "cz",
-   "niche": "real-estate",
-   "requests7d": 26,
-   "requestsPrev7d": 50,
-   "requestsPrev7dNormalized": 43,
-   "changePct": -39.5,
-   "requests30d": 150,
-   "chats": 39,
+   "country": "md",
+   "niche": "jobs",
+   "requests7d": 27,
+   "requestsPrev7d": 21,
+   "requestsPrev7dNormalized": 17,
+   "changePct": 58.8,
+   "requests30d": 77,
+   "chats": 21,
    "topChats": [
     {
-     "username": "pruzbegim",
-     "title": "pruzbegim",
-     "requests30d": 51
+     "username": "rabota_v_pmr",
+     "title": "rabota_v_pmr",
+     "requests30d": 29
     },
     {
-     "username": "bazarplz",
-     "title": "bazarplz",
-     "requests30d": 14
+     "username": "pmr_com",
+     "title": "pmr_com",
+     "requests30d": 10
     },
     {
-     "username": "pragarobota",
-     "title": "pragarobota",
-     "requests30d": 9
+     "username": "lucruchisinaumoldova",
+     "title": "lucruchisinaumoldova",
+     "requests30d": 6
     }
    ]
   },
@@ -4131,9 +3996,9 @@
    "country": "be",
    "niche": "services",
    "requests7d": 26,
-   "requestsPrev7d": 47,
-   "requestsPrev7dNormalized": 41,
-   "changePct": -36.6,
+   "requestsPrev7d": 43,
+   "requestsPrev7dNormalized": 35,
+   "changePct": -25.7,
    "requests30d": 134,
    "chats": 22,
    "topChats": [
@@ -4155,66 +4020,120 @@
    ]
   },
   {
-   "country": "ph",
-   "niche": "jobs",
-   "requests7d": 24,
-   "requestsPrev7d": 35,
+   "country": "be",
+   "niche": "real-estate",
+   "requests7d": 25,
+   "requestsPrev7d": 36,
    "requestsPrev7dNormalized": 30,
-   "changePct": -20.0,
-   "requests30d": 103,
-   "chats": 21,
+   "changePct": -16.7,
+   "requests30d": 109,
+   "chats": 13,
    "topChats": [
     {
-     "username": "pogojobhunting2026",
-     "title": "pogojobhunting2026",
-     "requests30d": 27
+     "username": "belgiumforall",
+     "title": "belgiumforall",
+     "requests30d": 24
     },
     {
-     "username": "pogo_jobhunting",
-     "title": "pogo_jobhunting",
-     "requests30d": 16
+     "username": "ua_belgium",
+     "title": "ua_belgium",
+     "requests30d": 21
     },
     {
-     "username": "shaftofmjobs",
-     "title": "shaftofmjobs",
-     "requests30d": 14
+     "username": "belgiumtop1",
+     "title": "belgiumtop1",
+     "requests30d": 13
     }
    ]
   },
   {
-   "country": "se",
-   "niche": "services",
+   "country": "kh",
+   "niche": "jobs",
    "requests7d": 24,
-   "requestsPrev7d": 35,
-   "requestsPrev7dNormalized": 30,
-   "changePct": -20.0,
-   "requests30d": 98,
-   "chats": 13,
+   "requestsPrev7d": 32,
+   "requestsPrev7dNormalized": 26,
+   "changePct": -7.7,
+   "requests30d": 121,
+   "chats": 14,
    "topChats": [
     {
-     "username": "swework",
-     "title": "swework",
-     "requests30d": 19
+     "username": "teachingjobinphnompenh",
+     "title": "teachingjobinphnompenh",
+     "requests30d": 41
     },
     {
-     "username": "shvetsiyadagiuzbeklar_rasmiy",
-     "title": "shvetsiyadagiuzbeklar_rasmiy",
-     "requests30d": 14
+     "username": "firsthr",
+     "title": "firsthr",
+     "requests30d": 23
     },
     {
-     "username": "ukr_in_stockholm",
-     "title": "ukr_in_stockholm",
-     "requests30d": 13
+     "username": "jobs_cambodia",
+     "title": "jobs_cambodia",
+     "requests30d": 18
+    }
+   ]
+  },
+  {
+   "country": "ch",
+   "niche": "goods",
+   "requests7d": 21,
+   "requestsPrev7d": 29,
+   "requestsPrev7dNormalized": 24,
+   "changePct": -12.5,
+   "requests30d": 95,
+   "chats": 21,
+   "topChats": [
+    {
+     "username": "uncommercial_bielbienne",
+     "title": "uncommercial_bielbienne",
+     "requests30d": 23
+    },
+    {
+     "username": "buyandsellzh",
+     "title": "buyandsellzh",
+     "requests30d": 20
+    },
+    {
+     "username": "unkommerziellermarktsg",
+     "title": "unkommerziellermarktsg",
+     "requests30d": 9
+    }
+   ]
+  },
+  {
+   "country": "lv",
+   "niche": "goods",
+   "requests7d": 21,
+   "requestsPrev7d": 20,
+   "requestsPrev7dNormalized": 16,
+   "changePct": 31.2,
+   "requests30d": 87,
+   "chats": 7,
+   "topChats": [
+    {
+     "username": "daugavpilsbarahollka",
+     "title": "daugavpilsbarahollka",
+     "requests30d": 71
+    },
+    {
+     "username": "daugavpils_tc",
+     "title": "daugavpils_tc",
+     "requests30d": 9
+    },
+    {
+     "username": "workineup",
+     "title": "workineup",
+     "requests30d": 3
     }
    ]
   },
   {
    "country": "fr",
    "niche": "goods",
-   "requests7d": 24,
-   "requestsPrev7d": 28,
+   "requests7d": 21,
+   "requestsPrev7d": 29,
    "requestsPrev7dNormalized": 24,
-   "changePct": 0.0,
+   "changePct": -12.5,
    "requests30d": 83,
    "chats": 30,
    "topChats": [
@@ -4236,12 +4155,336 @@
    ]
   },
   {
+   "country": "cz",
+   "niche": "real-estate",
+   "requests7d": 20,
+   "requestsPrev7d": 54,
+   "requestsPrev7dNormalized": 44,
+   "changePct": -54.5,
+   "requests30d": 150,
+   "chats": 39,
+   "topChats": [
+    {
+     "username": "pruzbegim",
+     "title": "pruzbegim",
+     "requests30d": 51
+    },
+    {
+     "username": "bazarplz",
+     "title": "bazarplz",
+     "requests30d": 14
+    },
+    {
+     "username": "pragarobota",
+     "title": "pragarobota",
+     "requests30d": 9
+    }
+   ]
+  },
+  {
+   "country": "se",
+   "niche": "services",
+   "requests7d": 20,
+   "requestsPrev7d": 34,
+   "requestsPrev7dNormalized": 28,
+   "changePct": -28.6,
+   "requests30d": 98,
+   "chats": 13,
+   "topChats": [
+    {
+     "username": "swework",
+     "title": "swework",
+     "requests30d": 19
+    },
+    {
+     "username": "shvetsiyadagiuzbeklar_rasmiy",
+     "title": "shvetsiyadagiuzbeklar_rasmiy",
+     "requests30d": 14
+    },
+    {
+     "username": "ukr_in_stockholm",
+     "title": "ukr_in_stockholm",
+     "requests30d": 13
+    }
+   ]
+  },
+  {
+   "country": "tz",
+   "niche": "services",
+   "requests7d": 20,
+   "requestsPrev7d": 16,
+   "requestsPrev7dNormalized": 13,
+   "changePct": 53.8,
+   "requests30d": 70,
+   "chats": 6,
+   "topChats": [
+    {
+     "username": "zanzibar_island",
+     "title": "zanzibar_island",
+     "requests30d": 39
+    },
+    {
+     "username": "zanzibar4",
+     "title": "zanzibar4",
+     "requests30d": 25
+    },
+    {
+     "username": "proshezanzibar",
+     "title": "proshezanzibar",
+     "requests30d": 2
+    }
+   ]
+  },
+  {
+   "country": "id",
+   "niche": "jobs",
+   "requests7d": 19,
+   "requestsPrev7d": 18,
+   "requestsPrev7dNormalized": 15,
+   "changePct": 26.7,
+   "requests30d": 105,
+   "chats": 64,
+   "topChats": [
+    {
+     "username": "lowongan_indonesia",
+     "title": "lowongan_indonesia",
+     "requests30d": 10
+    },
+    {
+     "username": "balichatservices",
+     "title": "balichatservices",
+     "requests30d": 9
+    },
+    {
+     "username": "baliktoletit",
+     "title": "baliktoletit",
+     "requests30d": 6
+    }
+   ]
+  },
+  {
+   "country": "cn",
+   "niche": "real-estate",
+   "requests7d": 19,
+   "requestsPrev7d": 20,
+   "requestsPrev7dNormalized": 16,
+   "changePct": 18.8,
+   "requests30d": 102,
+   "chats": 12,
+   "topChats": [
+    {
+     "username": "guangzhouchina",
+     "title": "guangzhouchina",
+     "requests30d": 59
+    },
+    {
+     "username": "hainan_kitaj",
+     "title": "hainan_kitaj",
+     "requests30d": 13
+    },
+    {
+     "username": "russiansinchina",
+     "title": "russiansinchina",
+     "requests30d": 6
+    }
+   ]
+  },
+  {
+   "country": "mv",
+   "niche": "services",
+   "requests7d": 19,
+   "requestsPrev7d": 12,
+   "requestsPrev7dNormalized": 10,
+   "changePct": 90.0,
+   "requests30d": 73,
+   "chats": 9,
+   "topChats": [
+    {
+     "username": "maldives_hotels_travelask",
+     "title": "maldives_hotels_travelask",
+     "requests30d": 22
+    },
+    {
+     "username": "thoddoomaldives",
+     "title": "thoddoomaldives",
+     "requests30d": 21
+    },
+    {
+     "username": "maldivyc",
+     "title": "maldivyc",
+     "requests30d": 13
+    }
+   ]
+  },
+  {
+   "country": "th",
+   "niche": "jobs",
+   "requests7d": 18,
+   "requestsPrev7d": 58,
+   "requestsPrev7dNormalized": 48,
+   "changePct": -62.5,
+   "requests30d": 157,
+   "chats": 87,
+   "topChats": [
+    {
+     "username": "tailand_rabota",
+     "title": "tailand_rabota",
+     "requests30d": 16
+    },
+    {
+     "username": "nannyphuket23",
+     "title": "nannyphuket23",
+     "requests30d": 9
+    },
+    {
+     "username": "phuket_work",
+     "title": "phuket_work",
+     "requests30d": 9
+    }
+   ]
+  },
+  {
+   "country": "ph",
+   "niche": "jobs",
+   "requests7d": 18,
+   "requestsPrev7d": 33,
+   "requestsPrev7dNormalized": 27,
+   "changePct": -33.3,
+   "requests30d": 103,
+   "chats": 21,
+   "topChats": [
+    {
+     "username": "pogojobhunting2026",
+     "title": "pogojobhunting2026",
+     "requests30d": 27
+    },
+    {
+     "username": "pogo_jobhunting",
+     "title": "pogo_jobhunting",
+     "requests30d": 16
+    },
+    {
+     "username": "shaftofmjobs",
+     "title": "shaftofmjobs",
+     "requests30d": 14
+    }
+   ]
+  },
+  {
+   "country": "bg",
+   "niche": "jobs",
+   "requests7d": 18,
+   "requestsPrev7d": 25,
+   "requestsPrev7dNormalized": 21,
+   "changePct": -14.3,
+   "requests30d": 87,
+   "chats": 48,
+   "topChats": [
+    {
+     "username": "uamominvarna",
+     "title": "uamominvarna",
+     "requests30d": 7
+    },
+    {
+     "username": "ukraina_bulgaria",
+     "title": "ukraina_bulgaria",
+     "requests30d": 6
+    },
+    {
+     "username": "bolgariyadagiuzbeklar_rasmiy",
+     "title": "bolgariyadagiuzbeklar_rasmiy",
+     "requests30d": 5
+    }
+   ]
+  },
+  {
+   "country": "ie",
+   "niche": "goods",
+   "requests7d": 18,
+   "requestsPrev7d": 18,
+   "requestsPrev7dNormalized": 15,
+   "changePct": 20.0,
+   "requests30d": 77,
+   "chats": 20,
+   "topChats": [
+    {
+     "username": "airsoftbuyselltrade",
+     "title": "airsoftbuyselltrade",
+     "requests30d": 17
+    },
+    {
+     "username": "garage_sale_ie",
+     "title": "garage_sale_ie",
+     "requests30d": 17
+    },
+    {
+     "username": "corkukrainians",
+     "title": "corkukrainians",
+     "requests30d": 10
+    }
+   ]
+  },
+  {
+   "country": "bd",
+   "niche": "services",
+   "requests7d": 18,
+   "requestsPrev7d": 9,
+   "requestsPrev7dNormalized": 7,
+   "changePct": 157.1,
+   "requests30d": 69,
+   "chats": 26,
+   "topChats": [
+    {
+     "username": "snbuysellzone",
+     "title": "snbuysellzone",
+     "requests30d": 13
+    },
+    {
+     "username": "buy_sell_bangladesh_fh",
+     "title": "buy_sell_bangladesh_fh",
+     "requests30d": 8
+    },
+    {
+     "username": "greencitynrb",
+     "title": "greencitynrb",
+     "requests30d": 8
+    }
+   ]
+  },
+  {
+   "country": "kg",
+   "niche": "freight",
+   "requests7d": 18,
+   "requestsPrev7d": 10,
+   "requestsPrev7dNormalized": 8,
+   "changePct": 125.0,
+   "requests30d": 52,
+   "chats": 44,
+   "topChats": [
+    {
+     "username": "worldlogistic",
+     "title": "worldlogistic",
+     "requests30d": 4
+    },
+    {
+     "username": "yuk_markazi_gruupa",
+     "title": "yuk_markazi_gruupa",
+     "requests30d": 4
+    },
+    {
+     "username": "globalfreightexchange",
+     "title": "globalfreightexchange",
+     "requests30d": 2
+    }
+   ]
+  },
+  {
    "country": "gr",
    "niche": "services",
-   "requests7d": 21,
-   "requestsPrev7d": 32,
+   "requests7d": 17,
+   "requestsPrev7d": 34,
    "requestsPrev7dNormalized": 28,
-   "changePct": -25.0,
+   "changePct": -39.3,
    "requests30d": 98,
    "chats": 14,
    "topChats": [
@@ -4265,10 +4508,10 @@
   {
    "country": "ro",
    "niche": "real-estate",
-   "requests7d": 21,
-   "requestsPrev7d": 28,
-   "requestsPrev7dNormalized": 24,
-   "changePct": -12.5,
+   "requests7d": 17,
+   "requestsPrev7d": 25,
+   "requestsPrev7dNormalized": 21,
+   "changePct": -19.0,
    "requests30d": 98,
    "chats": 22,
    "topChats": [
@@ -4290,93 +4533,12 @@
    ]
   },
   {
-   "country": "lv",
-   "niche": "goods",
-   "requests7d": 21,
-   "requestsPrev7d": 21,
-   "requestsPrev7dNormalized": 18,
-   "changePct": 16.7,
-   "requests30d": 86,
-   "chats": 7,
-   "topChats": [
-    {
-     "username": "daugavpilsbarahollka",
-     "title": "daugavpilsbarahollka",
-     "requests30d": 70
-    },
-    {
-     "username": "daugavpils_tc",
-     "title": "daugavpils_tc",
-     "requests30d": 9
-    },
-    {
-     "username": "workineup",
-     "title": "workineup",
-     "requests30d": 3
-    }
-   ]
-  },
-  {
-   "country": "mv",
-   "niche": "services",
-   "requests7d": 21,
-   "requestsPrev7d": 11,
-   "requestsPrev7dNormalized": 10,
-   "changePct": 110.0,
-   "requests30d": 73,
-   "chats": 9,
-   "topChats": [
-    {
-     "username": "maldives_hotels_travelask",
-     "title": "maldives_hotels_travelask",
-     "requests30d": 22
-    },
-    {
-     "username": "thoddoomaldives",
-     "title": "thoddoomaldives",
-     "requests30d": 21
-    },
-    {
-     "username": "maldivyc",
-     "title": "maldivyc",
-     "requests30d": 13
-    }
-   ]
-  },
-  {
-   "country": "cn",
-   "niche": "real-estate",
-   "requests7d": 20,
-   "requestsPrev7d": 17,
-   "requestsPrev7dNormalized": 15,
-   "changePct": 33.3,
-   "requests30d": 100,
-   "chats": 12,
-   "topChats": [
-    {
-     "username": "guangzhouchina",
-     "title": "guangzhouchina",
-     "requests30d": 57
-    },
-    {
-     "username": "hainan_kitaj",
-     "title": "hainan_kitaj",
-     "requests30d": 13
-    },
-    {
-     "username": "russiansinchina",
-     "title": "russiansinchina",
-     "requests30d": 6
-    }
-   ]
-  },
-  {
    "country": "kr",
    "niche": "real-estate",
-   "requests7d": 19,
-   "requestsPrev7d": 33,
-   "requestsPrev7dNormalized": 29,
-   "changePct": -34.5,
+   "requests7d": 17,
+   "requestsPrev7d": 27,
+   "requestsPrev7dNormalized": 22,
+   "changePct": -22.7,
    "requests30d": 84,
    "chats": 20,
    "topChats": [
@@ -4400,10 +4562,10 @@
   {
    "country": "gb",
    "niche": "goods",
-   "requests7d": 19,
-   "requestsPrev7d": 17,
-   "requestsPrev7dNormalized": 15,
-   "changePct": 26.7,
+   "requests7d": 16,
+   "requestsPrev7d": 16,
+   "requestsPrev7dNormalized": 13,
+   "changePct": 23.1,
    "requests30d": 77,
    "chats": 36,
    "topChats": [
@@ -4425,93 +4587,66 @@
    ]
   },
   {
-   "country": "ie",
-   "niche": "goods",
-   "requests7d": 19,
-   "requestsPrev7d": 19,
-   "requestsPrev7dNormalized": 17,
-   "changePct": 11.8,
-   "requests30d": 77,
-   "chats": 20,
+   "country": "sg",
+   "niche": "jobs",
+   "requests7d": 16,
+   "requestsPrev7d": 14,
+   "requestsPrev7dNormalized": 11,
+   "changePct": 45.5,
+   "requests30d": 76,
+   "chats": 13,
    "topChats": [
     {
-     "username": "airsoftbuyselltrade",
-     "title": "airsoftbuyselltrade",
-     "requests30d": 17
+     "username": "sgparcels",
+     "title": "sgparcels",
+     "requests30d": 59
     },
     {
-     "username": "garage_sale_ie",
-     "title": "garage_sale_ie",
-     "requests30d": 17
+     "username": "sgsecurityofficers",
+     "title": "sgsecurityofficers",
+     "requests30d": 3
     },
     {
-     "username": "corkukrainians",
-     "title": "corkukrainians",
-     "requests30d": 10
-    }
-   ]
-  },
-  {
-   "country": "tz",
-   "niche": "services",
-   "requests7d": 19,
-   "requestsPrev7d": 15,
-   "requestsPrev7dNormalized": 13,
-   "changePct": 46.2,
-   "requests30d": 67,
-   "chats": 6,
-   "topChats": [
-    {
-     "username": "zanzibar_island",
-     "title": "zanzibar_island",
-     "requests30d": 36
-    },
-    {
-     "username": "zanzibar4",
-     "title": "zanzibar4",
-     "requests30d": 25
-    },
-    {
-     "username": "proshezanzibar",
-     "title": "proshezanzibar",
+     "username": "sgparttimepro",
+     "title": "sgparttimepro",
      "requests30d": 2
     }
    ]
   },
   {
-   "country": "id",
-   "niche": "jobs",
-   "requests7d": 18,
-   "requestsPrev7d": 21,
-   "requestsPrev7dNormalized": 18,
-   "changePct": 0.0,
-   "requests30d": 102,
-   "chats": 62,
+   "country": "hu",
+   "niche": "real-estate",
+   "requests7d": 16,
+   "requestsPrev7d": 23,
+   "requestsPrev7dNormalized": 19,
+   "changePct": -15.8,
+   "requests30d": 61,
+   "chats": 9,
    "topChats": [
     {
-     "username": "lowongan_indonesia",
-     "title": "lowongan_indonesia",
-     "requests30d": 10
+     "username": "helpukraine_hungary",
+     "title": "helpukraine_hungary",
+     "requests30d": 18
     },
     {
-     "username": "balichatservices",
-     "title": "balichatservices",
+     "username": "kazakmagyar",
+     "title": "kazakmagyar",
+     "requests30d": 16
+    },
+    {
+     "username": "budapestchatik",
+     "title": "budapestchatik",
      "requests30d": 9
-    },
-    {
-     "username": "baliktoletit",
-     "title": "baliktoletit",
-     "requests30d": 6
     }
    ]
   },
   {
    "country": "il",
    "niche": "real-estate",
-   "requests7d": 17,
-   "requestsPrev7d": 12,
-   "requestsPrev7dNormalized": 10,
-   "changePct": 70.0,
+   "requests7d": 15,
+   "requestsPrev7d": 14,
+   "requestsPrev7dNormalized": 11,
+   "changePct": 36.4,
    "requests30d": 66,
    "chats": 16,
    "topChats": [
@@ -4533,12 +4668,39 @@
    ]
   },
   {
+   "country": "sa",
+   "niche": "freight",
+   "requests7d": 14,
+   "requestsPrev7d": 17,
+   "requestsPrev7dNormalized": 14,
+   "changePct": 0.0,
+   "requests30d": 73,
+   "chats": 7,
+   "topChats": [
+    {
+     "username": "saudiyaxizmatlar",
+     "title": "saudiyaxizmatlar",
+     "requests30d": 36
+    },
+    {
+     "username": "yuk_ksa",
+     "title": "yuk_ksa",
+     "requests30d": 16
+    },
+    {
+     "username": "saudiaru",
+     "title": "saudiaru",
+     "requests30d": 11
+    }
+   ]
+  },
+  {
    "country": "lv",
    "niche": "services",
-   "requests7d": 17,
-   "requestsPrev7d": 14,
-   "requestsPrev7dNormalized": 12,
-   "changePct": 41.7,
+   "requests7d": 14,
+   "requestsPrev7d": 17,
+   "requestsPrev7dNormalized": 14,
+   "changePct": 0.0,
    "requests30d": 63,
    "chats": 13,
    "topChats": [
@@ -4562,10 +4724,10 @@
   {
    "country": "pt",
    "niche": "real-estate",
-   "requests7d": 16,
-   "requestsPrev7d": 13,
-   "requestsPrev7dNormalized": 11,
-   "changePct": 45.5,
+   "requests7d": 13,
+   "requestsPrev7d": 15,
+   "requestsPrev7dNormalized": 12,
+   "changePct": 8.3,
    "requests30d": 81,
    "chats": 20,
    "topChats": [
@@ -4587,93 +4749,12 @@
    ]
   },
   {
-   "country": "bd",
-   "niche": "services",
-   "requests7d": 16,
-   "requestsPrev7d": 8,
-   "requestsPrev7dNormalized": 7,
-   "changePct": 128.6,
-   "requests30d": 65,
-   "chats": 25,
-   "topChats": [
-    {
-     "username": "snbuysellzone",
-     "title": "snbuysellzone",
-     "requests30d": 13
-    },
-    {
-     "username": "buy_sell_bangladesh_fh",
-     "title": "buy_sell_bangladesh_fh",
-     "requests30d": 8
-    },
-    {
-     "username": "greencitynrb",
-     "title": "greencitynrb",
-     "requests30d": 8
-    }
-   ]
-  },
-  {
-   "country": "hu",
-   "niche": "real-estate",
-   "requests7d": 16,
-   "requestsPrev7d": 20,
-   "requestsPrev7dNormalized": 17,
-   "changePct": -5.9,
-   "requests30d": 57,
-   "chats": 9,
-   "topChats": [
-    {
-     "username": "helpukraine_hungary",
-     "title": "helpukraine_hungary",
-     "requests30d": 17
-    },
-    {
-     "username": "kazakmagyar",
-     "title": "kazakmagyar",
-     "requests30d": 13
-    },
-    {
-     "username": "budapestchatik",
-     "title": "budapestchatik",
-     "requests30d": 9
-    }
-   ]
-  },
-  {
-   "country": "bg",
-   "niche": "jobs",
-   "requests7d": 15,
-   "requestsPrev7d": 27,
-   "requestsPrev7dNormalized": 23,
-   "changePct": -34.8,
-   "requests30d": 83,
-   "chats": 46,
-   "topChats": [
-    {
-     "username": "uamominvarna",
-     "title": "uamominvarna",
-     "requests30d": 7
-    },
-    {
-     "username": "ukraina_bulgaria",
-     "title": "ukraina_bulgaria",
-     "requests30d": 6
-    },
-    {
-     "username": "bolgariyadagiuzbeklar_rasmiy",
-     "title": "bolgariyadagiuzbeklar_rasmiy",
-     "requests30d": 5
-    }
-   ]
-  },
-  {
    "country": "rs",
    "niche": "jobs",
-   "requests7d": 15,
+   "requests7d": 13,
    "requestsPrev7d": 14,
-   "requestsPrev7dNormalized": 12,
-   "changePct": 25.0,
+   "requestsPrev7dNormalized": 11,
+   "changePct": 18.2,
    "requests30d": 80,
    "chats": 35,
    "topChats": [
@@ -4695,66 +4776,12 @@
    ]
   },
   {
-   "country": "tj",
-   "niche": "goods",
-   "requests7d": 13,
-   "requestsPrev7d": 32,
-   "requestsPrev7dNormalized": 28,
-   "changePct": -53.6,
-   "requests30d": 91,
-   "chats": 25,
-   "topChats": [
-    {
-     "username": "freefire_ta",
-     "title": "freefire_ta",
-     "requests30d": 62
-    },
-    {
-     "username": "sifatlitivarlarrishton",
-     "title": "sifatlitivarlarrishton",
-     "requests30d": 2
-    },
-    {
-     "username": "oieydgg8xhkynjji",
-     "title": "oieydgg8xhkynjji",
-     "requests30d": 2
-    }
-   ]
-  },
-  {
-   "country": "sa",
-   "niche": "freight",
-   "requests7d": 13,
-   "requestsPrev7d": 20,
-   "requestsPrev7dNormalized": 17,
-   "changePct": -23.5,
-   "requests30d": 72,
-   "chats": 7,
-   "topChats": [
-    {
-     "username": "saudiyaxizmatlar",
-     "title": "saudiyaxizmatlar",
-     "requests30d": 35
-    },
-    {
-     "username": "yuk_ksa",
-     "title": "yuk_ksa",
-     "requests30d": 16
-    },
-    {
-     "username": "saudiaru",
-     "title": "saudiaru",
-     "requests30d": 11
-    }
-   ]
-  },
-  {
    "country": "jp",
    "niche": "services",
    "requests7d": 12,
-   "requestsPrev7d": 14,
-   "requestsPrev7dNormalized": 12,
-   "changePct": 0.0,
+   "requestsPrev7d": 12,
+   "requestsPrev7dNormalized": 10,
+   "changePct": 20.0,
    "requests30d": 73,
    "chats": 18,
    "topChats": [
@@ -4776,39 +4803,12 @@
    ]
   },
   {
-   "country": "sg",
-   "niche": "jobs",
-   "requests7d": 12,
-   "requestsPrev7d": 14,
-   "requestsPrev7dNormalized": 12,
-   "changePct": 0.0,
-   "requests30d": 72,
-   "chats": 13,
-   "topChats": [
-    {
-     "username": "sgparcels",
-     "title": "sgparcels",
-     "requests30d": 55
-    },
-    {
-     "username": "sgsecurityofficers",
-     "title": "sgsecurityofficers",
-     "requests30d": 3
-    },
-    {
-     "username": "sgparttimepro",
-     "title": "sgparttimepro",
-     "requests30d": 2
-    }
-   ]
-  },
-  {
    "country": "jp",
    "niche": "goods",
    "requests7d": 11,
-   "requestsPrev7d": 7,
-   "requestsPrev7dNormalized": 6,
-   "changePct": 83.3,
+   "requestsPrev7d": 5,
+   "requestsPrev7dNormalized": 4,
+   "changePct": 175.0,
    "requests30d": 67,
    "chats": 18,
    "topChats": [
@@ -4830,41 +4830,14 @@
    ]
   },
   {
-   "country": "dk",
-   "niche": "services",
-   "requests7d": 11,
-   "requestsPrev7d": 18,
-   "requestsPrev7dNormalized": 16,
-   "changePct": -31.2,
-   "requests30d": 56,
-   "chats": 8,
-   "topChats": [
-    {
-     "username": "denmarktop1",
-     "title": "denmarktop1",
-     "requests30d": 21
-    },
-    {
-     "username": "ukrainiandenmark",
-     "title": "ukrainiandenmark",
-     "requests30d": 13
-    },
-    {
-     "username": "spedit2",
-     "title": "spedit2",
-     "requests30d": 8
-    }
-   ]
-  },
-  {
    "country": "pl",
    "niche": "freight",
-   "requests7d": 10,
-   "requestsPrev7d": 19,
-   "requestsPrev7dNormalized": 17,
-   "changePct": -41.2,
-   "requests30d": 50,
-   "chats": 31,
+   "requests7d": 11,
+   "requestsPrev7d": 13,
+   "requestsPrev7dNormalized": 11,
+   "changePct": 0.0,
+   "requests30d": 51,
+   "chats": 32,
    "topChats": [
     {
      "username": "terespol",
@@ -4884,12 +4857,66 @@
    ]
   },
   {
+   "country": "dk",
+   "niche": "services",
+   "requests7d": 10,
+   "requestsPrev7d": 18,
+   "requestsPrev7dNormalized": 15,
+   "changePct": -33.3,
+   "requests30d": 57,
+   "chats": 8,
+   "topChats": [
+    {
+     "username": "denmarktop1",
+     "title": "denmarktop1",
+     "requests30d": 22
+    },
+    {
+     "username": "ukrainiandenmark",
+     "title": "ukrainiandenmark",
+     "requests30d": 13
+    },
+    {
+     "username": "spedit2",
+     "title": "spedit2",
+     "requests30d": 8
+    }
+   ]
+  },
+  {
+   "country": "tj",
+   "niche": "goods",
+   "requests7d": 8,
+   "requestsPrev7d": 36,
+   "requestsPrev7dNormalized": 30,
+   "changePct": -73.3,
+   "requests30d": 91,
+   "chats": 25,
+   "topChats": [
+    {
+     "username": "freefire_ta",
+     "title": "freefire_ta",
+     "requests30d": 62
+    },
+    {
+     "username": "sifatlitivarlarrishton",
+     "title": "sifatlitivarlarrishton",
+     "requests30d": 2
+    },
+    {
+     "username": "oieydgg8xhkynjji",
+     "title": "oieydgg8xhkynjji",
+     "requests30d": 2
+    }
+   ]
+  },
+  {
    "country": "fi",
    "niche": "goods",
-   "requests7d": 9,
-   "requestsPrev7d": 26,
-   "requestsPrev7dNormalized": 23,
-   "changePct": -60.9,
+   "requests7d": 8,
+   "requestsPrev7d": 22,
+   "requestsPrev7dNormalized": 18,
+   "changePct": -55.6,
    "requests30d": 67,
    "chats": 5,
    "topChats": [
@@ -4913,12 +4940,12 @@
   {
    "country": "cn",
    "niche": "jobs",
-   "requests7d": 9,
-   "requestsPrev7d": 14,
+   "requests7d": 8,
+   "requestsPrev7d": 15,
    "requestsPrev7dNormalized": 12,
-   "changePct": -25.0,
-   "requests30d": 54,
-   "chats": 7,
+   "changePct": -33.3,
+   "requests30d": 55,
+   "chats": 8,
    "topChats": [
     {
      "username": "work_in_china_su",
@@ -4938,13 +4965,40 @@
    ]
   },
   {
+   "country": "mx",
+   "niche": "services",
+   "requests7d": 7,
+   "requestsPrev7d": 17,
+   "requestsPrev7dNormalized": 14,
+   "changePct": -50.0,
+   "requests30d": 50,
+   "chats": 18,
+   "topChats": [
+    {
+     "username": "rusoenmexico",
+     "title": "rusoenmexico",
+     "requests30d": 11
+    },
+    {
+     "username": "mexico_chat_go",
+     "title": "mexico_chat_go",
+     "requests30d": 6
+    },
+    {
+     "username": "cancun_chat_ru",
+     "title": "cancun_chat_ru",
+     "requests30d": 6
+    }
+   ]
+  },
+  {
    "country": "sk",
    "niche": "real-estate",
-   "requests7d": 7,
-   "requestsPrev7d": 29,
+   "requests7d": 6,
+   "requestsPrev7d": 30,
    "requestsPrev7dNormalized": 25,
-   "changePct": -72.0,
-   "requests30d": 86,
+   "changePct": -76.0,
+   "requests30d": 85,
    "chats": 18,
    "topChats": [
     {
@@ -4960,34 +5014,7 @@
     {
      "username": "tuke_hack",
      "title": "tuke_hack",
-     "requests30d": 14
-    }
-   ]
-  },
-  {
-   "country": "bd",
-   "niche": "goods",
-   "requests7d": 7,
-   "requestsPrev7d": 19,
-   "requestsPrev7dNormalized": 17,
-   "changePct": -58.8,
-   "requests30d": 67,
-   "chats": 25,
-   "topChats": [
-    {
-     "username": "buy_sell_shanto",
-     "title": "buy_sell_shanto",
-     "requests30d": 15
-    },
-    {
-     "username": "greencitynrb",
-     "title": "greencitynrb",
-     "requests30d": 14
-    },
-    {
-     "username": "buy_sell_bangladesh_fh",
-     "title": "buy_sell_bangladesh_fh",
-     "requests30d": 6
+     "requests30d": 13
     }
    ]
   },
@@ -4995,9 +5022,9 @@
    "country": "am",
    "niche": "jobs",
    "requests7d": 6,
-   "requestsPrev7d": 14,
-   "requestsPrev7dNormalized": 12,
-   "changePct": -50.0,
+   "requestsPrev7d": 11,
+   "requestsPrev7dNormalized": 9,
+   "changePct": -33.3,
    "requests30d": 68,
    "chats": 17,
    "topChats": [
@@ -5015,6 +5042,33 @@
      "username": "thereareworksinarmenia",
      "title": "thereareworksinarmenia",
      "requests30d": 5
+    }
+   ]
+  },
+  {
+   "country": "bd",
+   "niche": "goods",
+   "requests7d": 5,
+   "requestsPrev7d": 16,
+   "requestsPrev7dNormalized": 13,
+   "changePct": -61.5,
+   "requests30d": 67,
+   "chats": 25,
+   "topChats": [
+    {
+     "username": "buy_sell_shanto",
+     "title": "buy_sell_shanto",
+     "requests30d": 15
+    },
+    {
+     "username": "greencitynrb",
+     "title": "greencitynrb",
+     "requests30d": 14
+    },
+    {
+     "username": "buy_sell_bangladesh_fh",
+     "title": "buy_sell_bangladesh_fh",
+     "requests30d": 6
     }
    ]
   }
