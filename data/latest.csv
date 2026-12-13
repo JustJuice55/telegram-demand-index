@@ -1,190 +1,191 @@
 country,country_name,niche,requests7d,requestsPrev7d,requests30d,chats,share7d,sharePrev7d,top_chats,url
-ae,UAE,services,991,1030,4072,228,0.6554,0.6569,taxi_indubai kazakhindubai chat_dubai_group,https://tgden.com/en/intent/services/ae
-ae,UAE,real-estate,326,328,1466,158,0.2156,0.2092,rent_in_dubai kazakhindubai buyer_request,https://tgden.com/en/intent/real-estate/ae
-ae,UAE,goods,107,124,527,100,0.0708,0.0791,kazakhindubai dubaibaraholka chat_dubai_group,https://tgden.com/en/intent/goods/ae
-ae,UAE,jobs,88,86,389,132,0.0582,0.0548,kazakhindubai chat_dubai_group igamingjobhub,https://tgden.com/en/intent/jobs/ae
-al,Albania,services,68,91,339,17,0.6667,0.7000,albaniavlore albaniaukraine ukraine_in_durres,https://tgden.com/en/intent/services/al
-al,Albania,goods,34,39,166,15,0.3333,0.3000,albaniavlore ukraine_in_durres albaniaukraine,https://tgden.com/en/intent/goods/al
-am,Armenia,services,110,132,509,59,0.4583,0.4944,rusarmenia erevanmoms lifeindilijan,https://tgden.com/en/intent/services/am
-am,Armenia,goods,69,62,247,34,0.2875,0.2322,erevan5 yerevanplants baraxolka_in_armenia,https://tgden.com/en/intent/goods/am
-am,Armenia,real-estate,55,63,271,21,0.2292,0.2360,rent_comissionfree armeniacalling rusarmenia,https://tgden.com/en/intent/real-estate/am
-am,Armenia,jobs,6,10,68,17,0.0250,0.0375,armenia_rabota rusarmenia thereareworksinarmenia,https://tgden.com/en/intent/jobs/am
-ar,Argentina,services,65,80,302,27,0.6633,0.6667,russkie_v_argentine rodyvargentine russians_in_buenosaires,https://tgden.com/en/intent/services/ar
-ar,Argentina,goods,33,40,120,23,0.3367,0.3333,rodyvargentine ruargentinabuy baraholka1baires,https://tgden.com/en/intent/goods/ar
-at,Austria,services,98,146,494,42,0.7656,0.6887,qgzojezjescwnjzk austriapost rabota_at,https://tgden.com/en/intent/services/at
-at,Austria,real-estate,30,66,222,26,0.2344,0.3113,immowien qgzojezjescwnjzk wzaemodopomoga,https://tgden.com/en/intent/real-estate/at
-bd,Bangladesh,services,18,11,71,27,0.8182,0.4783,snbuysellzone buy_sell_bangladesh_fh greencitynrb,https://tgden.com/en/intent/services/bd
-bd,Bangladesh,goods,4,12,67,25,0.1818,0.5217,buy_sell_shanto greencitynrb buy_sell_bangladesh_fh,https://tgden.com/en/intent/goods/bd
-be,BE,real-estate,25,34,110,13,0.5102,0.4416,belgiumforall ua_belgium refugeesinbelgium,https://tgden.com/en/intent/real-estate/be
-be,BE,services,24,43,136,22,0.4898,0.5584,ukraincy_v_belgiyy ua_belgium ukrinbelgium,https://tgden.com/en/intent/services/be
-bg,Bulgaria,services,235,374,1355,91,0.6620,0.6825,uamominvarna autochat_bulgaria_ukraine ukrainplovdiv,https://tgden.com/en/intent/services/bg
-bg,Bulgaria,goods,51,69,260,47,0.1437,0.1259,uamominvarna pomoguotdam varna_vse_svoi,https://tgden.com/en/intent/goods/bg
-bg,Bulgaria,real-estate,48,82,249,53,0.1352,0.1496,milashvadim ukraina_bulgaria uamominvarna,https://tgden.com/en/intent/real-estate/bg
-bg,Bulgaria,jobs,21,23,90,49,0.0592,0.0420,uamominvarna ukraina_bulgaria ukrainplovdiv,https://tgden.com/en/intent/jobs/bg
-br,Brazil,services,92,101,386,26,0.6174,0.6433,brfloripa pochta_brazil brazil_for_you_floripa,https://tgden.com/en/intent/services/br
-br,Brazil,goods,57,56,236,32,0.3826,0.3567,brfloripa baraholka_brazil_for_you pcdofafa,https://tgden.com/en/intent/goods/br
-by,Belarus,services,1450,1802,6915,306,0.4523,0.4656,granica_bypl automarket granica_belarus_chat,https://tgden.com/en/intent/services/by
-by,Belarus,goods,1357,1438,5539,193,0.4233,0.3716,shop_eu gomel_vaper grodno_vapers,https://tgden.com/en/intent/goods/by
-by,Belarus,jobs,249,376,1467,111,0.0777,0.0972,rabota_v_minske13 workkminsk rabota_v_minske77,https://tgden.com/en/intent/jobs/by
-by,Belarus,real-estate,104,212,697,52,0.0324,0.0548,kvartira_minsk_by flattylocals nedvizhimostnb,https://tgden.com/en/intent/real-estate/by
-by,Belarus,freight,46,42,163,81,0.0143,0.0109,travelersminsk dostawka_eu_by dl_baraholka,https://tgden.com/en/intent/freight/by
-ca,Canada,services,38,45,231,44,1.0000,1.0000,uu_calgary prcuaet ukrkanada,https://tgden.com/en/intent/services/ca
-ch,Switzerland,services,52,56,239,35,0.7123,0.6667,bernukraine refugeesinswitzerland stgallenukraine,https://tgden.com/en/intent/services/ch
-ch,Switzerland,goods,21,28,96,21,0.2877,0.3333,uncommercial_bielbienne buyandsellzh unkommerziellermarktsg,https://tgden.com/en/intent/goods/ch
-cn,China,services,153,211,779,85,0.4984,0.5184,guangzhouchina hainan_kitaj kazakhi_v_kitae,https://tgden.com/en/intent/services/cn
-cn,China,goods,83,115,461,72,0.2704,0.2826,hainan_kitaj guangzhouchina hainantravelme,https://tgden.com/en/intent/goods/cn
-cn,China,freight,49,41,138,47,0.1596,0.1007,guangzhouchina nurzholychat gruz_china,https://tgden.com/en/intent/freight/cn
-cn,China,real-estate,16,22,102,12,0.0521,0.0541,guangzhouchina hainan_kitaj russiansinchina,https://tgden.com/en/intent/real-estate/cn
-cn,China,jobs,6,18,56,9,0.0195,0.0442,work_in_china_su guangzhouchina xitoydagiuzbeklar_rasmiy,https://tgden.com/en/intent/jobs/cn
-cy,Cyprus,services,215,377,1296,89,0.5322,0.5472,uacyprus cuprushelpers cyprus_femchat,https://tgden.com/en/intent/services/cy
-cy,Cyprus,goods,95,161,528,64,0.2351,0.2337,cyprus_femchat cyprusfleamarket kipr_pafos,https://tgden.com/en/intent/goods/cy
-cy,Cyprus,real-estate,56,61,299,41,0.1386,0.0885,uacyprus cyprusprop kibrisogrencileri,https://tgden.com/en/intent/real-estate/cy
-cy,Cyprus,jobs,38,90,313,27,0.0941,0.1306,cyprusithr uacyprus cuprushelpers,https://tgden.com/en/intent/jobs/cy
-cz,Czechia,jobs,84,134,424,81,0.4019,0.3930,pragarobota praga_robota_cz praha_robota_cz,https://tgden.com/en/intent/jobs/cz
-cz,Czechia,services,78,103,342,59,0.3732,0.3021,pruzbegim pragarobota czech_info_chat4,https://tgden.com/en/intent/services/cz
-cz,Czechia,goods,31,62,216,42,0.1483,0.1818,otdamdarompraha bazarplz pruzbegim,https://tgden.com/en/intent/goods/cz
-cz,Czechia,real-estate,16,42,150,39,0.0766,0.1232,pruzbegim bazarplz pragarobota,https://tgden.com/en/intent/real-estate/cz
-de,Germany,services,935,1412,5186,475,0.5712,0.5657,germaniyadagi_uzbeklarr ukr_augsburg_help perevodchiki_dresden,https://tgden.com/en/intent/services/de
-de,Germany,goods,439,681,2546,299,0.2682,0.2728,natuerlicheressourcengoe sharingiscaringhannover natuerlicheressourcenmarburg,https://tgden.com/en/intent/goods/de
-de,Germany,real-estate,210,298,1175,237,0.1283,0.1194,berlin_appartment ukr_augsburg_help wohnungenundzimmerberlin,https://tgden.com/en/intent/real-estate/de
-de,Germany,jobs,48,90,366,148,0.0293,0.0361,jobinde agenturfurarbeit nash_berlin_jobs,https://tgden.com/en/intent/jobs/de
-de,Germany,freight,5,15,50,38,0.0031,0.0060,deutscheukraine ukraine_dortmund chatikberlin,https://tgden.com/en/intent/freight/de
-dk,Denmark,services,7,21,57,8,1.0000,1.0000,denmarktop1 ukrainiandenmark spedit2,https://tgden.com/en/intent/services/dk
-ee,Estonia,services,34,56,151,20,1.0000,1.0000,otvezut perekupchat777 estrusbus,https://tgden.com/en/intent/services/ee
-eg,Egypt,services,153,173,700,48,0.6511,0.6092,dahabchat egypt_hotels_travelask hurghadalive,https://tgden.com/en/intent/services/eg
-eg,Egypt,goods,57,63,257,32,0.2426,0.2218,dahabchat hurghadalive khurgadab,https://tgden.com/en/intent/goods/eg
-eg,Egypt,real-estate,25,48,193,24,0.1064,0.1690,dahabchat hurghadalive dahabforum,https://tgden.com/en/intent/real-estate/eg
-es,Spain,services,320,493,1735,172,0.5442,0.5983,malagacosta mamochkialicantespain amigosalicanteucrania,https://tgden.com/en/intent/services/es
-es,Spain,real-estate,141,172,693,91,0.2398,0.2087,tfnedviga malagacosta valencia_chat_spain,https://tgden.com/en/intent/real-estate/es
-es,Spain,goods,95,110,434,86,0.1616,0.1335,mercaperfume baraholkavalencia mamochkialicantespain,https://tgden.com/en/intent/goods/es
-es,Spain,jobs,32,49,209,64,0.0544,0.0595,alicantetop spainwork alicante_construccion,https://tgden.com/en/intent/jobs/es
-fi,Finland,goods,7,21,67,5,1.0000,1.0000,aaltomarketplace onlayn_kutubxona_pdfo ua24fi,
-fr,France,services,90,141,584,57,0.6081,0.6498,parisinfoexpress russiansin_paris provence_cotedazur,https://tgden.com/en/intent/services/fr
-fr,France,real-estate,38,46,206,36,0.2568,0.2120,parisinfoexpress russiansin_paris housing_in_france,https://tgden.com/en/intent/real-estate/fr
-fr,France,goods,20,30,87,30,0.1351,0.1382,russiansin_paris parisinfoexpress provence_cotedazur,https://tgden.com/en/intent/goods/fr
-gb,United Kingdom,services,77,121,499,96,0.4813,0.4939,uzbekistansocietyintheuk jobsinlondonua britaniyadagiuzbeklar,https://tgden.com/en/intent/services/gb
-gb,United Kingdom,jobs,42,72,279,48,0.2625,0.2939,jobs_uauk uzbekistansocietyintheuk jobsinlondonua,https://tgden.com/en/intent/jobs/gb
-gb,United Kingdom,real-estate,24,36,180,35,0.1500,0.1469,uzbekistansocietyintheuk house_uauk jobsinlondonua,https://tgden.com/en/intent/real-estate/gb
-gb,United Kingdom,goods,17,16,80,39,0.1062,0.0653,uzbekistansocietyintheuk aberde britaniyadagiuzbeklar,https://tgden.com/en/intent/goods/gb
-gr,Greece,services,17,34,101,14,1.0000,1.0000,ukrainianshelp onlinegreece greecetop1,https://tgden.com/en/intent/services/gr
-hu,Hungary,services,32,32,150,13,0.6531,0.5818,helpukraine_hungary budapestchatik hungarywoman,https://tgden.com/en/intent/services/hu
-hu,Hungary,real-estate,17,23,64,9,0.3469,0.4182,kazakmagyar helpukraine_hungary budapestchatik,https://tgden.com/en/intent/real-estate/hu
-id,Indonesia,services,513,767,2863,195,0.4622,0.5214,balichat lpmjasaedit baliktoletit,https://tgden.com/en/intent/services/id
-id,Indonesia,goods,352,430,1737,325,0.3171,0.2923,adoptmeindooooo balichat marketplaceskyz0,https://tgden.com/en/intent/goods/id
-id,Indonesia,real-estate,224,262,919,51,0.2018,0.1781,balichatarenda balichatroommates balichat,https://tgden.com/en/intent/real-estate/id
-id,Indonesia,jobs,21,12,106,66,0.0189,0.0082,lowongan_indonesia balichatservices baliktoletit,https://tgden.com/en/intent/jobs/id
-ie,Ireland,services,40,39,158,28,0.4762,0.4643,ukrainian_in_ireland corkukrainians irlandiya_pidtrymka,https://tgden.com/en/intent/services/ie
-ie,Ireland,real-estate,24,31,94,12,0.2857,0.3690,ukrainian_in_ireland houseandwork irlandiya_pidtrymka,https://tgden.com/en/intent/real-estate/ie
-ie,Ireland,goods,20,14,79,21,0.2381,0.1667,airsoftbuyselltrade garage_sale_ie corkukrainians,https://tgden.com/en/intent/goods/ie
-il,Israel,services,212,267,703,39,0.4732,0.4293,hakerenifwf tramp_israel haifakartasokrovish,https://tgden.com/en/intent/services/il
-il,Israel,jobs,152,210,500,23,0.3393,0.3376,hakerenifwf job_in_israel_770 rabota_israel2023,https://tgden.com/en/intent/jobs/il
-il,Israel,goods,70,132,369,23,0.1562,0.2122,haifakartasokrovish print3dworld freekarmiel,https://tgden.com/en/intent/goods/il
-il,Israel,real-estate,14,13,66,16,0.0312,0.0209,snyat_kvartiruy eilat_house subletcenter,https://tgden.com/en/intent/real-estate/il
-in,India,services,286,358,1348,218,0.5209,0.5028,goa_wheels goa_podvezu mhavatar,https://tgden.com/en/intent/services/in
-in,India,real-estate,145,165,533,54,0.2641,0.2317,mhroomsindelhi delhiroomforrent upsc_flats_rooms,https://tgden.com/en/intent/real-estate/in
-in,India,goods,91,155,537,143,0.1658,0.2177,magicpinofferss magicpindealss mhroomsindelhi,https://tgden.com/en/intent/goods/in
-in,India,jobs,27,34,156,76,0.0492,0.0478,jobs_in_bangalore mhroomsindelhi only_traff,https://tgden.com/en/intent/jobs/in
-it,Italy,real-estate,289,416,1561,43,0.5070,0.5495,studentlazio snginitaly2022 affittipadova,https://tgden.com/en/intent/real-estate/it
-it,Italy,services,240,279,881,81,0.4211,0.3686,snginitaly2022 studentlazio uzbekstudentsinitaly,https://tgden.com/en/intent/services/it
-it,Italy,goods,41,62,232,50,0.0719,0.0819,studentlazio pkmnmillennium cianfrusacci,https://tgden.com/en/intent/goods/it
-jp,Japan,services,12,11,73,18,0.5000,0.7333,wrenjapanchat loxoninjp moving_to_japan,https://tgden.com/en/intent/services/jp
-jp,Japan,goods,12,4,68,18,0.5000,0.2667,wrenjapanchat yaponiyadagiuzbeklar_rasmiy yaponia5,https://tgden.com/en/intent/goods/jp
-kg,Kyrgyzstan,services,1075,1454,5782,145,0.6480,0.6391,pharmacysearch aptekikg advtusa,https://tgden.com/en/intent/services/kg
-kg,Kyrgyzstan,goods,371,512,2256,122,0.2236,0.2251,pharmacysearch bicycle_market_kg aptekikg,https://tgden.com/en/intent/goods/kg
-kg,Kyrgyzstan,jobs,116,183,677,90,0.0699,0.0804,advtusa rabotavakanciibishkek bishkek_jumush,https://tgden.com/en/intent/jobs/kg
-kg,Kyrgyzstan,real-estate,78,116,417,40,0.0470,0.0510,kvartira_bishkekkg rent_kg_chat chatfornewbies,https://tgden.com/en/intent/real-estate/kg
-kg,Kyrgyzstan,freight,19,10,54,45,0.0115,0.0044,worldlogistic yuk_markazi_gruupa bayer_helper_dordoi,
-kh,KH,jobs,25,30,122,15,1.0000,1.0000,teachingjobinphnompenh firsthr jobs_cambodia,https://tgden.com/en/intent/jobs/kh
-kr,South Korea,jobs,237,392,1218,64,0.6890,0.6950,chinguru_chat dynamic_korea arbaytgyeongju,https://tgden.com/en/intent/jobs/kr
-kr,South Korea,services,65,105,308,51,0.1890,0.1862,chinguru_chat chonan_arbait ulsan_pusan_ish,https://tgden.com/en/intent/services/kr
-kr,South Korea,goods,25,45,109,23,0.0727,0.0798,chinguru_chat chonan_arbait goodpeoplegwangju,https://tgden.com/en/intent/goods/kr
-kr,South Korea,real-estate,17,22,85,20,0.0494,0.0390,arbaytgyeongju chonan_arbait chinguru_chat,https://tgden.com/en/intent/real-estate/kr
-kz,Kazakhstan,goods,472,517,1963,236,0.4119,0.3995,prodamukachat noffelet itbazarkz,https://tgden.com/en/intent/goods/kz
-kz,Kazakhstan,services,441,443,1755,392,0.3848,0.3423,almatada_ish_rabota prodamukachat uslugi_kosshy,https://tgden.com/en/intent/services/kz
-kz,Kazakhstan,freight,114,126,581,127,0.0995,0.0974,logistika_gruzov_dostavka logistics_kazakhstan dellakz,https://tgden.com/en/intent/freight/kz
-kz,Kazakhstan,jobs,85,161,648,151,0.0742,0.1244,rabota_kosshy obshepit_astana almatada_ish_rabota,https://tgden.com/en/intent/jobs/kz
-kz,Kazakhstan,real-estate,34,47,181,43,0.0297,0.0363,kvartirant_kosshy nedvizhimost_kosshy prodamukachat,https://tgden.com/en/intent/real-estate/kz
-lk,Sri Lanka,services,230,236,971,57,0.6571,0.6327,shri_lanka_tranfer shri_lanka_bike shri_lanka_ru,https://tgden.com/en/intent/services/lk
-lk,Sri Lanka,real-estate,67,73,277,21,0.1914,0.1957,shri_lanka_rent lankacoliving shri_lanka_ru,https://tgden.com/en/intent/real-estate/lk
-lk,Sri Lanka,goods,53,64,269,33,0.1514,0.1716,shri_lanka_by_sell shri_lanka_ru weligamnost,https://tgden.com/en/intent/goods/lk
-lt,Lithuania,services,38,56,165,22,0.9048,0.8116,benjkoni1 drivinglicenselt lithuania_granitsa,https://tgden.com/en/intent/services/lt
-lt,Lithuania,goods,4,13,50,9,0.0952,0.1884,mamavilnius lithuania_granitsa litvaua2023,https://tgden.com/en/intent/goods/lt
-lv,Latvia,goods,22,22,91,8,0.6875,0.5641,daugavpilsbarahollka daugavpils_tc gostationlv,https://tgden.com/en/intent/goods/lv
-lv,Latvia,services,10,17,63,13,0.3125,0.4359,bura4ki_trehovo latviyadagiuzbeklar daugavpilsbarahollka,https://tgden.com/en/intent/services/lv
-md,Moldova,goods,363,283,1273,25,0.5717,0.4218,pmr_com beltsybaraholka trademoldova,https://tgden.com/en/intent/goods/md
-md,Moldova,services,207,319,781,46,0.3260,0.4754,poputchik_pmr pmr_com poputchiki_pmr,https://tgden.com/en/intent/services/md
-md,Moldova,real-estate,38,48,130,14,0.0598,0.0715,pmr_com chiriechisinaurent ua_kishinev,https://tgden.com/en/intent/real-estate/md
-md,Moldova,jobs,27,21,78,21,0.0425,0.0313,rabota_v_pmr pmr_com lucruchisinaumoldova,https://tgden.com/en/intent/jobs/md
-me,Montenegro,services,249,309,1297,58,0.7757,0.7903,monteroad poputn vhercegnovi,https://tgden.com/en/intent/services/me
-me,Montenegro,goods,72,82,330,36,0.2243,0.2097,vhercegnovi women_women_pg baraxolkamonte,https://tgden.com/en/intent/goods/me
-mv,Maldives,services,17,14,73,9,1.0000,1.0000,maldives_hotels_travelask thoddoomaldives maldivyc,https://tgden.com/en/intent/services/mv
-mx,Mexico,services,7,15,51,18,1.0000,1.0000,rusoenmexico mexico_chat_go cancun_chat_ru,https://tgden.com/en/intent/services/mx
-my,Malaysia,services,69,58,271,23,1.0000,1.0000,wtswtbwttbybella kazakhs_in_malaysia malayziyadagiuzbeklar_rasmiy,https://tgden.com/en/intent/services/my
-nl,Netherlands,services,206,257,888,37,0.7228,0.7022,choyxonacommm benelux_post_pool nlkryivka,https://tgden.com/en/intent/services/nl
-nl,Netherlands,real-estate,52,68,276,14,0.1825,0.1858,choyxonacommm chat_ukrainians_nl helpuainnlv2,https://tgden.com/en/intent/real-estate/nl
-nl,Netherlands,goods,27,41,130,27,0.0947,0.1120,choyxonacommm bnl_baraholka parentsinbenelux,https://tgden.com/en/intent/goods/nl
-ph,Philippines,services,87,161,632,74,0.5088,0.5063,lookmosellers br0wseandsearch melyenesmarket,https://tgden.com/en/intent/services/ph
-ph,Philippines,goods,68,125,533,87,0.3977,0.3931,lookmosellers buynsellred br0wseandsearch,https://tgden.com/en/intent/goods/ph
-ph,Philippines,jobs,16,32,103,21,0.0936,0.1006,pogojobhunting2026 pogo_jobhunting shaftofmjobs,https://tgden.com/en/intent/jobs/ph
-pl,Poland,services,794,929,3441,209,0.7854,0.7807,terespol granica_by_lt_pl belgranica,https://tgden.com/en/intent/services/pl
-pl,Poland,jobs,101,127,543,156,0.0999,0.1067,polshadagi_ozbeklarr pol_relocation lodz_poland1,https://tgden.com/en/intent/jobs/pl
-pl,Poland,goods,78,80,324,101,0.0772,0.0672,shop_eu belastok_chat divchata_katowice,https://tgden.com/en/intent/goods/pl
-pl,Poland,real-estate,29,40,152,64,0.0287,0.0336,polshadagi_ozbeklar warszawakvartira belastok_chat,https://tgden.com/en/intent/real-estate/pl
-pl,Poland,freight,9,14,51,32,0.0089,0.0118,terespol shegunimeduka granica_by_lt_pl,https://tgden.com/en/intent/freight/pl
-pt,Portugal,services,77,139,495,50,0.6525,0.7853,devishnikportugal uainpt sunsetpartyoeiras,https://tgden.com/en/intent/services/pt
-pt,Portugal,goods,26,25,163,23,0.2203,0.1412,baraholka_pt devishnikportugal home2te,https://tgden.com/en/intent/goods/pt
-pt,Portugal,real-estate,15,13,83,21,0.1271,0.0734,uainpt madeiraukr devishnikportugal,https://tgden.com/en/intent/real-estate/pt
-ro,Romania,services,219,274,1155,65,0.7794,0.7632,medicinabucuresti ukraineconstanta mamaia_ua,https://tgden.com/en/intent/services/ro
-ro,Romania,goods,47,64,209,38,0.1673,0.1783,brasovua ukraineconstanta brasovservice,https://tgden.com/en/intent/goods/ro
-ro,Romania,real-estate,15,21,99,22,0.0534,0.0585,ukrainians_bucharest brasovua ukraineconstanta,https://tgden.com/en/intent/real-estate/ro
-rs,Serbia,services,270,385,1440,94,0.6081,0.7292,maeliachat vrachivserbii postserbia,https://tgden.com/en/intent/services/rs
-rs,Serbia,goods,121,108,450,55,0.2725,0.2045,klubnovisada kuce_beograd handmade_serbia,https://tgden.com/en/intent/goods/rs
-rs,Serbia,real-estate,40,21,103,33,0.0901,0.0398,serbska_baraholka kvartiranovisad kuce_beograd,https://tgden.com/en/intent/real-estate/rs
-rs,Serbia,jobs,13,14,81,35,0.0293,0.0265,serbia_jobs rabotavbelgrade rabotaserbian1,https://tgden.com/en/intent/jobs/rs
-ru,Russia,services,13772,17970,63209,8983,0.4259,0.4319,boevayaclassica_baraholka drift_ekb tun_ing,https://tgden.com/en/intent/services/ru
-ru,Russia,goods,11616,13860,51797,4742,0.3592,0.3331,gorbushka_digital arzmarket_vice gorbushka_chat2,https://tgden.com/en/intent/goods/ru
-ru,Russia,jobs,4562,6460,23477,4739,0.1411,0.1553,tayanch_moskvaishlar maskivada_ish dennochiw,https://tgden.com/en/intent/jobs/ru
-ru,Russia,real-estate,1729,2463,8520,1485,0.0535,0.0592,grand_rynok kavkazmoskve rent_kp,https://tgden.com/en/intent/real-estate/ru
-ru,Russia,freight,661,851,3694,845,0.0204,0.0205,rossia1_2 spectexnika98 yuk_tashish_xizmatlari,https://tgden.com/en/intent/freight/ru
-sa,Saudi Arabia,services,457,579,2113,33,0.7186,0.7113,saudiyaxizmatlar saudiaru mekka_medina_hijaz,https://tgden.com/en/intent/services/sa
-sa,Saudi Arabia,real-estate,92,124,476,14,0.1447,0.1523,saudiyaxizmatlar saudiaru mekka_medina_hijaz,https://tgden.com/en/intent/real-estate/sa
-sa,Saudi Arabia,goods,73,94,333,18,0.1148,0.1155,saudiyaxizmatlar saudiaru mekka_medina_hijaz,https://tgden.com/en/intent/goods/sa
-sa,Saudi Arabia,freight,14,17,74,7,0.0220,0.0209,saudiyaxizmatlar yuk_ksa saudiaru,https://tgden.com/en/intent/freight/sa
-se,Sweden,services,17,34,99,13,1.0000,1.0000,swework shvetsiyadagiuzbeklar_rasmiy ukr_in_stockholm,https://tgden.com/en/intent/services/se
-sg,Singapore,services,4086,3677,14542,42,0.9865,0.9829,sgphitch hitchsg sghitch,https://tgden.com/en/intent/services/sg
-sg,Singapore,goods,38,48,198,33,0.0092,0.0128,xmaxsingapuramarketplace sgreef sgclubbing,https://tgden.com/en/intent/goods/sg
-sg,Singapore,jobs,18,16,80,13,0.0043,0.0043,sgparcels sgsecurityofficers sgparttimepro,https://tgden.com/en/intent/jobs/sg
-sk,Slovakia,services,39,78,235,31,0.5342,0.5693,arendabratislava slovakiatop1 slovakiabelarus,https://tgden.com/en/intent/services/sk
-sk,Slovakia,goods,28,30,109,19,0.3836,0.2190,arendabratislava slovakiatop1 tuke_hack,https://tgden.com/en/intent/goods/sk
-sk,Slovakia,real-estate,6,29,86,18,0.0822,0.2117,arendabratislava kosice_hack tuke_hack,https://tgden.com/en/intent/real-estate/sk
-th,Thailand,services,828,824,3554,371,0.6142,0.5553,zhenskiy_chat_bangkok phuketchat_inf pattaiachat_ask,https://tgden.com/en/intent/services/th
-th,Thailand,goods,310,357,1463,217,0.2300,0.2406,phuket2nd pattaiachat_ask moms_kids_phuket,https://tgden.com/en/intent/goods/th
-th,Thailand,real-estate,190,248,969,216,0.1409,0.1671,housepattayago dcondo_phuket phuketchat_inf,https://tgden.com/en/intent/real-estate/th
-th,Thailand,jobs,20,55,160,88,0.0148,0.0371,tailand_rabota nannyphuket23 phuket_work,https://tgden.com/en/intent/jobs/th
-tj,Tajikistan,services,29,24,86,40,0.8286,0.4068,sokin_makon_tjm boysun_24 surxondaryotaksilari,
-tj,Tajikistan,goods,6,35,92,26,0.1714,0.5932,freefire_ta sifatlitivarlarrishton oieydgg8xhkynjji,
-tr,Turkey,services,897,1125,4146,571,0.4454,0.4569,ansor_muhojiriyn russiansinturkey_stambul alanyaukraine,https://tgden.com/en/intent/services/tr
-tr,Turkey,goods,628,850,3064,400,0.3118,0.3452,sirnak_memur sigaradenizli premierdeneme,https://tgden.com/en/intent/goods/tr
-tr,Turkey,real-estate,339,368,1458,245,0.1683,0.1495,turkiya_savol arenda_tursia kazakhinturkey,https://tgden.com/en/intent/real-estate/tr
-tr,Turkey,jobs,114,82,447,152,0.0566,0.0333,turkiyada_vakansiya turkiyadaa_ishlar turkiya_savol,https://tgden.com/en/intent/jobs/tr
-tr,Turkey,freight,36,37,163,98,0.0179,0.0150,turkiya_savol ansor_muhojiriyn kavkaz_gruzi,https://tgden.com/en/intent/freight/tr
-tz,Tanzania,services,17,20,71,6,1.0000,1.0000,zanzibar_island zanzibar4 proshezanzibar,
-ua,Ukraine,services,3542,4887,17369,1376,0.4882,0.4918,search_buy izmail_golovnui blablacarnikopol,https://tgden.com/en/intent/services/ua
-ua,Ukraine,goods,2327,3020,10172,1032,0.3207,0.3039,bazar_sto grand_rynok berdiansk_me,https://tgden.com/en/intent/goods/ua
-ua,Ukraine,jobs,719,1119,4229,1023,0.0991,0.1126,v_kharkove7 umanwork obwepit_dnipro,https://tgden.com/en/intent/jobs/ua
-ua,Ukraine,real-estate,587,806,2586,434,0.0809,0.0811,grand_rynok berdiansk_me chuguev_life_love,https://tgden.com/en/intent/real-estate/ua
-ua,Ukraine,freight,80,104,406,136,0.0110,0.0105,vantazhni_perevezennya_ua gruzoperevozki_ukraina riznorobohi,https://tgden.com/en/intent/freight/ua
-us,United States,services,591,704,2597,370,0.5523,0.5350,fleetmanagers uzbegimamerica phillyuzb,https://tgden.com/en/intent/services/us
-us,United States,jobs,198,255,939,257,0.1850,0.1938,phillyuzb jobmiami cdldrivers_bazar,https://tgden.com/en/intent/jobs/us
-us,United States,real-estate,163,172,670,120,0.1523,0.1307,dallasaccommodationsonly nomadshouse texaschapter,https://tgden.com/en/intent/real-estate/us
-us,United States,goods,84,137,472,153,0.0785,0.1041,arzmarket_vice uzbegimamerica fleetmanagers,https://tgden.com/en/intent/goods/us
-us,United States,freight,34,48,196,35,0.0318,0.0365,fleetmanagers uzbegimamerica truck_driver_us,https://tgden.com/en/intent/freight/us
-uz,Uzbekistan,services,6774,7564,25651,1980,0.3670,0.3660,kukdalasity toshkentangren taxi_marhmat,https://tgden.com/en/intent/services/uz
-uz,Uzbekistan,freight,6000,5171,24813,499,0.3250,0.2502,yuk_markazi_gruupa yuk_markazi_yuk_yukla konteyneravozuzb,https://tgden.com/en/intent/freight/uz
-uz,Uzbekistan,goods,3954,4749,15223,1688,0.2142,0.2298,onlayn_kutubxona_pdfo bizbop_chat zamzampharm_uz,https://tgden.com/en/intent/goods/uz
-uz,Uzbekistan,real-estate,1109,1952,4960,488,0.0601,0.0945,kvartira_termiz_kvartir navoiy_ijarala orginal_perfu_me,https://tgden.com/en/intent/real-estate/uz
-uz,Uzbekistan,jobs,623,1230,4026,671,0.0337,0.0595,workinrestaurant povar_i_rabota madikor_ishchilar_tashkenthotel,https://tgden.com/en/intent/jobs/uz
-vn,Vietnam,services,916,1065,4149,255,0.5602,0.5239,nhatranggirls_ask danang_women parcel_vietnam,https://tgden.com/en/intent/services/vn
-vn,Vietnam,goods,442,623,2282,189,0.2703,0.3064,danang_women sosedi_okeanus nhatranggirls_ask,https://tgden.com/en/intent/goods/vn
-vn,Vietnam,real-estate,220,287,1168,144,0.1346,0.1412,rent_vietnam rent_on_phuquoc dalatrus,https://tgden.com/en/intent/real-estate/vn
-vn,Vietnam,jobs,57,58,244,57,0.0349,0.0285,nhatrangwork nhatrang_rabota rabota_vietnam,https://tgden.com/en/intent/jobs/vn
+ae,UAE,services,978,1051,4219,231,0.6507,0.6690,taxi_indubai kazakhindubai chat_dubai_group,https://tgden.com/en/intent/services/ae
+ae,UAE,real-estate,332,309,1510,160,0.2209,0.1967,rent_in_dubai kazakhindubai buyer_request,https://tgden.com/en/intent/real-estate/ae
+ae,UAE,goods,112,122,549,103,0.0745,0.0777,kazakhindubai dubaibaraholka chat_dubai_group,https://tgden.com/en/intent/goods/ae
+ae,UAE,jobs,81,89,394,133,0.0539,0.0567,kazakhindubai chat_dubai_group igamingjobhub,https://tgden.com/en/intent/jobs/ae
+al,Albania,services,70,87,350,17,0.6863,0.6905,albaniavlore albaniaukraine ukraine_in_durres,https://tgden.com/en/intent/services/al
+al,Albania,goods,32,39,169,15,0.3137,0.3095,albaniavlore ukraine_in_durres albaniaukraine,https://tgden.com/en/intent/goods/al
+am,Armenia,services,87,144,510,58,0.4163,0.4948,rusarmenia erevanmoms lifeindilijan,https://tgden.com/en/intent/services/am
+am,Armenia,goods,63,71,253,34,0.3014,0.2440,erevan5 yerevanplants lifeindilijan,https://tgden.com/en/intent/goods/am
+am,Armenia,real-estate,54,66,280,21,0.2584,0.2268,rent_comissionfree armeniacalling rusarmenia,https://tgden.com/en/intent/real-estate/am
+am,Armenia,jobs,5,10,68,17,0.0239,0.0344,armenia_rabota rusarmenia thereareworksinarmenia,https://tgden.com/en/intent/jobs/am
+ar,Argentina,services,62,77,309,27,0.7126,0.6417,russkie_v_argentine rodyvargentine argdom,https://tgden.com/en/intent/services/ar
+ar,Argentina,goods,25,43,121,23,0.2874,0.3583,rodyvargentine ruargentinabuy baraholka1baires,https://tgden.com/en/intent/goods/ar
+at,Austria,services,81,147,496,42,0.7714,0.6652,qgzojezjescwnjzk austriapost rabota_at,https://tgden.com/en/intent/services/at
+at,Austria,real-estate,24,74,224,27,0.2286,0.3348,immowien qgzojezjescwnjzk wzaemodopomoga,https://tgden.com/en/intent/real-estate/at
+bd,Bangladesh,services,16,12,72,28,0.7273,0.6316,snbuysellzone buy_sell_bangladesh_fh greencitynrb,https://tgden.com/en/intent/services/bd
+bd,Bangladesh,goods,6,7,69,26,0.2727,0.3684,buy_sell_shanto greencitynrb buy_sell_bangladesh_fh,https://tgden.com/en/intent/goods/bd
+be,BE,services,26,34,140,22,0.5200,0.5152,ukraincy_v_belgiyy ua_belgium ukrinbelgium,https://tgden.com/en/intent/services/be
+be,BE,real-estate,24,32,112,13,0.4800,0.4848,belgiumforall ua_belgium refugeesinbelgium,https://tgden.com/en/intent/real-estate/be
+bg,Bulgaria,services,225,355,1381,93,0.6716,0.6636,uamominvarna autochat_bulgaria_ukraine ukrainplovdiv,https://tgden.com/en/intent/services/bg
+bg,Bulgaria,goods,50,66,265,47,0.1493,0.1234,uamominvarna pomoguotdam varna_vse_svoi,https://tgden.com/en/intent/goods/bg
+bg,Bulgaria,real-estate,42,88,257,54,0.1254,0.1645,milashvadim ukraina_bulgaria uamominvarna,https://tgden.com/en/intent/real-estate/bg
+bg,Bulgaria,jobs,18,26,91,49,0.0537,0.0486,uamominvarna ukraina_bulgaria ukrainplovdiv,https://tgden.com/en/intent/jobs/bg
+br,Brazil,services,98,91,398,27,0.6323,0.6276,brfloripa pochta_brazil brazil_for_you_floripa,https://tgden.com/en/intent/services/br
+br,Brazil,goods,57,54,247,32,0.3677,0.3724,brfloripa baraholka_brazil_for_you pcdofafa,https://tgden.com/en/intent/goods/br
+by,Belarus,services,1419,1813,7108,309,0.4397,0.4698,granica_bypl automarket granica_belarus_chat,https://tgden.com/en/intent/services/by
+by,Belarus,goods,1383,1436,5824,196,0.4286,0.3721,shop_eu gomel_vaper onlyvapebel,https://tgden.com/en/intent/goods/by
+by,Belarus,jobs,276,368,1503,112,0.0855,0.0954,rabota_v_minske13 workkminsk rabota_v_minske77,https://tgden.com/en/intent/jobs/by
+by,Belarus,real-estate,99,200,706,52,0.0307,0.0518,kvartira_minsk_by flattylocals nedvizhimostnb,https://tgden.com/en/intent/real-estate/by
+by,Belarus,freight,50,42,171,86,0.0155,0.0109,travelersminsk dostawka_eu_by dl_baraholka,https://tgden.com/en/intent/freight/by
+ca,Canada,services,35,42,232,45,1.0000,1.0000,uu_calgary prcuaet ukrkanada,https://tgden.com/en/intent/services/ca
+ch,Switzerland,services,53,49,245,35,0.7681,0.6049,bernukraine stgallenukraine refugeesinswitzerland,https://tgden.com/en/intent/services/ch
+ch,Switzerland,goods,16,32,98,21,0.2319,0.3951,uncommercial_bielbienne buyandsellzh unkommerziellermarktsg,https://tgden.com/en/intent/goods/ch
+cn,China,services,143,209,794,84,0.4864,0.5278,guangzhouchina hainan_kitaj kazakhi_v_kitae,https://tgden.com/en/intent/services/cn
+cn,China,goods,82,101,465,72,0.2789,0.2551,hainan_kitaj guangzhouchina hainantravelme,https://tgden.com/en/intent/goods/cn
+cn,China,freight,52,43,147,49,0.1769,0.1086,guangzhouchina nurzholychat zzzzz777777zzzz777,https://tgden.com/en/intent/freight/cn
+cn,China,real-estate,13,24,104,12,0.0442,0.0606,guangzhouchina hainan_kitaj russiansinchina,https://tgden.com/en/intent/real-estate/cn
+cn,China,jobs,4,19,56,9,0.0136,0.0480,work_in_china_su guangzhouchina xitoydagiuzbeklar_rasmiy,https://tgden.com/en/intent/jobs/cn
+cy,Cyprus,services,210,374,1327,90,0.5570,0.5412,uacyprus cuprushelpers cyprus_femchat,https://tgden.com/en/intent/services/cy
+cy,Cyprus,goods,80,165,538,66,0.2122,0.2388,cyprus_femchat cyprusfleamarket kipr_pafos,https://tgden.com/en/intent/goods/cy
+cy,Cyprus,real-estate,49,64,303,42,0.1300,0.0926,uacyprus cyprusprop kibrisogrencileri,https://tgden.com/en/intent/real-estate/cy
+cy,Cyprus,jobs,38,88,314,27,0.1008,0.1274,cyprusithr uacyprus cuprushelpers,https://tgden.com/en/intent/jobs/cy
+cz,Czechia,jobs,82,130,436,81,0.4481,0.3881,pragarobota praga_robota_cz pruzbegim,https://tgden.com/en/intent/jobs/cz
+cz,Czechia,services,67,104,345,60,0.3661,0.3104,pruzbegim pragarobota czech_info_chat4,https://tgden.com/en/intent/services/cz
+cz,Czechia,goods,24,58,219,46,0.1311,0.1731,otdamdarompraha bazarplz pruzbegim,https://tgden.com/en/intent/goods/cz
+cz,Czechia,real-estate,10,43,150,39,0.0546,0.1284,pruzbegim bazarplz pragarobota,https://tgden.com/en/intent/real-estate/cz
+de,Germany,services,892,1412,5290,488,0.5899,0.5694,germaniyadagi_uzbeklarr ukr_augsburg_help perevodchiki_dresden,https://tgden.com/en/intent/services/de
+de,Germany,goods,390,664,2579,301,0.2579,0.2677,natuerlicheressourcengoe sharingiscaringhannover natuerlicheressourcenmarburg,https://tgden.com/en/intent/goods/de
+de,Germany,real-estate,184,299,1190,237,0.1217,0.1206,berlin_appartment ukr_augsburg_help wohnungenundzimmerberlin,https://tgden.com/en/intent/real-estate/de
+de,Germany,jobs,39,91,366,148,0.0258,0.0367,jobinde agenturfurarbeit nash_berlin_jobs,https://tgden.com/en/intent/jobs/de
+de,Germany,freight,7,14,52,40,0.0046,0.0056,deutscheukraine ukraine_dortmund chatikberlin,https://tgden.com/en/intent/freight/de
+dk,Denmark,services,8,18,60,8,1.0000,1.0000,denmarktop1 ukrainiandenmark spedit2,https://tgden.com/en/intent/services/dk
+ee,Estonia,services,35,53,156,20,1.0000,1.0000,otvezut perekupchat777 izrigichat,https://tgden.com/en/intent/services/ee
+eg,Egypt,services,160,181,732,49,0.6809,0.6156,dahabchat egypt_hotels_travelask hurghadalive,https://tgden.com/en/intent/services/eg
+eg,Egypt,goods,53,68,266,33,0.2255,0.2313,dahabchat hurghadalive khurgadab,https://tgden.com/en/intent/goods/eg
+eg,Egypt,real-estate,22,45,195,24,0.0936,0.1531,dahabchat hurghadalive dahabforum,https://tgden.com/en/intent/real-estate/eg
+es,Spain,services,288,504,1769,175,0.5465,0.6014,malagacosta mamochkialicantespain vecinos_alicante,https://tgden.com/en/intent/services/es
+es,Spain,real-estate,128,176,706,91,0.2429,0.2100,tfnedviga malagacosta valencia_chat_spain,https://tgden.com/en/intent/real-estate/es
+es,Spain,goods,84,112,440,87,0.1594,0.1337,mercaperfume baraholkavalencia mamochkialicantespain,https://tgden.com/en/intent/goods/es
+es,Spain,jobs,27,46,212,67,0.0512,0.0549,alicantetop spainwork alicante_construccion,https://tgden.com/en/intent/jobs/es
+fi,Finland,goods,3,22,67,5,1.0000,1.0000,aaltomarketplace onlayn_kutubxona_pdfo ua24fi,
+fr,France,services,84,146,594,60,0.5793,0.6489,parisinfoexpress russiansin_paris provence_cotedazur,https://tgden.com/en/intent/services/fr
+fr,France,real-estate,44,47,215,37,0.3034,0.2089,parisinfoexpress russiansin_paris housing_in_france,https://tgden.com/en/intent/real-estate/fr
+fr,France,goods,17,32,88,30,0.1172,0.1422,parisinfoexpress russiansin_paris provence_cotedazur,https://tgden.com/en/intent/goods/fr
+gb,United Kingdom,services,73,123,509,97,0.4771,0.5234,uzbekistansocietyintheuk jobsinlondonua britaniyadagiuzbeklar,https://tgden.com/en/intent/services/gb
+gb,United Kingdom,jobs,41,64,280,48,0.2680,0.2723,jobs_uauk uzbekistansocietyintheuk jobsinlondonua,https://tgden.com/en/intent/jobs/gb
+gb,United Kingdom,real-estate,23,32,182,35,0.1503,0.1362,uzbekistansocietyintheuk house_uauk jobsinlondonua,https://tgden.com/en/intent/real-estate/gb
+gb,United Kingdom,goods,16,16,81,39,0.1046,0.0681,uzbekistansocietyintheuk aberde britaniyadagiuzbeklar,https://tgden.com/en/intent/goods/gb
+gr,Greece,services,15,29,102,14,1.0000,1.0000,ukrainianshelp onlinegreece greecetop1,https://tgden.com/en/intent/services/gr
+hu,Hungary,services,29,33,153,13,0.5800,0.6346,helpukraine_hungary budapestchatik hungarywoman,https://tgden.com/en/intent/services/hu
+hu,Hungary,real-estate,21,19,69,9,0.4200,0.3654,kazakmagyar helpukraine_hungary budapestchatik,https://tgden.com/en/intent/real-estate/hu
+id,Indonesia,services,504,742,2951,199,0.4624,0.5103,balichat lpmjasaedit baliktoletit,https://tgden.com/en/intent/services/id
+id,Indonesia,goods,341,444,1789,331,0.3128,0.3054,adoptmeindooooo balichat marketplaceskyz0,https://tgden.com/en/intent/goods/id
+id,Indonesia,real-estate,223,259,943,51,0.2046,0.1781,balichatarenda balichatroommates balichat,https://tgden.com/en/intent/real-estate/id
+id,Indonesia,jobs,22,9,107,66,0.0202,0.0062,lowongan_indonesia balichatservices baliktoletit,https://tgden.com/en/intent/jobs/id
+ie,Ireland,services,43,38,164,30,0.4886,0.4750,ukrainian_in_ireland corkukrainians irlandiya_pidtrymka,https://tgden.com/en/intent/services/ie
+ie,Ireland,goods,23,14,84,22,0.2614,0.1750,airsoftbuyselltrade garage_sale_ie corkukrainians,https://tgden.com/en/intent/goods/ie
+ie,Ireland,real-estate,22,28,94,12,0.2500,0.3500,ukrainian_in_ireland houseandwork irlandiya_pidtrymka,https://tgden.com/en/intent/real-estate/ie
+il,Israel,services,199,297,735,40,0.4761,0.4514,hakerenifwf tramp_israel haifakartasokrovish,https://tgden.com/en/intent/services/il
+il,Israel,jobs,137,222,507,23,0.3278,0.3374,hakerenifwf job_in_israel_770 rabota_israel2023,https://tgden.com/en/intent/jobs/il
+il,Israel,goods,69,125,379,24,0.1651,0.1900,haifakartasokrovish freekarmiel print3dworld,https://tgden.com/en/intent/goods/il
+il,Israel,real-estate,13,14,66,16,0.0311,0.0213,snyat_kvartiruy eilat_house subletcenter,https://tgden.com/en/intent/real-estate/il
+in,India,services,272,362,1389,224,0.5292,0.5091,goa_wheels goa_podvezu mhavatar,https://tgden.com/en/intent/services/in
+in,India,real-estate,125,175,539,54,0.2432,0.2461,mhroomsindelhi delhiroomforrent upsc_flats_rooms,https://tgden.com/en/intent/real-estate/in
+in,India,goods,90,142,546,145,0.1751,0.1997,magicpinofferss magicpindealss princebgmigcc,https://tgden.com/en/intent/goods/in
+in,India,jobs,27,32,159,76,0.0525,0.0450,jobs_in_bangalore mhroomsindelhi only_traff,https://tgden.com/en/intent/jobs/in
+it,Italy,real-estate,273,439,1609,44,0.5141,0.5522,studentlazio snginitaly2022 affittipadova,https://tgden.com/en/intent/real-estate/it
+it,Italy,services,217,293,894,83,0.4087,0.3686,snginitaly2022 studentlazio uzbekstudentsinitaly,https://tgden.com/en/intent/services/it
+it,Italy,goods,41,63,239,51,0.0772,0.0792,studentlazio pkmnmillennium cianfrusacci,https://tgden.com/en/intent/goods/it
+jp,Japan,services,8,12,73,18,0.5000,0.6000,wrenjapanchat loxoninjp nipponchat,https://tgden.com/en/intent/services/jp
+jp,Japan,goods,8,8,68,18,0.5000,0.4000,wrenjapanchat yaponiyadagiuzbeklar_rasmiy yaponia5,https://tgden.com/en/intent/goods/jp
+kg,Kyrgyzstan,services,1053,1466,5994,149,0.6436,0.6410,pharmacysearch aptekikg advtusa,https://tgden.com/en/intent/services/kg
+kg,Kyrgyzstan,goods,369,523,2335,125,0.2256,0.2287,pharmacysearch bicycle_market_kg aptekikg,https://tgden.com/en/intent/goods/kg
+kg,Kyrgyzstan,jobs,120,174,692,90,0.0733,0.0761,advtusa rabotavakanciibishkek bishkek_jumush,https://tgden.com/en/intent/jobs/kg
+kg,Kyrgyzstan,real-estate,70,114,425,40,0.0428,0.0498,kvartira_bishkekkg rent_kg_chat chatfornewbies,https://tgden.com/en/intent/real-estate/kg
+kg,Kyrgyzstan,freight,24,10,60,50,0.0147,0.0044,yuk_markazi_gruupa worldlogistic bayer_helper_dordoi,
+kh,KH,jobs,24,28,123,15,1.0000,1.0000,teachingjobinphnompenh firsthr jobs_cambodia,https://tgden.com/en/intent/jobs/kh
+kr,South Korea,jobs,194,388,1221,64,0.6783,0.6892,chinguru_chat dynamic_korea arbaytgyeongju,https://tgden.com/en/intent/jobs/kr
+kr,South Korea,services,54,107,312,51,0.1888,0.1901,chinguru_chat chonan_arbait ulsan_pusan_ish,https://tgden.com/en/intent/services/kr
+kr,South Korea,goods,24,43,113,23,0.0839,0.0764,chinguru_chat chonan_arbait goodpeoplegwangju,https://tgden.com/en/intent/goods/kr
+kr,South Korea,real-estate,14,25,86,20,0.0490,0.0444,arbaytgyeongju chonan_arbait chinguru_chat,https://tgden.com/en/intent/real-estate/kr
+kz,Kazakhstan,goods,457,538,2048,239,0.4197,0.4024,prodamukachat noffelet itbazarkz,https://tgden.com/en/intent/goods/kz
+kz,Kazakhstan,services,412,471,1796,395,0.3783,0.3523,almatada_ish_rabota prodamukachat uslugi_kosshy,https://tgden.com/en/intent/services/kz
+kz,Kazakhstan,freight,113,119,588,128,0.1038,0.0890,logistika_gruzov_dostavka logistics_kazakhstan dellakz,https://tgden.com/en/intent/freight/kz
+kz,Kazakhstan,jobs,79,158,658,152,0.0725,0.1182,rabota_kosshy obshepit_astana almatada_ish_rabota,https://tgden.com/en/intent/jobs/kz
+kz,Kazakhstan,real-estate,28,51,186,43,0.0257,0.0381,kvartirant_kosshy nedvizhimost_kosshy prodamukachat,https://tgden.com/en/intent/real-estate/kz
+lk,Sri Lanka,services,221,242,1003,59,0.6928,0.6127,shri_lanka_tranfer shri_lanka_bike shri_lanka_ru,https://tgden.com/en/intent/services/lk
+lk,Sri Lanka,real-estate,64,73,286,22,0.2006,0.1848,shri_lanka_rent lankacoliving shri_lanka_ru,https://tgden.com/en/intent/real-estate/lk
+lk,Sri Lanka,goods,34,80,275,33,0.1066,0.2025,shri_lanka_by_sell shri_lanka_ru weligamnost,https://tgden.com/en/intent/goods/lk
+lt,Lithuania,services,31,56,165,22,0.8378,0.8485,benjkoni1 drivinglicenselt lithuania_granitsa,https://tgden.com/en/intent/services/lt
+lt,Lithuania,goods,6,10,53,9,0.1622,0.1515,mamavilnius lithuania_granitsa kupi_prodai_detskoe_litva,https://tgden.com/en/intent/goods/lt
+lv,Latvia,goods,24,19,97,8,0.7500,0.5278,daugavpilsbarahollka daugavpils_tc gostationlv,https://tgden.com/en/intent/goods/lv
+lv,Latvia,services,8,17,63,13,0.2500,0.4722,bura4ki_trehovo latviyadagiuzbeklar daugavpilsbarahollka,https://tgden.com/en/intent/services/lv
+md,Moldova,goods,336,306,1317,28,0.5508,0.4340,pmr_com beltsybaraholka trademoldova,https://tgden.com/en/intent/goods/md
+md,Moldova,services,206,327,829,48,0.3377,0.4638,poputchik_pmr pmr_com poputchiki_pmr,https://tgden.com/en/intent/services/md
+md,Moldova,real-estate,43,49,143,15,0.0705,0.0695,chiriechisinaurent pmr_com ua_kishinev,https://tgden.com/en/intent/real-estate/md
+md,Moldova,jobs,25,23,78,21,0.0410,0.0326,rabota_v_pmr pmr_com lucruchisinaumoldova,https://tgden.com/en/intent/jobs/md
+me,Montenegro,services,237,303,1319,58,0.7900,0.7870,monteroad poputn vhercegnovi,https://tgden.com/en/intent/services/me
+me,Montenegro,goods,63,82,335,39,0.2100,0.2130,vhercegnovi women_women_pg baraxolkamonte,https://tgden.com/en/intent/goods/me
+mv,Maldives,services,16,20,78,9,1.0000,1.0000,maldives_hotels_travelask thoddoomaldives maldivyc,https://tgden.com/en/intent/services/mv
+mx,Mexico,services,7,13,51,18,1.0000,1.0000,rusoenmexico mexico_chat_go cancun_chat_ru,https://tgden.com/en/intent/services/mx
+my,Malaysia,services,74,60,286,24,1.0000,1.0000,wtswtbwttbybella kazakhs_in_malaysia malayziyadagiuzbeklar_rasmiy,https://tgden.com/en/intent/services/my
+nl,Netherlands,services,193,254,906,37,0.7148,0.7341,choyxonacommm benelux_post_pool niderlandy_pidtrymka,https://tgden.com/en/intent/services/nl
+nl,Netherlands,real-estate,48,56,285,14,0.1778,0.1618,choyxonacommm chat_ukrainians_nl helpuainnlv2,https://tgden.com/en/intent/real-estate/nl
+nl,Netherlands,goods,29,36,134,28,0.1074,0.1040,choyxonacommm bnl_baraholka parentsinbenelux,https://tgden.com/en/intent/goods/nl
+ph,Philippines,services,72,159,636,74,0.4898,0.5146,lookmosellers br0wseandsearch melyenesmarket,https://tgden.com/en/intent/services/ph
+ph,Philippines,goods,61,120,541,86,0.4150,0.3883,lookmosellers buynsellred br0wseandsearch,https://tgden.com/en/intent/goods/ph
+ph,Philippines,jobs,14,30,105,23,0.0952,0.0971,pogojobhunting2026 pogo_jobhunting shaftofmjobs,https://tgden.com/en/intent/jobs/ph
+pl,Poland,services,794,910,3532,215,0.7800,0.7845,terespol granica_by_lt_pl belgranica,https://tgden.com/en/intent/services/pl
+pl,Poland,jobs,106,121,552,159,0.1041,0.1043,polshadagi_ozbeklarr pol_relocation lodz_poland1,https://tgden.com/en/intent/jobs/pl
+pl,Poland,goods,82,77,338,106,0.0806,0.0664,shop_eu belastok_chat divchata_katowice,https://tgden.com/en/intent/goods/pl
+pl,Poland,real-estate,27,41,155,64,0.0265,0.0353,polshadagi_ozbeklar warszawakvartira belastok_chat,https://tgden.com/en/intent/real-estate/pl
+pl,Poland,freight,9,11,51,32,0.0088,0.0095,terespol shegunimeduka granica_by_lt_pl,https://tgden.com/en/intent/freight/pl
+pt,Portugal,services,65,147,502,51,0.6436,0.7778,devishnikportugal uainpt ukrporto,https://tgden.com/en/intent/services/pt
+pt,Portugal,goods,22,28,165,23,0.2178,0.1481,baraholka_pt devishnikportugal home2te,https://tgden.com/en/intent/goods/pt
+pt,Portugal,real-estate,14,14,85,22,0.1386,0.0741,uainpt madeiraukr devishnikportugal,https://tgden.com/en/intent/real-estate/pt
+ro,Romania,services,209,278,1170,66,0.7799,0.7374,medicinabucuresti ukraineconstanta mamaia_ua,https://tgden.com/en/intent/services/ro
+ro,Romania,goods,38,67,211,39,0.1418,0.1777,brasovua ukraineconstanta brasovservice,https://tgden.com/en/intent/goods/ro
+ro,Romania,real-estate,13,21,100,23,0.0485,0.0557,ukrainians_bucharest brasovua ukraineconstanta,https://tgden.com/en/intent/real-estate/ro
+ro,Romania,jobs,8,11,50,18,0.0299,0.0292,seafarer_roua_job job_ro ukr_wrk,https://tgden.com/en/intent/jobs/ro
+rs,Serbia,services,242,386,1468,96,0.6065,0.7109,maeliachat vrachivserbii postserbia,https://tgden.com/en/intent/services/rs
+rs,Serbia,goods,103,124,461,55,0.2581,0.2284,klubnovisada kuce_beograd serbska_baraholka,https://tgden.com/en/intent/goods/rs
+rs,Serbia,real-estate,43,18,109,34,0.1078,0.0331,serbska_baraholka kvartiranovisad kuce_beograd,https://tgden.com/en/intent/real-estate/rs
+rs,Serbia,jobs,11,15,79,34,0.0276,0.0276,serbia_jobs rabotavbelgrade rabotaserbian1,https://tgden.com/en/intent/jobs/rs
+ru,Russia,services,12961,17958,64765,9122,0.4209,0.4318,boevayaclassica_baraholka drift_ekb tun_ing,https://tgden.com/en/intent/services/ru
+ru,Russia,goods,11302,13923,53633,4822,0.3670,0.3348,gorbushka_digital arzmarket_vice gorbushka_chat2,https://tgden.com/en/intent/goods/ru
+ru,Russia,jobs,4252,6422,23920,4792,0.1381,0.1544,tayanch_moskvaishlar maskivada_ish dennochiw,https://tgden.com/en/intent/jobs/ru
+ru,Russia,real-estate,1619,2429,8740,1503,0.0526,0.0584,grand_rynok kavkazmoskve rent_kp,https://tgden.com/en/intent/real-estate/ru
+ru,Russia,freight,662,853,3765,864,0.0215,0.0205,rossia1_2 spectexnika98 yuk_tashish_xizmatlari,https://tgden.com/en/intent/freight/ru
+sa,Saudi Arabia,services,438,557,2170,34,0.6975,0.7159,saudiyaxizmatlar saudiaru mekka_medina_hijaz,https://tgden.com/en/intent/services/sa
+sa,Saudi Arabia,real-estate,105,116,498,14,0.1672,0.1491,saudiyaxizmatlar saudiaru mekka_medina_hijaz,https://tgden.com/en/intent/real-estate/sa
+sa,Saudi Arabia,goods,72,90,343,18,0.1146,0.1157,saudiyaxizmatlar saudiaru mekka_medina_hijaz,https://tgden.com/en/intent/goods/sa
+sa,Saudi Arabia,freight,13,15,75,7,0.0207,0.0193,saudiyaxizmatlar yuk_ksa saudiaru,https://tgden.com/en/intent/freight/sa
+se,Sweden,services,14,37,100,13,1.0000,1.0000,swework ukr_in_stockholm shvetsiyadagiuzbeklar_rasmiy,https://tgden.com/en/intent/services/se
+sg,Singapore,services,4049,3783,15232,43,0.9864,0.9849,sgphitch hitchsg sghitch,https://tgden.com/en/intent/services/sg
+sg,Singapore,goods,37,44,204,35,0.0090,0.0115,xmaxsingapuramarketplace sgreef sgclubbing,https://tgden.com/en/intent/goods/sg
+sg,Singapore,jobs,19,14,81,13,0.0046,0.0036,sgparcels sgsecurityofficers sgparttimepro,https://tgden.com/en/intent/jobs/sg
+sk,Slovakia,services,35,77,242,31,0.5556,0.5923,arendabratislava slovakiatop1 slovakiabelarus,https://tgden.com/en/intent/services/sk
+sk,Slovakia,goods,24,29,109,19,0.3810,0.2231,arendabratislava slovakiatop1 tuke_hack,https://tgden.com/en/intent/goods/sk
+sk,Slovakia,real-estate,4,24,86,18,0.0635,0.1846,arendabratislava kosice_hack tuke_hack,https://tgden.com/en/intent/real-estate/sk
+th,Thailand,services,839,832,3675,375,0.6165,0.5580,zhenskiy_chat_bangkok phuketchat_inf pattaiachat_ask,https://tgden.com/en/intent/services/th
+th,Thailand,goods,312,356,1501,218,0.2292,0.2388,phuket2nd pattaiachat_ask moms_kids_phuket,https://tgden.com/en/intent/goods/th
+th,Thailand,real-estate,190,254,1009,220,0.1396,0.1704,housepattayago dcondo_phuket phuketchat_inf,https://tgden.com/en/intent/real-estate/th
+th,Thailand,jobs,20,49,160,89,0.0147,0.0329,tailand_rabota phuket_work nannyphuket23,https://tgden.com/en/intent/jobs/th
+tj,Tajikistan,services,28,25,91,44,0.8235,0.4386,sokin_makon_tjm boysun_24 surxondaryotaksilari,
+tj,Tajikistan,goods,6,32,94,28,0.1765,0.5614,freefire_ta sifatlitivarlarrishton oieydgg8xhkynjji,
+tr,Turkey,services,881,1085,4285,576,0.4474,0.4449,ansor_muhojiriyn russiansinturkey_stambul kazakhinturkey,https://tgden.com/en/intent/services/tr
+tr,Turkey,goods,600,862,3166,407,0.3047,0.3534,sirnak_memur sigaradenizli premierdeneme,https://tgden.com/en/intent/goods/tr
+tr,Turkey,real-estate,348,356,1513,253,0.1767,0.1460,turkiya_savol arenda_tursia kazakhinturkey,https://tgden.com/en/intent/real-estate/tr
+tr,Turkey,jobs,101,100,457,155,0.0513,0.0410,turkiyada_vakansiya turkiyadaa_ishlar turkiya_savol,https://tgden.com/en/intent/jobs/tr
+tr,Turkey,freight,39,36,168,99,0.0198,0.0148,ansor_muhojiriyn turkiya_savol kavkaz_gruzi,https://tgden.com/en/intent/freight/tr
+tz,Tanzania,services,17,22,74,6,1.0000,1.0000,zanzibar_island zanzibar4 proshezanzibar,
+ua,Ukraine,services,3385,4843,17814,1402,0.4998,0.4833,search_buy izmail_golovnui blablacarnikopol,https://tgden.com/en/intent/services/ua
+ua,Ukraine,goods,2094,3146,10486,1041,0.3092,0.3140,bazar_sto grand_rynok berdiansk_me,https://tgden.com/en/intent/goods/ua
+ua,Ukraine,jobs,668,1096,4236,1029,0.0986,0.1094,v_kharkove7 umanwork obwepit_dnipro,https://tgden.com/en/intent/jobs/ua
+ua,Ukraine,real-estate,550,828,2681,441,0.0812,0.0826,grand_rynok berdiansk_me chuguev_life_love,https://tgden.com/en/intent/real-estate/ua
+ua,Ukraine,freight,76,107,412,139,0.0112,0.0107,vantazhni_perevezennya_ua gruzoperevozki_ukraina riznorobohi,https://tgden.com/en/intent/freight/ua
+us,United States,services,553,706,2663,378,0.5307,0.5373,fleetmanagers uzbegimamerica phillyuzb,https://tgden.com/en/intent/services/us
+us,United States,jobs,200,251,962,263,0.1919,0.1910,phillyuzb jobmiami cdldrivers_bazar,https://tgden.com/en/intent/jobs/us
+us,United States,real-estate,154,186,697,123,0.1478,0.1416,dallasaccommodationsonly nomadshouse texaschapter,https://tgden.com/en/intent/real-estate/us
+us,United States,goods,94,128,493,159,0.0902,0.0974,arzmarket_vice uzbegimamerica fleetmanagers,https://tgden.com/en/intent/goods/us
+us,United States,freight,41,43,205,38,0.0393,0.0327,fleetmanagers uzbegimamerica truck_driver_us,https://tgden.com/en/intent/freight/us
+uz,Uzbekistan,services,6538,7811,26672,2017,0.3584,0.3680,kukdalasity toshkentangren taxi_marhmat,https://tgden.com/en/intent/services/uz
+uz,Uzbekistan,freight,6508,5318,26008,541,0.3568,0.2505,yuk_markazi_gruupa yuk_markazi_yuk_yukla konteyneravozuzb,https://tgden.com/en/intent/freight/uz
+uz,Uzbekistan,goods,3655,4972,15756,1714,0.2004,0.2342,onlayn_kutubxona_pdfo bizbop_chat zamzampharm_uz,https://tgden.com/en/intent/goods/uz
+uz,Uzbekistan,real-estate,1028,1895,5092,501,0.0564,0.0893,kvartira_termiz_kvartir navoiy_ijarala orginal_perfu_me,https://tgden.com/en/intent/real-estate/uz
+uz,Uzbekistan,jobs,512,1230,4065,683,0.0281,0.0579,workinrestaurant povar_i_rabota madikor_ishchilar_tashkenthotel,https://tgden.com/en/intent/jobs/uz
+vn,Vietnam,services,922,1067,4274,261,0.5656,0.5293,nhatranggirls_ask danang_women parcel_vietnam,https://tgden.com/en/intent/services/vn
+vn,Vietnam,goods,451,585,2346,192,0.2767,0.2902,danang_women sosedi_okeanus nhatranggirls_ask,https://tgden.com/en/intent/goods/vn
+vn,Vietnam,real-estate,197,307,1195,146,0.1209,0.1523,rent_vietnam rent_on_phuquoc dalatrus,https://tgden.com/en/intent/real-estate/vn
+vn,Vietnam,jobs,60,57,251,58,0.0368,0.0283,nhatrangwork nhatrang_rabota rabota_vietnam,https://tgden.com/en/intent/jobs/vn
