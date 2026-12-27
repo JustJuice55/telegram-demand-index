@@ -30,7 +30,7 @@ from pathlib import Path
 
 SOURCE = "https://tgden.com/api/v1/intent/week"
 PAGES = "https://tgden.com/api/v1/intent/geo"  # markets that have a page on tgden.com
-USER_AGENT = "telegram-demand-index/1.0 (+https://github.com/JustJuice55/telegram-demand-index)"
+USER_AGENT = "tgden-demand-index/1.0 (+https://github.com/JustJuice55/telegram-demand-index)"
 SITE = "https://tgden.com/en"
 UTM = "utm_source=github&utm_medium=referral&utm_campaign=demand-index"
 MIN_ITEMS = 50
