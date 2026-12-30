@@ -1,155 +1,155 @@
 {
- "computedAt": "2026-12-29T10:49:10.852475+00:00",
+ "computedAt": "2026-12-30T09:19:08.994940+00:00",
  "windowDays": 7,
  "methodologyVersion": "2.1-coverage-normalized",
  "observation": {
   "methodologyVersion": "2.1-coverage-normalized",
   "normalization": "coverage_adjusted",
   "current7d": {
-   "windowStart": "2026-12-22T10:49:10.852475+00:00",
-   "windowEnd": "2026-12-29T10:49:10.852475+00:00",
-   "messagesObserved": 794854,
-   "messagesLabeled": 339741,
-   "coveragePct": 42.7
+   "windowStart": "2026-12-23T09:19:08.994940+00:00",
+   "windowEnd": "2026-12-30T09:19:08.994940+00:00",
+   "messagesObserved": 799850,
+   "messagesLabeled": 337582,
+   "coveragePct": 42.2
   },
   "prev7d": {
-   "windowStart": "2026-12-15T10:49:10.852475+00:00",
-   "windowEnd": "2026-12-22T10:49:10.852475+00:00",
-   "messagesObserved": 1050260,
-   "messagesLabeled": 285098,
-   "coveragePct": 27.1
+   "windowStart": "2026-12-16T09:19:08.994940+00:00",
+   "windowEnd": "2026-12-23T09:19:08.994940+00:00",
+   "messagesObserved": 963941,
+   "messagesLabeled": 301757,
+   "coveragePct": 31.3
   },
-  "normalizationFactor": 1.1917
+  "normalizationFactor": 1.1187
  },
  "method": "classified demand passing the lead acceptance gate; week-over-week dynamics normalized by observation coverage; deduplicated within country × niche × 30-day window",
  "items": [
   {
    "country": "ru",
    "niche": "goods",
-   "requests7d": 27860,
-   "requestsPrev7d": 19723,
-   "requestsPrev7dNormalized": 23504,
-   "changePct": 18.5,
-   "requests30d": 77884,
-   "chats": 6544,
+   "requests7d": 28861,
+   "requestsPrev7d": 19984,
+   "requestsPrev7dNormalized": 22356,
+   "changePct": 29.1,
+   "requests30d": 80113,
+   "chats": 6609,
    "topChats": [
     {
      "username": "gorbushkin_ru",
      "title": "Горбушка чат",
-     "requests30d": 2128
+     "requests30d": 2226
     },
     {
      "username": "gorbushka_chat2",
      "title": "ГОРБУШКА ЧАТ💎",
-     "requests30d": 1791
+     "requests30d": 1888
     },
     {
      "username": "gorbushka_digital",
      "title": "📱 ГОРБУШКА | ГЛАВ. ЧАТ 📱",
-     "requests30d": 1386
+     "requests30d": 1482
     }
    ]
   },
   {
    "country": "ru",
    "niche": "services",
-   "requests7d": 26337,
-   "requestsPrev7d": 21593,
-   "requestsPrev7dNormalized": 25732,
-   "changePct": 2.4,
-   "requests30d": 84125,
-   "chats": 11654,
+   "requests7d": 26309,
+   "requestsPrev7d": 22508,
+   "requestsPrev7dNormalized": 25180,
+   "changePct": 4.5,
+   "requests30d": 85259,
+   "chats": 11764,
    "topChats": [
     {
      "username": "boevayaclassica_baraholka",
      "title": "Боевая Классика Барахолка",
-     "requests30d": 1730
+     "requests30d": 1702
     },
     {
      "username": "nezavisimye_voditeli_ykt",
      "title": "Якутск.Независимые водители GoGo",
-     "requests30d": 1078
+     "requests30d": 1133
     },
     {
      "username": "chebbazar",
      "title": "АвтоБазар Чувашии",
-     "requests30d": 1014
+     "requests30d": 1087
     }
    ]
   },
   {
    "country": "uz",
    "niche": "services",
-   "requests7d": 20099,
-   "requestsPrev7d": 15607,
-   "requestsPrev7dNormalized": 18599,
-   "changePct": 8.1,
-   "requests30d": 52550,
-   "chats": 3639,
+   "requests7d": 20849,
+   "requestsPrev7d": 16553,
+   "requestsPrev7dNormalized": 18518,
+   "changePct": 12.6,
+   "requests30d": 54640,
+   "chats": 3688,
    "topChats": [
     {
      "username": "kukdalasity",
      "title": "KO'KDALA CITY",
-     "requests30d": 1124
+     "requests30d": 1121
     },
     {
      "username": "boysun_24",
      "title": "BOYSUN|24",
-     "requests30d": 1097
+     "requests30d": 1085
     },
     {
      "username": "toshkentangren",
      "title": "𝐀𝐍𝐆𝐑𝐄𝐍.𝐓O𝐒𝐇𝐊𝐄𝐍𝐓. АНГРЕН",
-     "requests30d": 1038
+     "requests30d": 1039
     }
    ]
   },
   {
    "country": "uz",
    "niche": "goods",
-   "requests7d": 14190,
-   "requestsPrev7d": 7954,
-   "requestsPrev7dNormalized": 9479,
-   "changePct": 49.7,
-   "requests30d": 32356,
-   "chats": 2928,
+   "requests7d": 14730,
+   "requestsPrev7d": 8713,
+   "requestsPrev7dNormalized": 9747,
+   "changePct": 51.1,
+   "requests30d": 33990,
+   "chats": 2971,
    "topChats": [
     {
      "username": "onlayn_kutubxona_pdfo",
      "title": "Elektron kitoblar",
-     "requests30d": 2173
+     "requests30d": 2162
     },
     {
      "username": "bizbop_chat",
      "title": "\"bizbop\" supermarketi | Чат",
-     "requests30d": 836
+     "requests30d": 933
     },
     {
      "username": "tashkentcomp",
      "title": "Компьютеры, Комплектующие Узбекистан",
-     "requests30d": 453
+     "requests30d": 492
     }
    ]
   },
   {
    "country": "uz",
    "niche": "freight",
-   "requests7d": 13667,
-   "requestsPrev7d": 14785,
-   "requestsPrev7dNormalized": 17619,
-   "changePct": -22.4,
-   "requests30d": 43875,
-   "chats": 1016,
+   "requests7d": 12559,
+   "requestsPrev7d": 14853,
+   "requestsPrev7dNormalized": 16616,
+   "changePct": -24.4,
+   "requests30d": 44447,
+   "chats": 1033,
    "topChats": [
     {
      "username": "yuk_markazi_gruupa",
      "title": "🌏YUK_🎯markazi🇺🇿",
-     "requests30d": 10133
+     "requests30d": 10136
     },
     {
      "username": "surxondaryoyukmarkazi",
      "title": "𝐒𝐔𝐑𝐗𝐎𝐍𝐃𝐀𝐑𝐘𝐎 𝐘𝐔𝐊 𝐌𝐀𝐑𝐊𝐀𝐙𝐈 𝐍_1",
-     "requests30d": 2435
+     "requests30d": 2480
     },
     {
      "username": "fura_yuklar_karvon_logistika",
@@ -161,44 +161,44 @@
   {
    "country": "ru",
    "niche": "jobs",
-   "requests7d": 9050,
-   "requestsPrev7d": 9397,
-   "requestsPrev7dNormalized": 11198,
-   "changePct": -19.2,
-   "requests30d": 30878,
-   "chats": 5514,
+   "requests7d": 8473,
+   "requestsPrev7d": 9736,
+   "requestsPrev7dNormalized": 10892,
+   "changePct": -22.2,
+   "requests30d": 30746,
+   "chats": 5486,
    "topChats": [
     {
      "username": "the_food_industry_moscow",
      "title": "Индустрия - работа Москва.",
-     "requests30d": 1156
+     "requests30d": 1148
     },
     {
      "username": "pvz_zamena",
      "title": "Работа-замены-подработка-Озон/ВБ/Яндекс🤝",
-     "requests30d": 870
+     "requests30d": 899
     },
     {
      "username": "spbpvz",
      "title": "СПБ ПВЗ ЧАТ №1 - замены, вакансии, работа в пвз в Санкт-Петербурге WB OZON Яндекс Маркет",
-     "requests30d": 776
+     "requests30d": 787
     }
    ]
   },
   {
    "country": "ua",
    "niche": "services",
-   "requests7d": 7425,
-   "requestsPrev7d": 6081,
-   "requestsPrev7dNormalized": 7247,
-   "changePct": 2.5,
-   "requests30d": 23277,
-   "chats": 1808,
+   "requests7d": 7386,
+   "requestsPrev7d": 6418,
+   "requestsPrev7dNormalized": 7180,
+   "changePct": 2.9,
+   "requests30d": 23682,
+   "chats": 1819,
    "topChats": [
     {
      "username": "bordurzp",
      "title": "Бордюр ZP",
-     "requests30d": 1426
+     "requests30d": 1469
     },
     {
      "username": "search_buy",
@@ -208,73 +208,46 @@
     {
      "username": "izmail_golovnui",
      "title": "ІЗМАЇЛ - ГОЛОВНИЙ",
-     "requests30d": 484
+     "requests30d": 478
     }
    ]
   },
   {
    "country": "by",
    "niche": "goods",
-   "requests7d": 5465,
-   "requestsPrev7d": 2737,
-   "requestsPrev7dNormalized": 3262,
-   "changePct": 67.5,
-   "requests30d": 11608,
-   "chats": 284,
+   "requests7d": 5766,
+   "requestsPrev7d": 2857,
+   "requestsPrev7dNormalized": 3196,
+   "changePct": 80.4,
+   "requests30d": 12131,
+   "chats": 287,
    "topChats": [
     {
      "username": "onlyvapebel",
      "title": "Вейп Барахолка Минск / Рб / Беларусь | Барахолка Минск Вейп | Вейп Минск",
-     "requests30d": 2650
+     "requests30d": 2833
     },
     {
      "username": "shop_eu",
      "title": "Товары из Польши / Европы 🇪🇺 Доставка",
-     "requests30d": 766
+     "requests30d": 785
     },
     {
      "username": "gomel_vaper",
      "title": "Вейп барахолка Гомель | Беларусь | РБ🇧🇾",
-     "requests30d": 661
-    }
-   ]
-  },
-  {
-   "country": "sg",
-   "niche": "services",
-   "requests7d": 4928,
-   "requestsPrev7d": 5144,
-   "requestsPrev7dNormalized": 6130,
-   "changePct": -19.6,
-   "requests30d": 18260,
-   "chats": 50,
-   "topChats": [
-    {
-     "username": "sgphitch",
-     "title": "🇸🇬 SGP Hitch 👋 = 🚙 | 🛵 | 🚌 Singapore",
-     "requests30d": 5011
-    },
-    {
-     "username": "hitchsg",
-     "title": "SG Hitch Female Drivers Riders",
-     "requests30d": 2908
-    },
-    {
-     "username": "sghitchjb",
-     "title": "🇸🇬🌉🇲🇾🚗 SG Carpool JB - Link Singapore & Malaysia",
-     "requests30d": 2529
+     "requests30d": 703
     }
    ]
   },
   {
    "country": "ua",
    "niche": "goods",
-   "requests7d": 4741,
-   "requestsPrev7d": 3720,
-   "requestsPrev7dNormalized": 4433,
-   "changePct": 6.9,
-   "requests30d": 14724,
-   "chats": 1344,
+   "requests7d": 4910,
+   "requestsPrev7d": 3694,
+   "requestsPrev7dNormalized": 4132,
+   "changePct": 18.8,
+   "requests30d": 15031,
+   "chats": 1364,
    "topChats": [
     {
      "username": "bazar_sto",
@@ -284,34 +257,61 @@
     {
      "username": "grand_rynok",
      "title": "Гранд Мобайл Рынок",
-     "requests30d": 707
+     "requests30d": 657
     },
     {
      "username": "baraxolkasvo",
      "title": "ВОЕННАЯ ОБЩИНА",
-     "requests30d": 353
+     "requests30d": 381
+    }
+   ]
+  },
+  {
+   "country": "sg",
+   "niche": "services",
+   "requests7d": 4813,
+   "requestsPrev7d": 5342,
+   "requestsPrev7dNormalized": 5976,
+   "changePct": -19.5,
+   "requests30d": 18305,
+   "chats": 49,
+   "topChats": [
+    {
+     "username": "sgphitch",
+     "title": "🇸🇬 SGP Hitch 👋 = 🚙 | 🛵 | 🚌 Singapore",
+     "requests30d": 4924
+    },
+    {
+     "username": "hitchsg",
+     "title": "SG Hitch Female Drivers Riders",
+     "requests30d": 2891
+    },
+    {
+     "username": "sghitchjb",
+     "title": "🇸🇬🌉🇲🇾🚗 SG Carpool JB - Link Singapore & Malaysia",
+     "requests30d": 2554
     }
    ]
   },
   {
    "country": "ru",
    "niche": "real-estate",
-   "requests7d": 3136,
-   "requestsPrev7d": 2607,
-   "requestsPrev7dNormalized": 3107,
-   "changePct": 0.9,
-   "requests30d": 10528,
-   "chats": 2114,
+   "requests7d": 3198,
+   "requestsPrev7d": 2659,
+   "requestsPrev7dNormalized": 2975,
+   "changePct": 7.5,
+   "requests30d": 10639,
+   "chats": 2174,
    "topChats": [
     {
      "username": "kavkazmoskve",
      "title": "Кавказцы в Москве Дагестанцы в Москве Чеченцы в Москве",
-     "requests30d": 468
+     "requests30d": 462
     },
     {
      "username": "rent_kp",
      "title": "🏡 Жилье в Красной Поляне",
-     "requests30d": 211
+     "requests30d": 209
     },
     {
      "username": "maskivada_ish",
@@ -323,71 +323,71 @@
   {
    "country": "by",
    "niche": "services",
-   "requests7d": 3007,
-   "requestsPrev7d": 3122,
-   "requestsPrev7dNormalized": 3720,
-   "changePct": -19.2,
-   "requests30d": 9991,
-   "chats": 406,
+   "requests7d": 3011,
+   "requestsPrev7d": 3288,
+   "requestsPrev7dNormalized": 3678,
+   "changePct": -18.1,
+   "requests30d": 10263,
+   "chats": 414,
    "topChats": [
     {
      "username": "granica_bypl",
      "title": "ГраницаBY Беларусь-ЕС / Брест - Тересполь / Брузги - Кузница / Берестовица - Бобровники/ Бенякони - Шальчининкай / Каменный Лог",
-     "requests30d": 1425
+     "requests30d": 1428
     },
     {
      "username": "granica_by_lt_pl",
      "title": "Граница BY-PL-LT",
-     "requests30d": 743
+     "requests30d": 724
     },
     {
      "username": "granica_belarus_chat",
      "title": "Граница Беларусь • Чат",
-     "requests30d": 673
+     "requests30d": 693
     }
    ]
   },
   {
    "country": "uz",
    "niche": "real-estate",
-   "requests7d": 2867,
-   "requestsPrev7d": 1981,
-   "requestsPrev7dNormalized": 2361,
-   "changePct": 21.4,
-   "requests30d": 8118,
-   "chats": 861,
+   "requests7d": 2854,
+   "requestsPrev7d": 2105,
+   "requestsPrev7dNormalized": 2355,
+   "changePct": 21.2,
+   "requests30d": 8140,
+   "chats": 872,
    "topChats": [
     {
      "username": "navoiy_ijarala",
      "title": "Navoiy Ijaraga uylar",
-     "requests30d": 444
+     "requests30d": 408
     },
     {
      "username": "navoi_kvartira_ijara",
      "title": "Navoiy ijara uylari",
-     "requests30d": 381
+     "requests30d": 360
     },
     {
      "username": "kvartira_termiz_kvartir",
      "title": "Termiz Kvartira | Ijara Va Sotuv",
-     "requests30d": 367
+     "requests30d": 347
     }
    ]
   },
   {
    "country": "kg",
    "niche": "services",
-   "requests7d": 2662,
-   "requestsPrev7d": 1651,
-   "requestsPrev7dNormalized": 1967,
-   "changePct": 35.3,
-   "requests30d": 7272,
-   "chats": 192,
+   "requests7d": 2639,
+   "requestsPrev7d": 1836,
+   "requestsPrev7dNormalized": 2054,
+   "changePct": 28.5,
+   "requests30d": 7409,
+   "chats": 198,
    "topChats": [
     {
      "username": "pharmacysearch",
      "title": "Фармпоиск",
-     "requests30d": 4859
+     "requests30d": 4980
     },
     {
      "username": "aptekikg",
@@ -397,181 +397,181 @@
     {
      "username": "advtusa",
      "title": "Туса PR-щиков и маркетологов",
-     "requests30d": 276
-    }
-   ]
-  },
-  {
-   "country": "uz",
-   "niche": "jobs",
-   "requests7d": 1753,
-   "requestsPrev7d": 1541,
-   "requestsPrev7dNormalized": 1836,
-   "changePct": -4.5,
-   "requests30d": 5366,
-   "chats": 971,
-   "topChats": [
-    {
-     "username": "workinrestaurant",
-     "title": "Работа в ресторане Уз",
-     "requests30d": 366
-    },
-    {
-     "username": "povar_i_rabota",
-     "title": "ПОВАРА ПРОФЕССИОНАЛЫ города САМАРКАНДА",
-     "requests30d": 159
-    },
-    {
-     "username": "somsapazlar_somsachilar",
-     "title": "Somsapazlar oshpazlar nonvoylar",
-     "requests30d": 159
+     "requests30d": 267
     }
    ]
   },
   {
    "country": "kz",
    "niche": "goods",
-   "requests7d": 1613,
-   "requestsPrev7d": 971,
-   "requestsPrev7dNormalized": 1157,
-   "changePct": 39.4,
-   "requests30d": 3873,
-   "chats": 291,
+   "requests7d": 1705,
+   "requestsPrev7d": 1010,
+   "requestsPrev7dNormalized": 1130,
+   "changePct": 50.9,
+   "requests30d": 4066,
+   "chats": 290,
    "topChats": [
     {
      "username": "prodamukachat",
      "title": "(Чат) Объявления Усть-Каменогорск Ука",
-     "requests30d": 737
+     "requests30d": 743
     },
     {
      "username": "martuk",
      "title": "• Мартук • Мартучане объединяйтесь •",
-     "requests30d": 253
+     "requests30d": 272
     },
     {
      "username": "pvl_baraxolka",
      "title": "Павлодарская Барахолка",
-     "requests30d": 239
+     "requests30d": 259
+    }
+   ]
+  },
+  {
+   "country": "uz",
+   "niche": "jobs",
+   "requests7d": 1675,
+   "requestsPrev7d": 1680,
+   "requestsPrev7dNormalized": 1879,
+   "changePct": -10.9,
+   "requests30d": 5388,
+   "chats": 984,
+   "topChats": [
+    {
+     "username": "workinrestaurant",
+     "title": "Работа в ресторане Уз",
+     "requests30d": 345
+    },
+    {
+     "username": "somsapazlar_somsachilar",
+     "title": "Somsapazlar oshpazlar nonvoylar",
+     "requests30d": 159
+    },
+    {
+     "username": "somsachila",
+     "title": "Norinlik somsapazlar",
+     "requests30d": 153
     }
    ]
   },
   {
    "country": "kz",
    "niche": "services",
-   "requests7d": 1434,
-   "requestsPrev7d": 913,
-   "requestsPrev7dNormalized": 1088,
-   "changePct": 31.8,
-   "requests30d": 3451,
-   "chats": 499,
+   "requests7d": 1451,
+   "requestsPrev7d": 1002,
+   "requestsPrev7dNormalized": 1121,
+   "changePct": 29.4,
+   "requests30d": 3603,
+   "chats": 511,
    "topChats": [
     {
      "username": "martuk_taksi",
      "title": "Мартук 🚖 Такси/доставка",
-     "requests30d": 444
+     "requests30d": 459
     },
     {
      "username": "almata_ish_taksi",
      "title": "Almatadagi Uzbeklari 🇺🇿🇰🇿",
-     "requests30d": 175
+     "requests30d": 176
     },
     {
-     "username": "prodamukachat",
-     "title": "(Чат) Объявления Усть-Каменогорск Ука",
-     "requests30d": 137
-    }
-   ]
-  },
-  {
-   "country": "de",
-   "niche": "services",
-   "requests7d": 1306,
-   "requestsPrev7d": 1625,
-   "requestsPrev7dNormalized": 1937,
-   "changePct": -32.6,
-   "requests30d": 5707,
-   "chats": 611,
-   "topChats": [
-    {
-     "username": "germaniyadagi_uzbeklarr",
-     "title": "Germaniyadagi O'zbeklar🇺🇿🇩🇪",
-     "requests30d": 169
-    },
-    {
-     "username": "ukr_augsburg_help",
-     "title": "Українці Augsburg",
-     "requests30d": 152
-    },
-    {
-     "username": "perevodchiki_dresden",
-     "title": "Переводчики Дрезден/ Dolmetscher in Dresden",
-     "requests30d": 136
+     "username": "martuk",
+     "title": "• Мартук • Мартучане объединяйтесь •",
+     "requests30d": 142
     }
    ]
   },
   {
    "country": "id",
    "niche": "services",
-   "requests7d": 1296,
-   "requestsPrev7d": 875,
-   "requestsPrev7dNormalized": 1043,
-   "changePct": 24.3,
-   "requests30d": 3628,
-   "chats": 246,
+   "requests7d": 1316,
+   "requestsPrev7d": 951,
+   "requestsPrev7dNormalized": 1064,
+   "changePct": 23.7,
+   "requests30d": 3688,
+   "chats": 242,
    "topChats": [
     {
      "username": "balichat",
      "title": "Бали Чат | Балифорум",
-     "requests30d": 558
+     "requests30d": 557
     },
     {
      "username": "lpmjasaedit",
      "title": "LPM JASAEDIT ft. @KEEDAI",
-     "requests30d": 420
+     "requests30d": 413
     },
     {
-     "username": "baliscooters",
-     "title": "Аренда байков Бали | Мотоциклы, Байки, Скутеры, Машины | Bali Bikes Lovers",
-     "requests30d": 229
+     "username": "bikesbali",
+     "title": "Bali Bike Rental",
+     "requests30d": 237
+    }
+   ]
+  },
+  {
+   "country": "de",
+   "niche": "services",
+   "requests7d": 1300,
+   "requestsPrev7d": 1660,
+   "requestsPrev7dNormalized": 1857,
+   "changePct": -30.0,
+   "requests30d": 5728,
+   "chats": 617,
+   "topChats": [
+    {
+     "username": "germaniyadagi_uzbeklarr",
+     "title": "Germaniyadagi O'zbeklar🇺🇿🇩🇪",
+     "requests30d": 164
+    },
+    {
+     "username": "ukr_augsburg_help",
+     "title": "Українці Augsburg",
+     "requests30d": 153
+    },
+    {
+     "username": "perevodchiki_dresden",
+     "title": "Переводчики Дрезден/ Dolmetscher in Dresden",
+     "requests30d": 134
     }
    ]
   },
   {
    "country": "vn",
    "niche": "services",
-   "requests7d": 1276,
-   "requestsPrev7d": 1181,
-   "requestsPrev7dNormalized": 1407,
-   "changePct": -9.3,
-   "requests30d": 4810,
-   "chats": 337,
+   "requests7d": 1277,
+   "requestsPrev7d": 1214,
+   "requestsPrev7dNormalized": 1358,
+   "changePct": -6.0,
+   "requests30d": 4838,
+   "chats": 341,
    "topChats": [
     {
      "username": "parcel_vietnam",
      "title": "Маленькая лошадка 🇻🇳 Вьетнам посылки",
-     "requests30d": 253
+     "requests30d": 257
     },
     {
      "username": "nhatranggirls_ask",
      "title": "ЖЕНСКИЙ ЧАТ 🇻🇳 НЯЧАНГ",
-     "requests30d": 239
+     "requests30d": 237
     },
     {
      "username": "danang_women",
      "title": "Женский чат Дананг",
-     "requests30d": 205
+     "requests30d": 202
     }
    ]
   },
   {
    "country": "ua",
    "niche": "jobs",
-   "requests7d": 1273,
-   "requestsPrev7d": 1292,
-   "requestsPrev7dNormalized": 1540,
-   "changePct": -17.3,
-   "requests30d": 4378,
-   "chats": 1141,
+   "requests7d": 1214,
+   "requestsPrev7d": 1382,
+   "requestsPrev7dNormalized": 1546,
+   "changePct": -21.5,
+   "requests30d": 4387,
+   "chats": 1142,
    "topChats": [
     {
      "username": "obwepit_dnipro",
@@ -586,137 +586,137 @@
     {
      "username": "rabota_v_melitopole",
      "title": "Работа в Мелитополе",
-     "requests30d": 80
+     "requests30d": 74
     }
    ]
   },
   {
    "country": "pl",
    "niche": "services",
-   "requests7d": 1230,
-   "requestsPrev7d": 1761,
-   "requestsPrev7dNormalized": 2099,
-   "changePct": -41.4,
-   "requests30d": 5050,
-   "chats": 286,
+   "requests7d": 1201,
+   "requestsPrev7d": 1812,
+   "requestsPrev7dNormalized": 2027,
+   "changePct": -40.7,
+   "requests30d": 5103,
+   "chats": 292,
    "topChats": [
     {
      "username": "terespol",
      "title": "Варшавка, граница Брест-Тересполь",
-     "requests30d": 2179
+     "requests30d": 2182
     },
     {
      "username": "belgranica",
      "title": "Граница",
-     "requests30d": 712
+     "requests30d": 699
     },
     {
      "username": "warschawka",
      "title": "❗️\"WARSCHAWKA\" –ПП \"Варшавский мост\"❗️",
-     "requests30d": 268
-    }
-   ]
-  },
-  {
-   "country": "ua",
-   "niche": "real-estate",
-   "requests7d": 1183,
-   "requestsPrev7d": 857,
-   "requestsPrev7dNormalized": 1021,
-   "changePct": 15.9,
-   "requests30d": 3626,
-   "chats": 638,
-   "topChats": [
-    {
-     "username": "grand_rynok",
-     "title": "grand_rynok",
-     "requests30d": 264
-    },
-    {
-     "username": "bordurzp",
-     "title": "Бордюр ZP",
-     "requests30d": 206
-    },
-    {
-     "username": "berdiansk_me",
-     "title": "Бердянск Перекличка",
-     "requests30d": 126
-    }
-   ]
-  },
-  {
-   "country": "ru",
-   "niche": "freight",
-   "requests7d": 1178,
-   "requestsPrev7d": 1183,
-   "requestsPrev7dNormalized": 1410,
-   "changePct": -16.5,
-   "requests30d": 4402,
-   "chats": 1147,
-   "topChats": [
-    {
-     "username": "spectexnika98",
-     "title": "ЗАЯВКИ НА АРЕНДУ СПЕЦТЕХНИКИ | СПБ И ЛО",
-     "requests30d": 129
-    },
-    {
-     "username": "gruzov",
-     "title": "◄ ГРУЗОВ ► Грузоперевозки, доставка, перевозки, автоперевозки, переезды 24 часа!",
-     "requests30d": 118
-    },
-    {
-     "username": "arendaspecteh_stroika",
-     "title": "Аренда спецтехники | Строительство",
-     "requests30d": 90
+     "requests30d": 277
     }
    ]
   },
   {
    "country": "th",
    "niche": "services",
-   "requests7d": 1166,
-   "requestsPrev7d": 965,
-   "requestsPrev7dNormalized": 1150,
-   "changePct": 1.4,
-   "requests30d": 4104,
-   "chats": 441,
+   "requests7d": 1198,
+   "requestsPrev7d": 991,
+   "requestsPrev7dNormalized": 1109,
+   "changePct": 8.0,
+   "requests30d": 4155,
+   "chats": 442,
    "topChats": [
     {
      "username": "phuketchat_inf",
      "title": "ПХУКЕТ ЧАТ 🇹🇭 ОБЩЕНИЕ",
-     "requests30d": 184
+     "requests30d": 191
     },
     {
      "username": "zhenskiy_chat_bangkok",
      "title": "Женский чат Бангкок",
-     "requests30d": 156
+     "requests30d": 155
     },
     {
      "username": "nannyphuket23",
      "title": "ПХУКЕТ НЯНЯ, ДЕТСКИЙ САД🏖️",
-     "requests30d": 128
+     "requests30d": 131
+    }
+   ]
+  },
+  {
+   "country": "ru",
+   "niche": "freight",
+   "requests7d": 1145,
+   "requestsPrev7d": 1166,
+   "requestsPrev7dNormalized": 1304,
+   "changePct": -12.2,
+   "requests30d": 4445,
+   "chats": 1155,
+   "topChats": [
+    {
+     "username": "spectexnika98",
+     "title": "ЗАЯВКИ НА АРЕНДУ СПЕЦТЕХНИКИ | СПБ И ЛО",
+     "requests30d": 132
+    },
+    {
+     "username": "gruzov",
+     "title": "◄ ГРУЗОВ ► Грузоперевозки, доставка, перевозки, автоперевозки, переезды 24 часа!",
+     "requests30d": 122
+    },
+    {
+     "username": "arendaspecteh_stroika",
+     "title": "Аренда спецтехники | Строительство",
+     "requests30d": 91
+    }
+   ]
+  },
+  {
+   "country": "ua",
+   "niche": "real-estate",
+   "requests7d": 1142,
+   "requestsPrev7d": 904,
+   "requestsPrev7dNormalized": 1011,
+   "changePct": 13.0,
+   "requests30d": 3646,
+   "chats": 652,
+   "topChats": [
+    {
+     "username": "grand_rynok",
+     "title": "grand_rynok",
+     "requests30d": 240
+    },
+    {
+     "username": "bordurzp",
+     "title": "Бордюр ZP",
+     "requests30d": 212
+    },
+    {
+     "username": "berdiansk_me",
+     "title": "Бердянск Перекличка",
+     "requests30d": 127
     }
    ]
   },
   {
    "country": "tr",
    "niche": "services",
-   "requests7d": 1127,
-   "requestsPrev7d": 941,
-   "requestsPrev7dNormalized": 1121,
-   "changePct": 0.5,
-   "requests30d": 4352,
-   "chats": 620,
+   "requests7d": 1132,
+   "requestsPrev7d": 1001,
+   "requestsPrev7dNormalized": 1120,
+   "changePct": 1.1,
+   "requests30d": 4389,
+   "chats": 627,
    "topChats": [
     {
      "username": "ansor_muhojiriyn",
      "title": "АНСОP",
-     "requests30d": 301
+     "requests30d": 294
     },
     {
      "username": "rustasucu",
      "title": "ТАШУДЖУ | Русскоговорящие",
-     "requests30d": 184
+     "requests30d": 181
     },
     {
      "username": "kazakhinturkey",
@@ -728,485 +728,431 @@
   {
    "country": "ae",
    "niche": "services",
-   "requests7d": 1123,
-   "requestsPrev7d": 963,
-   "requestsPrev7dNormalized": 1148,
-   "changePct": -2.2,
-   "requests30d": 4369,
-   "chats": 260,
+   "requests7d": 1126,
+   "requestsPrev7d": 970,
+   "requestsPrev7dNormalized": 1085,
+   "changePct": 3.8,
+   "requests30d": 4404,
+   "chats": 262,
    "topChats": [
     {
      "username": "taxi_indubai",
      "title": "Такси в Дубае. Carlift in Dubai",
-     "requests30d": 1383
+     "requests30d": 1396
     },
     {
      "username": "kazakhindubai",
      "title": "Казахи в Дубай",
-     "requests30d": 881
+     "requests30d": 897
     },
     {
      "username": "chat_dubai_group",
      "title": "Русские в Дубае 🇦🇪",
-     "requests30d": 288
+     "requests30d": 281
     }
    ]
   },
   {
    "country": "us",
    "niche": "services",
-   "requests7d": 1116,
-   "requestsPrev7d": 1028,
-   "requestsPrev7dNormalized": 1225,
-   "changePct": -8.9,
-   "requests30d": 3651,
-   "chats": 478,
+   "requests7d": 1108,
+   "requestsPrev7d": 1094,
+   "requestsPrev7dNormalized": 1224,
+   "changePct": -9.5,
+   "requests30d": 3744,
+   "chats": 474,
    "topChats": [
     {
      "username": "fleetmanagers",
      "title": "FLEET MANAGERS",
-     "requests30d": 277
+     "requests30d": 290
     },
     {
      "username": "andoq_payshami",
      "title": "АНДОК-ПАЙШАНБА ТАКСИ ХИЗМАТИ.",
-     "requests30d": 263
+     "requests30d": 285
     },
     {
      "username": "phillyuzb",
      "title": "Филадельфиядаги Ватандошлар (official)",
-     "requests30d": 190
+     "requests30d": 191
     }
    ]
   },
   {
    "country": "sa",
    "niche": "services",
-   "requests7d": 957,
-   "requestsPrev7d": 855,
-   "requestsPrev7dNormalized": 1019,
-   "changePct": -6.1,
-   "requests30d": 2968,
-   "chats": 46,
+   "requests7d": 992,
+   "requestsPrev7d": 866,
+   "requestsPrev7dNormalized": 969,
+   "changePct": 2.4,
+   "requests30d": 3052,
+   "chats": 47,
    "topChats": [
     {
      "username": "saudiyaxizmatlar",
      "title": "SAUDIYADAGI XIZMATLAR",
-     "requests30d": 1437
+     "requests30d": 1454
     },
     {
      "username": "saudiaru",
      "title": "Русскоязычные в Саудии",
-     "requests30d": 381
+     "requests30d": 390
     },
     {
      "username": "mekka_medina_hijaz",
      "title": "Мекка и Медина Объявления",
-     "requests30d": 188
-    }
-   ]
-  },
-  {
-   "country": "md",
-   "niche": "goods",
-   "requests7d": 909,
-   "requestsPrev7d": 527,
-   "requestsPrev7dNormalized": 628,
-   "changePct": 44.7,
-   "requests30d": 2284,
-   "chats": 38,
-   "topChats": [
-    {
-     "username": "pmr_com",
-     "title": "Барахолка ПМР Объявления Приднестровье",
-     "requests30d": 1092
-    },
-    {
-     "username": "baraholcabalti",
-     "title": "🇲🇩Барахолка Бельцы🇲🇩",
-     "requests30d": 451
-    },
-    {
-     "username": "beltsybaraholka",
-     "title": "Барахолка | Бельцы",
-     "requests30d": 147
+     "requests30d": 194
     }
    ]
   },
   {
    "country": "vn",
    "niche": "goods",
-   "requests7d": 877,
-   "requestsPrev7d": 721,
-   "requestsPrev7dNormalized": 859,
-   "changePct": 2.1,
-   "requests30d": 2824,
-   "chats": 260,
+   "requests7d": 947,
+   "requestsPrev7d": 741,
+   "requestsPrev7dNormalized": 829,
+   "changePct": 14.2,
+   "requests30d": 2919,
+   "chats": 267,
    "topChats": [
     {
      "username": "danang_women",
      "title": "Женский чат Дананг",
-     "requests30d": 168
+     "requests30d": 170
     },
     {
      "username": "momsnhatrang",
      "title": "Мамы Нячанга👶🏻",
-     "requests30d": 121
+     "requests30d": 125
     },
     {
      "username": "nhatranggirls_ask",
      "title": "ЖЕНСКИЙ ЧАТ 🇻🇳 НЯЧАНГ",
-     "requests30d": 111
+     "requests30d": 114
+    }
+   ]
+  },
+  {
+   "country": "md",
+   "niche": "goods",
+   "requests7d": 924,
+   "requestsPrev7d": 569,
+   "requestsPrev7dNormalized": 637,
+   "changePct": 45.1,
+   "requests30d": 2371,
+   "chats": 39,
+   "topChats": [
+    {
+     "username": "pmr_com",
+     "title": "Барахолка ПМР Объявления Приднестровье",
+     "requests30d": 1113
+    },
+    {
+     "username": "baraholcabalti",
+     "title": "🇲🇩Барахолка Бельцы🇲🇩",
+     "requests30d": 492
+    },
+    {
+     "username": "beltsybaraholka",
+     "title": "Барахолка | Бельцы",
+     "requests30d": 146
     }
    ]
   },
   {
    "country": "kg",
    "niche": "goods",
-   "requests7d": 803,
-   "requestsPrev7d": 541,
-   "requestsPrev7dNormalized": 645,
-   "changePct": 24.5,
-   "requests30d": 2482,
-   "chats": 143,
+   "requests7d": 850,
+   "requestsPrev7d": 550,
+   "requestsPrev7dNormalized": 615,
+   "changePct": 38.2,
+   "requests30d": 2559,
+   "chats": 145,
    "topChats": [
     {
      "username": "pharmacysearch",
      "title": "Фармпоиск",
-     "requests30d": 635
-    },
-    {
-     "username": "bicycle_market_kg",
-     "title": "Велобарахолка Бишкек",
-     "requests30d": 220
+     "requests30d": 631
     },
     {
      "username": "bayer_helper_dordoi",
      "title": "Buyer Club Helper! Чат помощь Байера!",
-     "requests30d": 218
+     "requests30d": 220
+    },
+    {
+     "username": "bicycle_market_kg",
+     "title": "Велобарахолка Бишкек",
+     "requests30d": 217
     }
    ]
   },
   {
    "country": "de",
    "niche": "goods",
-   "requests7d": 670,
-   "requestsPrev7d": 558,
-   "requestsPrev7dNormalized": 665,
-   "changePct": 0.8,
-   "requests30d": 2394,
-   "chats": 365,
+   "requests7d": 701,
+   "requestsPrev7d": 589,
+   "requestsPrev7dNormalized": 659,
+   "changePct": 6.4,
+   "requests30d": 2415,
+   "chats": 366,
    "topChats": [
     {
      "username": "natuerlicheressourcengoe",
      "title": "Natürliche Ressourcen Göttingen",
-     "requests30d": 185
+     "requests30d": 191
     },
     {
      "username": "sharingiscaringhannover",
      "title": "Sharing is Caring Hannover",
-     "requests30d": 97
+     "requests30d": 91
     },
     {
-     "username": "natuerlicheressourcenmarburg",
-     "title": "Natürliche Ressourcen Marburg",
-     "requests30d": 81
+     "username": "sicdd",
+     "title": "Sharing is Caring DD",
+     "requests30d": 80
+    }
+   ]
+  },
+  {
+   "country": "tr",
+   "niche": "goods",
+   "requests7d": 615,
+   "requestsPrev7d": 463,
+   "requestsPrev7dNormalized": 518,
+   "changePct": 18.7,
+   "requests30d": 2674,
+   "chats": 416,
+   "topChats": [
+    {
+     "username": "sirnak_memur",
+     "title": "Şırnak Memurlar Bilgi ve Yardımlaşma Grubu",
+     "requests30d": 167
+    },
+    {
+     "username": "sigaradenizli",
+     "title": "Denizli Sigara - Alım Satım",
+     "requests30d": 104
+    },
+    {
+     "username": "premierdeneme",
+     "title": "PREMİER DENEME KULÜBÜ 2027 🇹🇷",
+     "requests30d": 76
     }
    ]
   },
   {
    "country": "by",
    "niche": "jobs",
-   "requests7d": 608,
-   "requestsPrev7d": 480,
-   "requestsPrev7dNormalized": 572,
-   "changePct": 6.3,
-   "requests30d": 1783,
+   "requests7d": 578,
+   "requestsPrev7d": 543,
+   "requestsPrev7dNormalized": 607,
+   "changePct": -4.8,
+   "requests30d": 1790,
    "chats": 158,
    "topChats": [
     {
      "username": "rabota_v_minske1",
      "title": "РАБОТА И ПОДРАБОТКА В МИНСКЕ",
-     "requests30d": 227
+     "requests30d": 224
     },
     {
      "username": "rabota_v_minske77",
      "title": "Работа в Минске Подработка",
-     "requests30d": 197
+     "requests30d": 200
     },
     {
      "username": "workkminsk",
      "title": "Работа МИНСК | Подработка | Вакансии",
-     "requests30d": 172
-    }
-   ]
-  },
-  {
-   "country": "tr",
-   "niche": "goods",
-   "requests7d": 593,
-   "requestsPrev7d": 477,
-   "requestsPrev7dNormalized": 568,
-   "changePct": 4.4,
-   "requests30d": 2718,
-   "chats": 419,
-   "topChats": [
-    {
-     "username": "sirnak_memur",
-     "title": "Şırnak Memurlar Bilgi ve Yardımlaşma Grubu",
-     "requests30d": 171
-    },
-    {
-     "username": "sigaradenizli",
-     "title": "Denizli Sigara - Alım Satım",
-     "requests30d": 111
-    },
-    {
-     "username": "premierdeneme",
-     "title": "PREMİER DENEME KULÜBÜ 2027 🇹🇷",
-     "requests30d": 79
+     "requests30d": 167
     }
    ]
   },
   {
    "country": "in",
    "niche": "services",
-   "requests7d": 545,
-   "requestsPrev7d": 411,
-   "requestsPrev7dNormalized": 490,
-   "changePct": 11.2,
-   "requests30d": 1710,
-   "chats": 258,
+   "requests7d": 546,
+   "requestsPrev7d": 435,
+   "requestsPrev7dNormalized": 487,
+   "changePct": 12.1,
+   "requests30d": 1742,
+   "chats": 261,
    "topChats": [
     {
      "username": "goa_wheels",
      "title": "🏝 GOA | Аренда байков и авто",
-     "requests30d": 366
+     "requests30d": 369
     },
     {
      "username": "goa_podvezu",
      "title": "🏝️ GOA | Попутчики / Подвезу / Шэринг такси",
-     "requests30d": 78
+     "requests30d": 80
     },
     {
      "username": "goabikes",
      "title": "Аренда байков в Гоа",
-     "requests30d": 61
+     "requests30d": 62
     }
    ]
   },
   {
    "country": "es",
    "niche": "services",
-   "requests7d": 523,
-   "requestsPrev7d": 571,
-   "requestsPrev7dNormalized": 680,
-   "changePct": -23.1,
-   "requests30d": 2066,
-   "chats": 235,
+   "requests7d": 501,
+   "requestsPrev7d": 607,
+   "requestsPrev7dNormalized": 679,
+   "changePct": -26.2,
+   "requests30d": 2083,
+   "chats": 239,
    "topChats": [
     {
      "username": "malagacosta",
      "title": "Українці в Малазі 🇺🇦 Costa del Sol",
-     "requests30d": 101
+     "requests30d": 98
     },
     {
      "username": "amigosalicanteucrania",
      "title": "Аліканте, Amigos de Ucrania asociación Alicante",
-     "requests30d": 90
+     "requests30d": 89
     },
     {
-     "username": "mamochkialicantespain",
-     "title": "Мамочки и Папы Испания",
-     "requests30d": 78
+     "username": "vecinos_alicante",
+     "title": "Соседи в Аликанте",
+     "requests30d": 75
     }
    ]
   },
   {
    "country": "tr",
    "niche": "real-estate",
-   "requests7d": 510,
-   "requestsPrev7d": 444,
-   "requestsPrev7dNormalized": 529,
-   "changePct": -3.6,
-   "requests30d": 1778,
-   "chats": 295,
+   "requests7d": 492,
+   "requestsPrev7d": 456,
+   "requestsPrev7dNormalized": 510,
+   "changePct": -3.5,
+   "requests30d": 1785,
+   "chats": 293,
    "topChats": [
     {
      "username": "turkiya_savol",
      "title": "TURKIYA_SAVOL",
-     "requests30d": 240
+     "requests30d": 235
     },
     {
      "username": "arenda_tursia",
      "title": "Недвижимость 🇹🇷 Турция",
-     "requests30d": 103
+     "requests30d": 102
     },
     {
-     "username": "kazakhinturkey",
-     "title": "🇰🇿🇹🇷 Казахи в Турции | Стамбул",
+     "username": "anqaradagilar",
+     "title": "🇺🇿Ankaradagi vatandoshlar🇹🇷",
      "requests30d": 70
-    }
-   ]
-  },
-  {
-   "country": "il",
-   "niche": "services",
-   "requests7d": 459,
-   "requestsPrev7d": 390,
-   "requestsPrev7dNormalized": 465,
-   "changePct": -1.3,
-   "requests30d": 1456,
-   "chats": 60,
-   "topChats": [
-    {
-     "username": "hakerenifwf",
-     "title": "Caregivers Jobs",
-     "requests30d": 953
-    },
-    {
-     "username": "tramp_israel",
-     "title": "Тремп и перевозки в Израиле 🚗🌵",
-     "requests30d": 141
-    },
-    {
-     "username": "haifakartasokrovish",
-     "title": "Карта сокровищ. Хайфа. Крайоты.",
-     "requests30d": 63
     }
    ]
   },
   {
    "country": "th",
    "niche": "goods",
-   "requests7d": 451,
-   "requestsPrev7d": 374,
-   "requestsPrev7dNormalized": 446,
-   "changePct": 1.1,
-   "requests30d": 1622,
-   "chats": 255,
+   "requests7d": 468,
+   "requestsPrev7d": 383,
+   "requestsPrev7dNormalized": 428,
+   "changePct": 9.3,
+   "requests30d": 1642,
+   "chats": 253,
    "topChats": [
     {
      "username": "phuket2nd",
      "title": "Пхукет Барахолка",
-     "requests30d": 93
+     "requests30d": 90
     },
     {
      "username": "moms_kids_phuket",
      "title": "🏝️ ПХУКЕТ ДЕТИ 🤱",
-     "requests30d": 67
+     "requests30d": 69
     },
     {
      "username": "zhenskiy_chat_bangkok",
      "title": "Женский чат Бангкок",
-     "requests30d": 66
-    }
-   ]
-  },
-  {
-   "country": "ae",
-   "niche": "real-estate",
-   "requests7d": 440,
-   "requestsPrev7d": 371,
-   "requestsPrev7dNormalized": 442,
-   "changePct": -0.5,
-   "requests30d": 1541,
-   "chats": 198,
-   "topChats": [
-    {
-     "username": "rent_in_dubai",
-     "title": "Аренда Дубай: сдам/сниму",
-     "requests30d": 262
-    },
-    {
-     "username": "kazakhindubai",
-     "title": "Казахи в Дубай",
-     "requests30d": 186
-    },
-    {
-     "username": "buyer_request",
-     "title": "BUYER REQUESTS 🇦🇪 DUBAI UAE",
-     "requests30d": 108
+     "requests30d": 68
     }
    ]
   },
   {
    "country": "kr",
    "niche": "services",
-   "requests7d": 433,
-   "requestsPrev7d": 394,
-   "requestsPrev7dNormalized": 470,
-   "changePct": -7.9,
-   "requests30d": 1040,
+   "requests7d": 460,
+   "requestsPrev7d": 398,
+   "requestsPrev7dNormalized": 445,
+   "changePct": 3.4,
+   "requests30d": 1099,
    "chats": 87,
    "topChats": [
     {
      "username": "koreapaputitaxi01",
      "title": "Koreyda Uzb paputi olib ketish",
-     "requests30d": 330
-    },
-    {
-     "username": "chinguru_chat",
-     "title": "чат г.Ансан | Doverie",
-     "requests30d": 114
+     "requests30d": 360
     },
     {
      "username": "yeungnamuzstudent",
      "title": "영남대학교 🇰🇷 & 🇺🇿",
-     "requests30d": 109
+     "requests30d": 121
+    },
+    {
+     "username": "chinguru_chat",
+     "title": "чат г.Ансан | Doverie",
+     "requests30d": 112
     }
    ]
   },
   {
-   "country": "bg",
+   "country": "il",
    "niche": "services",
-   "requests7d": 412,
-   "requestsPrev7d": 366,
-   "requestsPrev7dNormalized": 436,
-   "changePct": -5.5,
-   "requests30d": 1463,
-   "chats": 130,
+   "requests7d": 442,
+   "requestsPrev7d": 435,
+   "requestsPrev7dNormalized": 487,
+   "changePct": -9.2,
+   "requests30d": 1485,
+   "chats": 62,
    "topChats": [
     {
-     "username": "uamominvarna",
-     "title": "Мами🇺🇦 Варни 🇧🇬 Спілкування",
-     "requests30d": 254
+     "username": "hakerenifwf",
+     "title": "Caregivers Jobs",
+     "requests30d": 978
     },
     {
-     "username": "autochat_bulgaria_ukraine",
-     "title": "Авточат Болгария - Украина / Moreman AutoChannel 🇺🇦🇧🇬🚘🚛",
-     "requests30d": 146
+     "username": "tramp_israel",
+     "title": "Тремп и перевозки в Израиле 🚗🌵",
+     "requests30d": 145
     },
     {
-     "username": "ukrainplovdiv",
-     "title": "Украинцы в Пловдив 🇺🇦",
-     "requests30d": 74
+     "username": "haifakartasokrovish",
+     "title": "Карта сокровищ. Хайфа. Крайоты.",
+     "requests30d": 60
     }
    ]
   },
   {
-   "country": "rs",
-   "niche": "services",
-   "requests7d": 402,
-   "requestsPrev7d": 330,
-   "requestsPrev7dNormalized": 393,
-   "changePct": 2.3,
-   "requests30d": 1455,
-   "chats": 115,
+   "country": "ae",
+   "niche": "real-estate",
+   "requests7d": 424,
+   "requestsPrev7d": 387,
+   "requestsPrev7dNormalized": 433,
+   "changePct": -2.1,
+   "requests30d": 1545,
+   "chats": 194,
    "topChats": [
     {
-     "username": "vrachivserbii",
-     "title": "Медицина в Сербии",
-     "requests30d": 153
+     "username": "rent_in_dubai",
+     "title": "Аренда Дубай: сдам/сниму",
+     "requests30d": 263
     },
     {
-     "username": "maeliachat",
-     "title": "maeliachat",
-     "requests30d": 137
+     "username": "kazakhindubai",
+     "title": "Казахи в Дубай",
+     "requests30d": 182
     },
     {
-     "username": "kuce_beograd",
-     "title": "Пёсики и кoтики в Белгpaдe",
+     "username": "buyer_request",
+     "title": "BUYER REQUESTS 🇦🇪 DUBAI UAE",
      "requests30d": 107
     }
    ]
@@ -1214,98 +1160,179 @@
   {
    "country": "md",
    "niche": "services",
-   "requests7d": 398,
-   "requestsPrev7d": 345,
-   "requestsPrev7dNormalized": 411,
-   "changePct": -3.2,
-   "requests30d": 1372,
-   "chats": 62,
+   "requests7d": 422,
+   "requestsPrev7d": 356,
+   "requestsPrev7dNormalized": 398,
+   "changePct": 6.0,
+   "requests30d": 1393,
+   "chats": 63,
    "topChats": [
     {
      "username": "poputchik_pmr",
      "title": "Попутчики Приднестровья",
-     "requests30d": 554
+     "requests30d": 573
     },
     {
      "username": "pmr_com",
      "title": "Барахолка ПМР Объявления Приднестровье",
-     "requests30d": 265
+     "requests30d": 268
     },
     {
      "username": "ua_kishinev",
      "title": "Дорогие Украинцы в Кишинёве и в Молдове",
-     "requests30d": 179
+     "requests30d": 176
     }
    ]
   },
   {
-   "country": "kr",
-   "niche": "jobs",
-   "requests7d": 379,
-   "requestsPrev7d": 353,
-   "requestsPrev7dNormalized": 421,
-   "changePct": -10.0,
-   "requests30d": 1383,
-   "chats": 112,
+   "country": "bg",
+   "niche": "services",
+   "requests7d": 413,
+   "requestsPrev7d": 389,
+   "requestsPrev7dNormalized": 435,
+   "changePct": -5.1,
+   "requests30d": 1495,
+   "chats": 130,
    "topChats": [
     {
-     "username": "chinguru_chat",
-     "title": "чат г.Ансан | Doverie",
-     "requests30d": 112
+     "username": "uamominvarna",
+     "title": "Мами🇺🇦 Варни 🇧🇬 Спілкування",
+     "requests30d": 250
     },
     {
-     "username": "chonan_arbait",
-     "title": "충남(CHONAN) ARBAIT",
-     "requests30d": 85
+     "username": "autochat_bulgaria_ukraine",
+     "title": "Авточат Болгария - Украина / Moreman AutoChannel 🇺🇦🇧🇬🚘🚛",
+     "requests30d": 147
     },
     {
-     "username": "arbaytgyeongju",
-     "title": "Кёнджу арбайт & работа 경주시",
+     "username": "ukrainplovdiv",
+     "title": "Украинцы в Пловдив 🇺🇦",
      "requests30d": 76
     }
    ]
   },
   {
-   "country": "il",
-   "niche": "jobs",
-   "requests7d": 375,
-   "requestsPrev7d": 316,
-   "requestsPrev7dNormalized": 377,
-   "changePct": -0.5,
-   "requests30d": 1109,
-   "chats": 40,
+   "country": "rs",
+   "niche": "services",
+   "requests7d": 387,
+   "requestsPrev7d": 336,
+   "requestsPrev7dNormalized": 376,
+   "changePct": 2.9,
+   "requests30d": 1451,
+   "chats": 117,
    "topChats": [
     {
-     "username": "hakerenifwf",
-     "title": "Caregivers Jobs",
-     "requests30d": 644
+     "username": "vrachivserbii",
+     "title": "Медицина в Сербии",
+     "requests30d": 149
     },
     {
-     "username": "rabotaisraell",
-     "title": "🔥 ИЗРАИЛЬ РАБОТА ЧАТ 🔥 РАБОТА ИЗРАИЛЬ ЧАТ 🔥 РАБОТА В ИЗРАИЛЕ 🔥 ЧАТ ВАКАНСИИ СРОЧНО 🔥",
-     "requests30d": 67
+     "username": "maeliachat",
+     "title": "maeliachat",
+     "requests30d": 131
     },
     {
-     "username": "rabota_israel2023",
-     "title": "РАБОТА ДЛЯ ВСЕХ 🇮🇱 Израиль",
-     "requests30d": 57
+     "username": "kuce_beograd",
+     "title": "Пёсики и кoтики в Белгpaдe",
+     "requests30d": 109
+    }
+   ]
+  },
+  {
+   "country": "ph",
+   "niche": "services",
+   "requests7d": 376,
+   "requestsPrev7d": 159,
+   "requestsPrev7dNormalized": 178,
+   "changePct": 111.2,
+   "requests30d": 778,
+   "chats": 74,
+   "topChats": [
+    {
+     "username": "lookingforsundae",
+     "title": "🎫 𝗟𝗙 : 𝗟𝗢𝗢𝗞𝗜𝗡𝗚 𝗙𝗢𝗥",
+     "requests30d": 183
+    },
+    {
+     "username": "lookmosellers",
+     "title": "LF: SELLERS GRP ONLY",
+     "requests30d": 93
+    },
+    {
+     "username": "br0wseandsearch",
+     "title": "Browse ‘N Search",
+     "requests30d": 59
+    }
+   ]
+  },
+  {
+   "country": "id",
+   "niche": "goods",
+   "requests7d": 373,
+   "requestsPrev7d": 312,
+   "requestsPrev7dNormalized": 349,
+   "changePct": 6.9,
+   "requests30d": 1593,
+   "chats": 289,
+   "topChats": [
+    {
+     "username": "balichat",
+     "title": "Бали Чат | Балифорум",
+     "requests30d": 211
+    },
+    {
+     "username": "balichatmarket",
+     "title": "Бали Чат Маркет Барахолка Купить Продать | Балифорум",
+     "requests30d": 144
+    },
+    {
+     "username": "xiaomiempire",
+     "title": "Xiaomi Empire",
+     "requests30d": 89
+    }
+   ]
+  },
+  {
+   "country": "lk",
+   "niche": "services",
+   "requests7d": 366,
+   "requestsPrev7d": 281,
+   "requestsPrev7dNormalized": 314,
+   "changePct": 16.6,
+   "requests30d": 1167,
+   "chats": 72,
+   "topChats": [
+    {
+     "username": "shri_lanka_tranfer",
+     "title": "🇱🇰 Трансфер Попутчики Такси",
+     "requests30d": 384
+    },
+    {
+     "username": "shri_lanka_bike",
+     "title": "Авто байки аренда 🇱🇰 Шри Ланка",
+     "requests30d": 208
+    },
+    {
+     "username": "shri_lanka_ru",
+     "title": "ЧАТ 🇱🇰 Шри-Ланка",
+     "requests30d": 104
     }
    ]
   },
   {
    "country": "cy",
    "niche": "services",
-   "requests7d": 367,
-   "requestsPrev7d": 332,
-   "requestsPrev7dNormalized": 396,
-   "changePct": -7.3,
+   "requests7d": 356,
+   "requestsPrev7d": 348,
+   "requestsPrev7dNormalized": 389,
+   "changePct": -8.5,
    "requests30d": 1365,
-   "chats": 96,
+   "chats": 93,
    "topChats": [
     {
      "username": "uacyprus",
      "title": "Українці на Кіпрі",
-     "requests30d": 216
+     "requests30d": 220
     },
     {
      "username": "northcyprusforum",
@@ -1315,83 +1342,110 @@
     {
      "username": "cuprushelpers",
      "title": "CypRus Helpers Кипр",
-     "requests30d": 194
+     "requests30d": 195
     }
    ]
   },
   {
-   "country": "id",
-   "niche": "goods",
-   "requests7d": 364,
-   "requestsPrev7d": 316,
-   "requestsPrev7dNormalized": 377,
-   "changePct": -3.4,
-   "requests30d": 1597,
-   "chats": 300,
-   "topChats": [
-    {
-     "username": "balichat",
-     "title": "Бали Чат | Балифорум",
-     "requests30d": 204
-    },
-    {
-     "username": "balichatmarket",
-     "title": "Бали Чат Маркет Барахолка Купить Продать | Балифорум",
-     "requests30d": 143
-    },
-    {
-     "username": "xiaomiempire",
-     "title": "Xiaomi Empire",
-     "requests30d": 88
-    }
-   ]
-  },
-  {
-   "country": "ph",
+   "country": "me",
    "niche": "services",
-   "requests7d": 361,
-   "requestsPrev7d": 138,
-   "requestsPrev7dNormalized": 164,
-   "changePct": 120.1,
-   "requests30d": 753,
-   "chats": 71,
+   "requests7d": 353,
+   "requestsPrev7d": 284,
+   "requestsPrev7dNormalized": 318,
+   "changePct": 11.0,
+   "requests30d": 1268,
+   "chats": 68,
    "topChats": [
     {
-     "username": "lookingforsundae",
-     "title": "🎫 𝗟𝗙 : 𝗟𝗢𝗢𝗞𝗜𝗡𝗚 𝗙𝗢𝗥",
-     "requests30d": 158
+     "username": "monteroad",
+     "title": "Черногория Трансфер Попутчики Посылки",
+     "requests30d": 241
     },
     {
-     "username": "lookmosellers",
-     "title": "LF: SELLERS GRP ONLY",
-     "requests30d": 94
+     "username": "poputn",
+     "title": "Черногория Трансфер Визаран",
+     "requests30d": 229
     },
     {
-     "username": "br0wseandsearch",
-     "title": "Browse ‘N Search",
-     "requests30d": 58
+     "username": "vhercegnovi",
+     "title": "Херцег-Нови. Черногория l Главный чат",
+     "requests30d": 157
+    }
+   ]
+  },
+  {
+   "country": "kr",
+   "niche": "jobs",
+   "requests7d": 352,
+   "requestsPrev7d": 394,
+   "requestsPrev7dNormalized": 441,
+   "changePct": -20.2,
+   "requests30d": 1350,
+   "chats": 114,
+   "topChats": [
+    {
+     "username": "chinguru_chat",
+     "title": "чат г.Ансан | Doverie",
+     "requests30d": 110
+    },
+    {
+     "username": "chonan_arbait",
+     "title": "충남(CHONAN) ARBAIT",
+     "requests30d": 69
+    },
+    {
+     "username": "arbaytgyeongju",
+     "title": "Кёнджу арбайт & работа 경주시",
+     "requests30d": 69
+    }
+   ]
+  },
+  {
+   "country": "il",
+   "niche": "jobs",
+   "requests7d": 352,
+   "requestsPrev7d": 334,
+   "requestsPrev7dNormalized": 374,
+   "changePct": -5.9,
+   "requests30d": 1132,
+   "chats": 41,
+   "topChats": [
+    {
+     "username": "hakerenifwf",
+     "title": "Caregivers Jobs",
+     "requests30d": 661
+    },
+    {
+     "username": "rabotaisraell",
+     "title": "🔥 ИЗРАИЛЬ РАБОТА ЧАТ 🔥 РАБОТА ИЗРАИЛЬ ЧАТ 🔥 РАБОТА В ИЗРАИЛЕ 🔥 ЧАТ ВАКАНСИИ СРОЧНО 🔥",
+     "requests30d": 67
+    },
+    {
+     "username": "rabota_israel2023",
+     "title": "РАБОТА ДЛЯ ВСЕХ 🇮🇱 Израиль",
+     "requests30d": 53
     }
    ]
   },
   {
    "country": "us",
    "niche": "jobs",
-   "requests7d": 360,
-   "requestsPrev7d": 365,
-   "requestsPrev7dNormalized": 435,
-   "changePct": -17.2,
-   "requests30d": 1191,
-   "chats": 357,
+   "requests7d": 343,
+   "requestsPrev7d": 387,
+   "requestsPrev7dNormalized": 433,
+   "changePct": -20.8,
+   "requests30d": 1214,
+   "chats": 363,
    "topChats": [
-    {
-     "username": "cdldrivers_bazar",
-     "title": "CDL A drivers Bazar && Community by Silver",
-     "requests30d": 60
-    },
     {
      "username": "cwyjh",
      "title": "Crew Wave Yachts Job Hub",
-     "requests30d": 59
+     "requests30d": 65
+    },
+    {
+     "username": "cdldrivers_bazar",
+     "title": "CDL A drivers Bazar && Community by Silver",
+     "requests30d": 63
     },
     {
      "username": "phillyuzb",
@@ -1401,127 +1455,19 @@
    ]
   },
   {
-   "country": "lk",
-   "niche": "services",
-   "requests7d": 356,
-   "requestsPrev7d": 258,
-   "requestsPrev7dNormalized": 307,
-   "changePct": 16.0,
-   "requests30d": 1145,
-   "chats": 71,
-   "topChats": [
-    {
-     "username": "shri_lanka_tranfer",
-     "title": "🇱🇰 Трансфер Попутчики Такси",
-     "requests30d": 386
-    },
-    {
-     "username": "shri_lanka_bike",
-     "title": "Авто байки аренда 🇱🇰 Шри Ланка",
-     "requests30d": 202
-    },
-    {
-     "username": "shri_lanka_ru",
-     "title": "ЧАТ 🇱🇰 Шри-Ланка",
-     "requests30d": 101
-    }
-   ]
-  },
-  {
-   "country": "me",
-   "niche": "services",
-   "requests7d": 354,
-   "requestsPrev7d": 263,
-   "requestsPrev7dNormalized": 313,
-   "changePct": 13.1,
-   "requests30d": 1243,
-   "chats": 67,
-   "topChats": [
-    {
-     "username": "monteroad",
-     "title": "Черногория Трансфер Попутчики Посылки",
-     "requests30d": 236
-    },
-    {
-     "username": "poputn",
-     "title": "Черногория Трансфер Визаран",
-     "requests30d": 220
-    },
-    {
-     "username": "vhercegnovi",
-     "title": "Херцег-Нови. Черногория l Главный чат",
-     "requests30d": 154
-    }
-   ]
-  },
-  {
-   "country": "ro",
-   "niche": "services",
-   "requests7d": 324,
-   "requestsPrev7d": 310,
-   "requestsPrev7dNormalized": 369,
-   "changePct": -12.2,
-   "requests30d": 1266,
-   "chats": 88,
-   "topChats": [
-    {
-     "username": "ukraineconstanta",
-     "title": "Констанца : Українці в Констанці, Украинцы в Констанце, Ukrainians in Constanta, Мамая, Наводари, Эфория, Румыния, Румынии",
-     "requests30d": 143
-    },
-    {
-     "username": "medicinabucuresti",
-     "title": "Медицина_Бухарест",
-     "requests30d": 135
-    },
-    {
-     "username": "mamaia_ua",
-     "title": "Мамая 🌴🇷🇴 и Соседи 🇺🇦",
-     "requests30d": 133
-    }
-   ]
-  },
-  {
-   "country": "it",
-   "niche": "real-estate",
-   "requests7d": 321,
-   "requestsPrev7d": 321,
-   "requestsPrev7dNormalized": 383,
-   "changePct": -16.2,
-   "requests30d": 1430,
-   "chats": 65,
-   "topChats": [
-    {
-     "username": "studentlazio",
-     "title": "СТУДЕНТЫ Лацио (Рим)",
-     "requests30d": 335
-    },
-    {
-     "username": "snginitaly2022",
-     "title": "СНГ Studenti in Italia🎓 🇮🇹",
-     "requests30d": 239
-    },
-    {
-     "username": "affittipadova",
-     "title": "CERCO/OFFRO AFFITTO UNIPD - UDU PADOVA",
-     "requests30d": 180
-    }
-   ]
-  },
-  {
    "country": "de",
    "niche": "real-estate",
-   "requests7d": 318,
-   "requestsPrev7d": 290,
-   "requestsPrev7dNormalized": 346,
-   "changePct": -8.1,
-   "requests30d": 1179,
-   "chats": 306,
+   "requests7d": 321,
+   "requestsPrev7d": 307,
+   "requestsPrev7dNormalized": 343,
+   "changePct": -6.4,
+   "requests30d": 1194,
+   "chats": 304,
    "topChats": [
     {
      "username": "berlin_appartment",
      "title": "Наш Берлін: Житло 🏠🇺🇦 Україна-Німеччина 🇩🇪 Берлин Германия Украина | Беженцы | Berlin Ukraine Wohnung Appartment Квартира",
-     "requests30d": 89
+     "requests30d": 86
     },
     {
      "username": "ukr_augsburg_help",
@@ -1531,46 +1477,127 @@
     {
      "username": "germaniyadagi_uzbeklarr",
      "title": "Germaniyadagi O'zbeklar🇺🇿🇩🇪",
-     "requests30d": 49
+     "requests30d": 52
     }
    ]
   },
   {
-   "country": "kz",
-   "niche": "freight",
-   "requests7d": 308,
-   "requestsPrev7d": 242,
-   "requestsPrev7dNormalized": 288,
-   "changePct": 6.9,
-   "requests30d": 859,
-   "chats": 132,
+   "country": "it",
+   "niche": "real-estate",
+   "requests7d": 318,
+   "requestsPrev7d": 314,
+   "requestsPrev7dNormalized": 351,
+   "changePct": -9.4,
+   "requests30d": 1421,
+   "chats": 65,
    "topChats": [
     {
-     "username": "nurzholychat",
-     "title": "Чат Нур Жолы (Хоргос КНР)",
-     "requests30d": 181
+     "username": "studentlazio",
+     "title": "СТУДЕНТЫ Лацио (Рим)",
+     "requests30d": 333
     },
     {
-     "username": "cargorail",
-     "title": "Вагоны и Грузы | Rail Cargo chat",
-     "requests30d": 102
+     "username": "snginitaly2022",
+     "title": "СНГ Studenti in Italia🎓 🇮🇹",
+     "requests30d": 233
     },
     {
-     "username": "dellakz",
-     "title": "Грузоперевозки Казахстан и СНГ",
-     "requests30d": 78
+     "username": "affittipadova",
+     "title": "CERCO/OFFRO AFFITTO UNIPD - UDU PADOVA",
+     "requests30d": 178
+    }
+   ]
+  },
+  {
+   "country": "ro",
+   "niche": "services",
+   "requests7d": 316,
+   "requestsPrev7d": 316,
+   "requestsPrev7dNormalized": 354,
+   "changePct": -10.7,
+   "requests30d": 1267,
+   "chats": 90,
+   "topChats": [
+    {
+     "username": "medicinabucuresti",
+     "title": "Медицина_Бухарест",
+     "requests30d": 140
+    },
+    {
+     "username": "ukraineconstanta",
+     "title": "Констанца : Українці в Констанці, Украинцы в Констанце, Ukrainians in Constanta, Мамая, Наводари, Эфория, Румыния, Румынии",
+     "requests30d": 138
+    },
+    {
+     "username": "mamaia_ua",
+     "title": "Мамая 🌴🇷🇴 и Соседи 🇺🇦",
+     "requests30d": 128
+    }
+   ]
+  },
+  {
+   "country": "eg",
+   "niche": "services",
+   "requests7d": 307,
+   "requestsPrev7d": 275,
+   "requestsPrev7dNormalized": 308,
+   "changePct": -0.3,
+   "requests30d": 1020,
+   "chats": 66,
+   "topChats": [
+    {
+     "username": "dahabchat",
+     "title": "ДАХАБ ЧАТ 🏝",
+     "requests30d": 208
+    },
+    {
+     "username": "hurghadalive",
+     "title": "Гайд Хургада 🇪🇬 Египет",
+     "requests30d": 103
+    },
+    {
+     "username": "misrmaslahat",
+     "title": "MISR MASLAHAT",
+     "requests30d": 82
+    }
+   ]
+  },
+  {
+   "country": "in",
+   "niche": "real-estate",
+   "requests7d": 300,
+   "requestsPrev7d": 152,
+   "requestsPrev7dNormalized": 170,
+   "changePct": 76.5,
+   "requests30d": 771,
+   "chats": 93,
+   "topChats": [
+    {
+     "username": "mhroomsindelhi",
+     "title": "UPSC - MH Rooms in Delhi ORN 1",
+     "requests30d": 271
+    },
+    {
+     "username": "upsc_flats_rooms",
+     "title": "UPSC Flats and Flatmates in Delhi",
+     "requests30d": 27
+    },
+    {
+     "username": "goahouses",
+     "title": "Аренда жилья в Гоа",
+     "requests30d": 27
     }
    ]
   },
   {
    "country": "th",
    "niche": "real-estate",
-   "requests7d": 306,
-   "requestsPrev7d": 301,
-   "requestsPrev7dNormalized": 359,
-   "changePct": -14.8,
-   "requests30d": 1149,
-   "chats": 272,
+   "requests7d": 299,
+   "requestsPrev7d": 324,
+   "requestsPrev7dNormalized": 362,
+   "changePct": -17.4,
+   "requests30d": 1159,
+   "chats": 274,
    "topChats": [
     {
      "username": "housepattayago",
@@ -1590,94 +1617,121 @@
    ]
   },
   {
-   "country": "eg",
-   "niche": "services",
-   "requests7d": 295,
-   "requestsPrev7d": 276,
-   "requestsPrev7dNormalized": 329,
-   "changePct": -10.3,
-   "requests30d": 999,
-   "chats": 66,
+   "country": "kz",
+   "niche": "freight",
+   "requests7d": 294,
+   "requestsPrev7d": 268,
+   "requestsPrev7dNormalized": 300,
+   "changePct": -2.0,
+   "requests30d": 884,
+   "chats": 132,
    "topChats": [
     {
-     "username": "dahabchat",
-     "title": "ДАХАБ ЧАТ 🏝",
-     "requests30d": 208
+     "username": "nurzholychat",
+     "title": "Чат Нур Жолы (Хоргос КНР)",
+     "requests30d": 182
     },
     {
-     "username": "hurghadalive",
-     "title": "Гайд Хургада 🇪🇬 Египет",
-     "requests30d": 106
+     "username": "cargorail",
+     "title": "Вагоны и Грузы | Rail Cargo chat",
+     "requests30d": 107
     },
     {
-     "username": "misrmaslahat",
-     "title": "MISR MASLAHAT",
-     "requests30d": 76
+     "username": "dellakz",
+     "title": "Грузоперевозки Казахстан и СНГ",
+     "requests30d": 83
     }
    ]
   },
   {
-   "country": "kz",
-   "niche": "jobs",
-   "requests7d": 279,
-   "requestsPrev7d": 204,
-   "requestsPrev7dNormalized": 243,
-   "changePct": 14.8,
-   "requests30d": 766,
-   "chats": 183,
+   "country": "sg",
+   "niche": "goods",
+   "requests7d": 294,
+   "requestsPrev7d": 155,
+   "requestsPrev7dNormalized": 173,
+   "changePct": 69.9,
+   "requests30d": 548,
+   "chats": 48,
    "topChats": [
     {
-     "username": "rabota_kosshy",
-     "title": "РАБОТА КОСШЫ АСТАНА ЛЕСНАЯ ПОЛЯНА ТАЙТОБЕ",
-     "requests30d": 99
+     "username": "btsxsingapore",
+     "title": "The Bora Dot Forum",
+     "requests30d": 151
     },
     {
-     "username": "almata_ish_taksi",
-     "title": "Almatadagi Uzbeklari 🇺🇿🇰🇿",
-     "requests30d": 59
+     "username": "riftboundsgtcg",
+     "title": "Riftbound TCG Singapore Community",
+     "requests30d": 128
     },
     {
-     "username": "obshepit_astana",
-     "title": "Общепит Астана",
-     "requests30d": 43
+     "username": "btsarmysingapore",
+     "title": "BTS ARIRANG WORLD TOUR 2026 - BTS ARMY SG 🇸🇬",
+     "requests30d": 78
     }
    ]
   },
   {
    "country": "es",
    "niche": "real-estate",
-   "requests7d": 278,
-   "requestsPrev7d": 304,
-   "requestsPrev7dNormalized": 362,
-   "changePct": -23.2,
-   "requests30d": 986,
+   "requests7d": 279,
+   "requestsPrev7d": 313,
+   "requestsPrev7dNormalized": 350,
+   "changePct": -20.3,
+   "requests30d": 998,
    "chats": 142,
    "topChats": [
     {
      "username": "subletspain",
      "title": "Саблет в Испании/ Аренда квартир🇪🇸",
-     "requests30d": 125
+     "requests30d": 129
     },
     {
      "username": "tfnedviga",
      "title": "🏠Тенерифе Недвижимость",
-     "requests30d": 123
+     "requests30d": 119
     },
     {
      "username": "spain_nedvizhimost_kvartiri",
      "title": "Недвижимость Испания | Квартиры",
-     "requests30d": 68
+     "requests30d": 70
+    }
+   ]
+  },
+  {
+   "country": "vn",
+   "niche": "real-estate",
+   "requests7d": 271,
+   "requestsPrev7d": 313,
+   "requestsPrev7dNormalized": 350,
+   "changePct": -22.6,
+   "requests30d": 1181,
+   "chats": 198,
+   "topChats": [
+    {
+     "username": "rent_vietnam",
+     "title": "Недвижимость Вьетнам 🇻🇳 аренда",
+     "requests30d": 211
+    },
+    {
+     "username": "rent_on_phuquoc",
+     "title": "Аренда Фукуок, Русскоговорящие: бунгало, дома, апартаменты, виллы",
+     "requests30d": 44
+    },
+    {
+     "username": "phu_quoc_vietnam",
+     "title": "ФУКУОК 🇻🇳 ЧАТ",
+     "requests30d": 36
     }
    ]
   },
   {
    "country": "us",
    "niche": "real-estate",
-   "requests7d": 275,
-   "requestsPrev7d": 247,
-   "requestsPrev7dNormalized": 294,
-   "changePct": -6.5,
-   "requests30d": 945,
+   "requests7d": 268,
+   "requestsPrev7d": 265,
+   "requestsPrev7dNormalized": 296,
+   "changePct": -9.5,
+   "requests30d": 957,
    "chats": 192,
    "topChats": [
     {
@@ -1688,245 +1742,272 @@
     {
      "username": "nomadshouse",
      "title": "Жилье в Нью Йорке, Аренда комнат и квартир в Нью Йорке, Бруклин, Комнаты в аренду, сдача комнат и квартир в США",
-     "requests30d": 65
+     "requests30d": 67
     },
     {
      "username": "kyrgyzyinchicago",
      "title": "Кыргызы в Чикаго",
-     "requests30d": 45
+     "requests30d": 46
     }
    ]
   },
   {
-   "country": "in",
-   "niche": "real-estate",
-   "requests7d": 272,
-   "requestsPrev7d": 137,
-   "requestsPrev7dNormalized": 163,
-   "changePct": 66.9,
-   "requests30d": 736,
-   "chats": 87,
+   "country": "kz",
+   "niche": "jobs",
+   "requests7d": 264,
+   "requestsPrev7d": 244,
+   "requestsPrev7dNormalized": 273,
+   "changePct": -3.3,
+   "requests30d": 787,
+   "chats": 185,
    "topChats": [
     {
-     "username": "mhroomsindelhi",
-     "title": "UPSC - MH Rooms in Delhi ORN 1",
-     "requests30d": 273
+     "username": "rabota_kosshy",
+     "title": "РАБОТА КОСШЫ АСТАНА ЛЕСНАЯ ПОЛЯНА ТАЙТОБЕ",
+     "requests30d": 103
     },
     {
-     "username": "goahouses",
-     "title": "Аренда жилья в Гоа",
-     "requests30d": 28
+     "username": "almata_ish_taksi",
+     "title": "Almatadagi Uzbeklari 🇺🇿🇰🇿",
+     "requests30d": 61
     },
     {
-     "username": "upsc_flats_rooms",
-     "title": "UPSC Flats and Flatmates in Delhi",
-     "requests30d": 27
-    }
-   ]
-  },
-  {
-   "country": "vn",
-   "niche": "real-estate",
-   "requests7d": 269,
-   "requestsPrev7d": 324,
-   "requestsPrev7dNormalized": 386,
-   "changePct": -30.3,
-   "requests30d": 1194,
-   "chats": 196,
-   "topChats": [
-    {
-     "username": "rent_vietnam",
-     "title": "Недвижимость Вьетнам 🇻🇳 аренда",
-     "requests30d": 218
-    },
-    {
-     "username": "rent_on_phuquoc",
-     "title": "Аренда Фукуок, Русскоговорящие: бунгало, дома, апартаменты, виллы",
-     "requests30d": 47
-    },
-    {
-     "username": "dalatrus",
-     "title": "Далат для своих | чат",
-     "requests30d": 37
-    }
-   ]
-  },
-  {
-   "country": "sg",
-   "niche": "goods",
-   "requests7d": 258,
-   "requestsPrev7d": 137,
-   "requestsPrev7dNormalized": 163,
-   "changePct": 58.3,
-   "requests30d": 498,
-   "chats": 46,
-   "topChats": [
-    {
-     "username": "btsxsingapore",
-     "title": "The Bora Dot Forum",
-     "requests30d": 144
-    },
-    {
-     "username": "riftboundsgtcg",
-     "title": "Riftbound TCG Singapore Community",
-     "requests30d": 93
-    },
-    {
-     "username": "btsarmysingapore",
-     "title": "BTS ARIRANG WORLD TOUR 2026 - BTS ARMY SG 🇸🇬",
-     "requests30d": 76
+     "username": "obshepit_astana",
+     "title": "Общепит Астана",
+     "requests30d": 48
     }
    ]
   },
   {
    "country": "rs",
    "niche": "goods",
-   "requests7d": 247,
-   "requestsPrev7d": 200,
-   "requestsPrev7dNormalized": 238,
-   "changePct": 3.8,
-   "requests30d": 725,
+   "requests7d": 251,
+   "requestsPrev7d": 205,
+   "requestsPrev7dNormalized": 229,
+   "changePct": 9.6,
+   "requests30d": 750,
    "chats": 72,
    "topChats": [
     {
      "username": "serbska_baraholka",
      "title": "Сербская Барахолка",
-     "requests30d": 97
+     "requests30d": 102
     },
     {
      "username": "klubnovisada",
      "title": "Женский клуб Нови Сада",
-     "requests30d": 86
+     "requests30d": 85
     },
     {
      "username": "nsbaraholka",
      "title": "Б/У БАРАХОЛКА НОВИ САД",
-     "requests30d": 71
-    }
-   ]
-  },
-  {
-   "country": "lv",
-   "niche": "goods",
-   "requests7d": 230,
-   "requestsPrev7d": 98,
-   "requestsPrev7dNormalized": 117,
-   "changePct": 96.6,
-   "requests30d": 413,
-   "chats": 18,
-   "topChats": [
-    {
-     "username": "sellbuy_latvia",
-     "title": "Барахолка | Рига 🇱🇻 Латвия",
-     "requests30d": 134
-    },
-    {
-     "username": "daugavpilsbarahollka",
-     "title": "БАРАХОЛКА ДАУГАВПИЛС",
-     "requests30d": 89
-    },
-    {
-     "username": "rigas_tirgus",
-     "title": "RĪGAS TIRGUS | BARAHOLKA RIGA",
-     "requests30d": 53
+     "requests30d": 76
     }
    ]
   },
   {
    "country": "id",
    "niche": "real-estate",
-   "requests7d": 226,
-   "requestsPrev7d": 262,
-   "requestsPrev7dNormalized": 312,
-   "changePct": -27.6,
-   "requests30d": 1033,
-   "chats": 66,
+   "requests7d": 231,
+   "requestsPrev7d": 252,
+   "requestsPrev7dNormalized": 282,
+   "changePct": -18.1,
+   "requests30d": 1035,
+   "chats": 67,
    "topChats": [
     {
      "username": "balichatarenda",
      "title": "БалиЧат Аренда недвижимости Снять Жильё | Балифорум",
-     "requests30d": 516
+     "requests30d": 513
     },
     {
      "username": "balichatroommates",
      "title": "Бали Чат - поиск соседей| БалиФорум",
-     "requests30d": 172
+     "requests30d": 176
     },
     {
-     "username": "balichat",
-     "title": "Бали Чат | Балифорум",
-     "requests30d": 60
+     "username": "balirental",
+     "title": "Жилье на Бали 🏝 | CHATIK",
+     "requests30d": 59
+    }
+   ]
+  },
+  {
+   "country": "lv",
+   "niche": "goods",
+   "requests7d": 224,
+   "requestsPrev7d": 107,
+   "requestsPrev7dNormalized": 120,
+   "changePct": 86.7,
+   "requests30d": 425,
+   "chats": 19,
+   "topChats": [
+    {
+     "username": "sellbuy_latvia",
+     "title": "Барахолка | Рига 🇱🇻 Латвия",
+     "requests30d": 139
+    },
+    {
+     "username": "daugavpilsbarahollka",
+     "title": "БАРАХОЛКА ДАУГАВПИЛС",
+     "requests30d": 85
+    },
+    {
+     "username": "rigas_tirgus",
+     "title": "RĪGAS TIRGUS | BARAHOLKA RIGA",
+     "requests30d": 56
     }
    ]
   },
   {
    "country": "es",
    "niche": "goods",
-   "requests7d": 210,
-   "requestsPrev7d": 173,
-   "requestsPrev7dNormalized": 206,
-   "changePct": 1.9,
-   "requests30d": 621,
-   "chats": 101,
+   "requests7d": 220,
+   "requestsPrev7d": 186,
+   "requestsPrev7dNormalized": 208,
+   "changePct": 5.8,
+   "requests30d": 648,
+   "chats": 105,
    "topChats": [
     {
      "username": "mercaperfume",
      "title": "MercaPerfume (Venta, Splits y Decants)",
-     "requests30d": 114
+     "requests30d": 113
     },
     {
      "username": "pplorena",
      "title": "Privé Parfum 🌷",
-     "requests30d": 69
+     "requests30d": 82
     },
     {
      "username": "baraholkavalencia",
      "title": "БАРАХОЛКА Валенсия",
-     "requests30d": 59
+     "requests30d": 63
     }
    ]
   },
   {
    "country": "nl",
    "niche": "services",
-   "requests7d": 202,
-   "requestsPrev7d": 176,
-   "requestsPrev7dNormalized": 210,
-   "changePct": -3.8,
-   "requests30d": 902,
-   "chats": 44,
+   "requests7d": 211,
+   "requestsPrev7d": 184,
+   "requestsPrev7dNormalized": 206,
+   "changePct": 2.4,
+   "requests30d": 909,
+   "chats": 45,
    "topChats": [
     {
      "username": "choyxonacommm",
      "title": "ЧАЙХАНА",
-     "requests30d": 595
+     "requests30d": 584
     },
     {
      "username": "benelux_post_pool",
      "title": "Почтовая помощь 🇳🇱🇧🇪🇱🇺-🇷🇺⁷",
-     "requests30d": 54
+     "requests30d": 53
     },
     {
      "username": "nlkryivka",
      "title": "Нідерландська криївка",
-     "requests30d": 30
+     "requests30d": 31
+    }
+   ]
+  },
+  {
+   "country": "pl",
+   "niche": "goods",
+   "requests7d": 211,
+   "requestsPrev7d": 154,
+   "requestsPrev7dNormalized": 172,
+   "changePct": 22.7,
+   "requests30d": 594,
+   "chats": 151,
+   "topChats": [
+    {
+     "username": "bkrakow",
+     "title": "Краковская барахолка",
+     "requests30d": 35
+    },
+    {
+     "username": "zdorovie_polsha",
+     "title": "ВИТАМИНЫ , БАДЫ ,ЛЕКАРСТВА, АПТЕКА, IHERB, АЙ ХЕРБ, ТОВАРЫ ИЗ ПОЛЬШИ,КОСМЕТИКА,",
+     "requests30d": 31
+    },
+    {
+     "username": "szczecinpolska",
+     "title": "Щецин чат | Szczecin czat 🇵🇱",
+     "requests30d": 31
+    }
+   ]
+  },
+  {
+   "country": "cn",
+   "niche": "services",
+   "requests7d": 206,
+   "requestsPrev7d": 209,
+   "requestsPrev7dNormalized": 234,
+   "changePct": -12.0,
+   "requests30d": 817,
+   "chats": 94,
+   "topChats": [
+    {
+     "username": "guangzhouchina",
+     "title": "Guangzhou_ru | г. Гуанчжоу, Китай | КНР",
+     "requests30d": 155
+    },
+    {
+     "username": "hainan_kitaj",
+     "title": "Хайнань | Санья ЧАТ",
+     "requests30d": 118
+    },
+    {
+     "username": "kazakhi_v_kitae",
+     "title": "Казахи в Китае 🇰🇿🇨🇳",
+     "requests30d": 61
+    }
+   ]
+  },
+  {
+   "country": "tr",
+   "niche": "jobs",
+   "requests7d": 187,
+   "requestsPrev7d": 179,
+   "requestsPrev7dNormalized": 200,
+   "changePct": -6.5,
+   "requests30d": 599,
+   "chats": 192,
+   "topChats": [
+    {
+     "username": "anqaradagilar",
+     "title": "🇺🇿Ankaradagi vatandoshlar🇹🇷",
+     "requests30d": 61
+    },
+    {
+     "username": "turkiya_savol",
+     "title": "TURKIYA_SAVOL",
+     "requests30d": 35
+    },
+    {
+     "username": "turkiyadaa_ishlar",
+     "title": "🇹🇷TURKIYADAGI 🇺🇿ÖZBEKLARGA🇺🇿ISH🤝",
+     "requests30d": 35
     }
    ]
   },
   {
    "country": "ae",
    "niche": "goods",
-   "requests7d": 200,
-   "requestsPrev7d": 133,
-   "requestsPrev7dNormalized": 158,
-   "changePct": 26.6,
-   "requests30d": 619,
-   "chats": 130,
+   "requests7d": 184,
+   "requestsPrev7d": 143,
+   "requestsPrev7dNormalized": 160,
+   "changePct": 15.0,
+   "requests30d": 627,
+   "chats": 131,
    "topChats": [
     {
      "username": "kazakhindubai",
      "title": "Казахи в Дубай",
-     "requests30d": 126
+     "requests30d": 120
     },
     {
      "username": "dubaibaraholka",
@@ -1941,132 +2022,24 @@
    ]
   },
   {
-   "country": "tr",
-   "niche": "jobs",
-   "requests7d": 200,
-   "requestsPrev7d": 162,
-   "requestsPrev7dNormalized": 193,
-   "changePct": 3.6,
-   "requests30d": 594,
-   "chats": 188,
-   "topChats": [
-    {
-     "username": "anqaradagilar",
-     "title": "🇺🇿Ankaradagi vatandoshlar🇹🇷",
-     "requests30d": 58
-    },
-    {
-     "username": "turkiyadaa_ishlar",
-     "title": "🇹🇷TURKIYADAGI 🇺🇿ÖZBEKLARGA🇺🇿ISH🤝",
-     "requests30d": 36
-    },
-    {
-     "username": "turkiya_savol",
-     "title": "TURKIYA_SAVOL",
-     "requests30d": 35
-    }
-   ]
-  },
-  {
-   "country": "pl",
-   "niche": "goods",
-   "requests7d": 195,
-   "requestsPrev7d": 155,
-   "requestsPrev7dNormalized": 185,
-   "changePct": 5.4,
-   "requests30d": 567,
-   "chats": 146,
-   "topChats": [
-    {
-     "username": "bkrakow",
-     "title": "Краковская барахолка",
-     "requests30d": 32
-    },
-    {
-     "username": "szczecinpolska",
-     "title": "Щецин чат | Szczecin czat 🇵🇱",
-     "requests30d": 31
-    },
-    {
-     "username": "zdorovie_polsha",
-     "title": "ВИТАМИНЫ , БАДЫ ,ЛЕКАРСТВА, АПТЕКА, IHERB, АЙ ХЕРБ, ТОВАРЫ ИЗ ПОЛЬШИ,КОСМЕТИКА,",
-     "requests30d": 29
-    }
-   ]
-  },
-  {
-   "country": "cn",
-   "niche": "services",
-   "requests7d": 191,
-   "requestsPrev7d": 206,
-   "requestsPrev7dNormalized": 245,
-   "changePct": -22.0,
-   "requests30d": 807,
-   "chats": 93,
-   "topChats": [
-    {
-     "username": "guangzhouchina",
-     "title": "Guangzhou_ru | г. Гуанчжоу, Китай | КНР",
-     "requests30d": 156
-    },
-    {
-     "username": "hainan_kitaj",
-     "title": "Хайнань | Санья ЧАТ",
-     "requests30d": 119
-    },
-    {
-     "username": "kazakhi_v_kitae",
-     "title": "Казахи в Китае 🇰🇿🇨🇳",
-     "requests30d": 62
-    }
-   ]
-  },
-  {
-   "country": "am",
-   "niche": "services",
-   "requests7d": 188,
-   "requestsPrev7d": 187,
-   "requestsPrev7dNormalized": 223,
-   "changePct": -15.7,
-   "requests30d": 645,
-   "chats": 74,
-   "topChats": [
-    {
-     "username": "rusarmenia",
-     "title": "РУССКИЕ В АРМЕНИИ",
-     "requests30d": 61
-    },
-    {
-     "username": "lifeindilijan",
-     "title": "Life (Events) in Dilijan",
-     "requests30d": 49
-    },
-    {
-     "username": "erevanmoms",
-     "title": "МАМЫ И ПАПЫ В ЕРЕВАНЕ 🇦🇲 ЧАТ",
-     "requests30d": 45
-    }
-   ]
-  },
-  {
    "country": "sa",
    "niche": "real-estate",
-   "requests7d": 172,
-   "requestsPrev7d": 172,
-   "requestsPrev7dNormalized": 205,
-   "changePct": -16.1,
-   "requests30d": 612,
-   "chats": 20,
+   "requests7d": 182,
+   "requestsPrev7d": 178,
+   "requestsPrev7dNormalized": 199,
+   "changePct": -8.5,
+   "requests30d": 633,
+   "chats": 23,
    "topChats": [
     {
      "username": "saudiyaxizmatlar",
      "title": "SAUDIYADAGI XIZMATLAR",
-     "requests30d": 291
+     "requests30d": 297
     },
     {
      "username": "saudiaru",
      "title": "Русскоязычные в Саудии",
-     "requests30d": 120
+     "requests30d": 121
     },
     {
      "username": "mekka_medina_hijaz",
@@ -2076,51 +2049,105 @@
    ]
   },
   {
+   "country": "am",
+   "niche": "services",
+   "requests7d": 175,
+   "requestsPrev7d": 197,
+   "requestsPrev7dNormalized": 220,
+   "changePct": -20.5,
+   "requests30d": 649,
+   "chats": 73,
+   "topChats": [
+    {
+     "username": "rusarmenia",
+     "title": "РУССКИЕ В АРМЕНИИ",
+     "requests30d": 62
+    },
+    {
+     "username": "lifeindilijan",
+     "title": "Life (Events) in Dilijan",
+     "requests30d": 51
+    },
+    {
+     "username": "erevanmoms",
+     "title": "МАМЫ И ПАПЫ В ЕРЕВАНЕ 🇦🇲 ЧАТ",
+     "requests30d": 44
+    }
+   ]
+  },
+  {
    "country": "ua",
    "niche": "freight",
-   "requests7d": 167,
-   "requestsPrev7d": 180,
-   "requestsPrev7dNormalized": 215,
-   "changePct": -22.3,
-   "requests30d": 580,
+   "requests7d": 165,
+   "requestsPrev7d": 195,
+   "requestsPrev7dNormalized": 218,
+   "changePct": -24.3,
+   "requests30d": 605,
    "chats": 176,
    "topChats": [
     {
      "username": "vantazhni_perevezennya_ua",
      "title": "Вантажні перевезення UA | Україна",
-     "requests30d": 69
+     "requests30d": 70
     },
     {
      "username": "gruzoperevozki_ukraina",
      "title": "ГРУЗОПЕРЕВЕЗЕННЯ УКРАЇНА",
-     "requests30d": 47
+     "requests30d": 52
     },
     {
      "username": "riznorobohi",
      "title": "ВАНТАЖНИКИ, РІЗНОРОБОЧІ, КИЇВ",
-     "requests30d": 39
+     "requests30d": 41
+    }
+   ]
+  },
+  {
+   "country": "in",
+   "niche": "goods",
+   "requests7d": 165,
+   "requestsPrev7d": 112,
+   "requestsPrev7dNormalized": 125,
+   "changePct": 32.0,
+   "requests30d": 549,
+   "chats": 152,
+   "topChats": [
+    {
+     "username": "goa_baraxlanet",
+     "title": "Гоа | Индия - Барахолка",
+     "requests30d": 33
+    },
+    {
+     "username": "mhroomsindelhi",
+     "title": "UPSC - MH Rooms in Delhi ORN 1",
+     "requests30d": 29
+    },
+    {
+     "username": "rumayapur",
+     "title": "[𝐑𝐔] 𝐌𝐀𝐘𝐀𝐏𝐔𝐑 𝐈𝐒𝐊𝐂𝐎𝐍",
+     "requests30d": 23
     }
    ]
   },
   {
    "country": "it",
    "niche": "services",
-   "requests7d": 161,
-   "requestsPrev7d": 157,
-   "requestsPrev7dNormalized": 187,
-   "changePct": -13.9,
-   "requests30d": 865,
-   "chats": 95,
+   "requests7d": 157,
+   "requestsPrev7d": 161,
+   "requestsPrev7dNormalized": 180,
+   "changePct": -12.8,
+   "requests30d": 876,
+   "chats": 96,
    "topChats": [
     {
      "username": "snginitaly2022",
      "title": "СНГ Studenti in Italia🎓 🇮🇹",
-     "requests30d": 237
+     "requests30d": 235
     },
     {
      "username": "studentlazio",
      "title": "СТУДЕНТЫ Лацио (Рим)",
-     "requests30d": 200
+     "requests30d": 201
     },
     {
      "username": "uzbekstudentsinitaly",
@@ -2130,68 +2157,14 @@
    ]
   },
   {
-   "country": "in",
-   "niche": "goods",
-   "requests7d": 153,
-   "requestsPrev7d": 105,
-   "requestsPrev7dNormalized": 125,
-   "changePct": 22.4,
-   "requests30d": 533,
-   "chats": 151,
-   "topChats": [
-    {
-     "username": "mhroomsindelhi",
-     "title": "UPSC - MH Rooms in Delhi ORN 1",
-     "requests30d": 30
-    },
-    {
-     "username": "goa_baraxlanet",
-     "title": "Гоа | Индия - Барахолка",
-     "requests30d": 30
-    },
-    {
-     "username": "princebgmigcc",
-     "title": "princebgmigcc",
-     "requests30d": 23
-    }
-   ]
-  },
-  {
-   "country": "kg",
-   "niche": "jobs",
-   "requests7d": 152,
-   "requestsPrev7d": 186,
-   "requestsPrev7dNormalized": 222,
-   "changePct": -31.5,
-   "requests30d": 651,
-   "chats": 103,
-   "topChats": [
-    {
-     "username": "advtusa",
-     "title": "Туса PR-щиков и маркетологов",
-     "requests30d": 106
-    },
-    {
-     "username": "jumush_bishkekkg",
-     "title": "Бишкек Жумуш Работа 🇰🇬 (вакансия)",
-     "requests30d": 74
-    },
-    {
-     "username": "bishkek_jumush",
-     "title": "Бишкек жумуш Работа 🇰🇬",
-     "requests30d": 68
-    }
-   ]
-  },
-  {
    "country": "cy",
    "niche": "goods",
    "requests7d": 150,
-   "requestsPrev7d": 156,
-   "requestsPrev7dNormalized": 186,
-   "changePct": -19.4,
-   "requests30d": 587,
-   "chats": 62,
+   "requestsPrev7d": 158,
+   "requestsPrev7dNormalized": 177,
+   "changePct": -15.3,
+   "requests30d": 599,
+   "chats": 64,
    "topChats": [
     {
      "username": "cyprus_femchat",
@@ -2201,7 +2174,7 @@
     {
      "username": "northcyprusforum",
      "title": "СЕВЕРНЫЙ КИПР | ФОРУМ",
-     "requests30d": 53
+     "requests30d": 55
     },
     {
      "username": "cyprusfleamarket",
@@ -2211,122 +2184,41 @@
    ]
   },
   {
-   "country": "at",
-   "niche": "services",
-   "requests7d": 136,
-   "requestsPrev7d": 160,
-   "requestsPrev7dNormalized": 191,
-   "changePct": -28.8,
-   "requests30d": 572,
-   "chats": 51,
+   "country": "kg",
+   "niche": "jobs",
+   "requests7d": 138,
+   "requestsPrev7d": 203,
+   "requestsPrev7dNormalized": 227,
+   "changePct": -39.2,
+   "requests30d": 641,
+   "chats": 104,
    "topChats": [
     {
-     "username": "qgzojezjescwnjzk",
-     "title": "Вена Украинцы Відень Українці.",
-     "requests30d": 60
+     "username": "advtusa",
+     "title": "Туса PR-щиков и маркетологов",
+     "requests30d": 102
     },
     {
-     "username": "austriapost",
-     "title": "Посылки | Австрия",
-     "requests30d": 46
+     "username": "jumush_bishkekkg",
+     "title": "Бишкек Жумуш Работа 🇰🇬 (вакансия)",
+     "requests30d": 78
     },
     {
-     "username": "wzaemodopomoga",
-     "title": "Група взаємодопомоги Відень.",
-     "requests30d": 39
-    }
-   ]
-  },
-  {
-   "country": "cz",
-   "niche": "services",
-   "requests7d": 135,
-   "requestsPrev7d": 179,
-   "requestsPrev7dNormalized": 213,
-   "changePct": -36.6,
-   "requests30d": 521,
-   "chats": 76,
-   "topChats": [
-    {
-     "username": "pruzbegim",
-     "title": "Ўзбегим маданият туризм маркази 🇺🇿 - 🇨🇿",
-     "requests30d": 123
-    },
-    {
-     "username": "pragarobota",
-     "title": "Прага Фушки",
-     "requests30d": 33
-    },
-    {
-     "username": "prague_doctor",
-     "title": "Медицина и врачи | Прага | Чехия",
-     "requests30d": 32
-    }
-   ]
-  },
-  {
-   "country": "am",
-   "niche": "goods",
-   "requests7d": 135,
-   "requestsPrev7d": 109,
-   "requestsPrev7dNormalized": 130,
-   "changePct": 3.8,
-   "requests30d": 410,
-   "chats": 56,
-   "topChats": [
-    {
-     "username": "erevan5",
-     "title": "🇦🇲Ереван Чат Объявления Барахолка🇦🇲",
-     "requests30d": 40
-    },
-    {
-     "username": "baraxolka_in_armenia",
-     "title": "Барахолка в Армении",
-     "requests30d": 37
-    },
-    {
-     "username": "lifeingyumri",
-     "title": "Переезд в Гюмри",
-     "requests30d": 36
-    }
-   ]
-  },
-  {
-   "country": "me",
-   "niche": "goods",
-   "requests7d": 126,
-   "requestsPrev7d": 106,
-   "requestsPrev7dNormalized": 126,
-   "changePct": 0.0,
-   "requests30d": 402,
-   "chats": 49,
-   "topChats": [
-    {
-     "username": "vhercegnovi",
-     "title": "Херцег-Нови. Черногория l Главный чат",
-     "requests30d": 67
-    },
-    {
-     "username": "women_women_pg",
-     "title": "ЖЕНСКИЙ ЧАТ ПОДГОРИЦЫ 💃🏻",
-     "requests30d": 45
-    },
-    {
-     "username": "kids_montenegro",
-     "title": "Детская Барахолка Черногория",
-     "requests30d": 30
+     "username": "bishkek_jumush",
+     "title": "Бишкек жумуш Работа 🇰🇬",
+     "requests30d": 66
     }
    ]
   },
   {
    "country": "fr",
    "niche": "services",
-   "requests7d": 125,
-   "requestsPrev7d": 147,
-   "requestsPrev7dNormalized": 175,
-   "changePct": -28.6,
-   "requests30d": 546,
-   "chats": 70,
+   "requests7d": 135,
+   "requestsPrev7d": 139,
+   "requestsPrev7dNormalized": 155,
+   "changePct": -12.9,
+   "requests30d": 560,
+   "chats": 69,
    "topChats": [
     {
      "username": "parisinfoexpress",
@@ -2341,73 +2233,451 @@
     {
      "username": "ukraine_france_azure",
      "title": "🇺🇦 Українці на Лазуровому узбережжі [чат]",
+     "requests30d": 47
+    }
+   ]
+  },
+  {
+   "country": "am",
+   "niche": "goods",
+   "requests7d": 133,
+   "requestsPrev7d": 117,
+   "requestsPrev7dNormalized": 131,
+   "changePct": 1.5,
+   "requests30d": 423,
+   "chats": 56,
+   "topChats": [
+    {
+     "username": "erevan5",
+     "title": "🇦🇲Ереван Чат Объявления Барахолка🇦🇲",
      "requests30d": 42
+    },
+    {
+     "username": "lifeingyumri",
+     "title": "Переезд в Гюмри",
+     "requests30d": 41
+    },
+    {
+     "username": "baraxolka_in_armenia",
+     "title": "Барахолка в Армении",
+     "requests30d": 39
     }
    ]
   },
   {
    "country": "cz",
-   "niche": "jobs",
-   "requests7d": 123,
-   "requestsPrev7d": 102,
-   "requestsPrev7dNormalized": 122,
-   "changePct": 0.8,
-   "requests30d": 479,
-   "chats": 103,
+   "niche": "services",
+   "requests7d": 129,
+   "requestsPrev7d": 166,
+   "requestsPrev7dNormalized": 186,
+   "changePct": -30.6,
+   "requests30d": 512,
+   "chats": 75,
    "topChats": [
+    {
+     "username": "pruzbegim",
+     "title": "Ўзбегим маданият туризм маркази 🇺🇿 - 🇨🇿",
+     "requests30d": 126
+    },
+    {
+     "username": "prague_doctor",
+     "title": "Медицина и врачи | Прага | Чехия",
+     "requests30d": 32
+    },
     {
      "username": "pragarobota",
      "title": "Прага Фушки",
-     "requests30d": 56
+     "requests30d": 26
+    }
+   ]
+  },
+  {
+   "country": "me",
+   "niche": "goods",
+   "requests7d": 128,
+   "requestsPrev7d": 110,
+   "requestsPrev7dNormalized": 123,
+   "changePct": 4.1,
+   "requests30d": 406,
+   "chats": 49,
+   "topChats": [
+    {
+     "username": "vhercegnovi",
+     "title": "Херцег-Нови. Черногория l Главный чат",
+     "requests30d": 64
     },
     {
-     "username": "vova5621",
-     "title": "Чехия- Прага Работа- Фушки.",
-     "requests30d": 28
+     "username": "women_women_pg",
+     "title": "ЖЕНСКИЙ ЧАТ ПОДГОРИЦЫ 💃🏻",
+     "requests30d": 45
     },
     {
-     "username": "praha_robota_cz",
-     "title": "Українці в Чехії | Прага Робота Фушки",
-     "requests30d": 28
+     "username": "kids_montenegro",
+     "title": "Детская Барахолка Черногория",
+     "requests30d": 30
+    }
+   ]
+  },
+  {
+   "country": "at",
+   "niche": "services",
+   "requests7d": 127,
+   "requestsPrev7d": 171,
+   "requestsPrev7dNormalized": 191,
+   "changePct": -33.5,
+   "requests30d": 580,
+   "chats": 51,
+   "topChats": [
+    {
+     "username": "qgzojezjescwnjzk",
+     "title": "Вена Украинцы Відень Українці.",
+     "requests30d": 60
+    },
+    {
+     "username": "austriapost",
+     "title": "Посылки | Австрия",
+     "requests30d": 48
+    },
+    {
+     "username": "wzaemodopomoga",
+     "title": "Група взаємодопомоги Відень.",
+     "requests30d": 39
+    }
+   ]
+  },
+  {
+   "country": "il",
+   "niche": "goods",
+   "requests7d": 127,
+   "requestsPrev7d": 117,
+   "requestsPrev7dNormalized": 131,
+   "changePct": -3.1,
+   "requests30d": 473,
+   "chats": 39,
+   "topChats": [
+    {
+     "username": "haifakartasokrovish",
+     "title": "Карта сокровищ. Хайфа. Крайоты.",
+     "requests30d": 281
+    },
+    {
+     "username": "freekarmiel",
+     "title": "Шалом, Кармиэль!",
+     "requests30d": 44
+    },
+    {
+     "username": "my_eilat_chat",
+     "title": "Мой Эйлат - Чат",
+     "requests30d": 19
+    }
+   ]
+  },
+  {
+   "country": "lk",
+   "niche": "goods",
+   "requests7d": 125,
+   "requestsPrev7d": 85,
+   "requestsPrev7dNormalized": 95,
+   "changePct": 31.6,
+   "requests30d": 355,
+   "chats": 36,
+   "topChats": [
+    {
+     "username": "shri_lanka_by_sell",
+     "title": "Купи/Продай 🇱🇰 Sri Lanka",
+     "requests30d": 116
+    },
+    {
+     "username": "shri_lanka_ru",
+     "title": "ЧАТ 🇱🇰 Шри-Ланка",
+     "requests30d": 61
+    },
+    {
+     "username": "weligamnost",
+     "title": "ВЕЛИГАМНОСТЬ 🏄‍♀️🛵🏖️ ШРИ-ЛАНКА",
+     "requests30d": 42
+    }
+   ]
+  },
+  {
+   "country": "kg",
+   "niche": "real-estate",
+   "requests7d": 124,
+   "requestsPrev7d": 102,
+   "requestsPrev7dNormalized": 114,
+   "changePct": 8.8,
+   "requests30d": 434,
+   "chats": 49,
+   "topChats": [
+    {
+     "username": "rent_kg_chat",
+     "title": "Совместная аренда Кыргызстан 🇰🇬 Подселение, квартира, дом, сдать, снять, жилье, посуточно | Бишкек, Ош, Каракол, Иссык-Куль",
+     "requests30d": 131
+    },
+    {
+     "username": "kvartira_bishkekkg",
+     "title": "Бишкек Квартира Аренда🇰🇬",
+     "requests30d": 121
+    },
+    {
+     "username": "delovoy_tokmok",
+     "title": "Деловой Токмок 🇰🇬 группа",
+     "requests30d": 21
+    }
+   ]
+  },
+  {
+   "country": "by",
+   "niche": "real-estate",
+   "requests7d": 122,
+   "requestsPrev7d": 101,
+   "requestsPrev7dNormalized": 113,
+   "changePct": 8.0,
+   "requests30d": 535,
+   "chats": 63,
+   "topChats": [
+    {
+     "username": "kvartira_minsk_by",
+     "title": "Квартиры | В Минске 🏠",
+     "requests30d": 248
+    },
+    {
+     "username": "flattylocals",
+     "title": "Ищу соседа Минск | Беларусь | Flatty - 🏡",
+     "requests30d": 92
+    },
+    {
+     "username": "kontroler_brest",
+     "title": "Брест: всё здесь",
+     "requests30d": 32
     }
    ]
   },
   {
    "country": "pt",
    "niche": "services",
-   "requests7d": 121,
-   "requestsPrev7d": 141,
-   "requestsPrev7dNormalized": 168,
-   "changePct": -28.0,
-   "requests30d": 501,
-   "chats": 63,
+   "requests7d": 119,
+   "requestsPrev7d": 142,
+   "requestsPrev7dNormalized": 159,
+   "changePct": -25.2,
+   "requests30d": 504,
+   "chats": 64,
    "topChats": [
     {
      "username": "uainpt",
      "title": "Українці в Португалії. Єдиний Чат 🇵🇹 🇺🇦",
-     "requests30d": 72
+     "requests30d": 71
     },
     {
      "username": "devishnikportugal",
      "title": "Девичник в Португалии",
-     "requests30d": 39
+     "requests30d": 37
     },
     {
      "username": "ukrporto",
      "title": "Українці в Порто🇺🇦|Португалія🇵🇹",
+     "requests30d": 33
+    }
+   ]
+  },
+  {
+   "country": "pl",
+   "niche": "jobs",
+   "requests7d": 114,
+   "requestsPrev7d": 169,
+   "requestsPrev7dNormalized": 189,
+   "changePct": -39.7,
+   "requests30d": 556,
+   "chats": 188,
+   "topChats": [
+    {
+     "username": "pol_relocation",
+     "title": "IT СV: Poland Relocation",
+     "requests30d": 26
+    },
+    {
+     "username": "robota_warsawa",
+     "title": "Варшава|Робота|Оголошення",
+     "requests30d": 18
+    },
+    {
+     "username": "warszawa_nasza_praca",
+     "title": "РАБОТА Варшава.🛠 Praca Warszawa 🇵🇱",
+     "requests30d": 16
+    }
+   ]
+  },
+  {
+   "country": "cz",
+   "niche": "jobs",
+   "requests7d": 114,
+   "requestsPrev7d": 116,
+   "requestsPrev7dNormalized": 130,
+   "changePct": -12.3,
+   "requests30d": 476,
+   "chats": 103,
+   "topChats": [
+    {
+     "username": "pragarobota",
+     "title": "Прага Фушки",
+     "requests30d": 54
+    },
+    {
+     "username": "vova5621",
+     "title": "Чехия- Прага Работа- Фушки.",
      "requests30d": 32
+    },
+    {
+     "username": "pruzbegim",
+     "title": "Ўзбегим маданият туризм маркази 🇺🇿 - 🇨🇿",
+     "requests30d": 25
+    }
+   ]
+  },
+  {
+   "country": "cn",
+   "niche": "goods",
+   "requests7d": 113,
+   "requestsPrev7d": 87,
+   "requestsPrev7dNormalized": 97,
+   "changePct": 16.5,
+   "requests30d": 406,
+   "chats": 78,
+   "topChats": [
+    {
+     "username": "hainan_kitaj",
+     "title": "Хайнань | Санья ЧАТ",
+     "requests30d": 100
+    },
+    {
+     "username": "guangzhouchina",
+     "title": "Guangzhou_ru | г. Гуанчжоу, Китай | КНР",
+     "requests30d": 88
+    },
+    {
+     "username": "hainantravelme",
+     "title": "чат Хайнань",
+     "requests30d": 18
+    }
+   ]
+  },
+  {
+   "country": "gb",
+   "niche": "services",
+   "requests7d": 112,
+   "requestsPrev7d": 148,
+   "requestsPrev7dNormalized": 166,
+   "changePct": -32.5,
+   "requests30d": 511,
+   "chats": 98,
+   "topChats": [
+    {
+     "username": "uzbekistansocietyintheuk",
+     "title": "Uzbekistan Society in The UK",
+     "requests30d": 130
+    },
+    {
+     "username": "job_londonn",
+     "title": "JOB LONDON",
+     "requests30d": 24
+    },
+    {
+     "username": "britaniyadagiuzbeklar",
+     "title": "ANGLIYADAGI UZBEKLAR | UK | BUYUK BRITANIYADAGI UZBEKLAR | UNITED KINGDOM | АНГЛИЯДАГИ | УЗБЕКИ В АНГЛИИ | БУЮК БРИТАНИЯДАГИ",
+     "requests30d": 22
+    }
+   ]
+  },
+  {
+   "country": "ar",
+   "niche": "services",
+   "requests7d": 106,
+   "requestsPrev7d": 116,
+   "requestsPrev7dNormalized": 130,
+   "changePct": -18.5,
+   "requests30d": 391,
+   "chats": 38,
+   "topChats": [
+    {
+     "username": "rodyvargentine",
+     "title": "Роды в Аргентине",
+     "requests30d": 56
+    },
+    {
+     "username": "russkie_v_argentine",
+     "title": "РУССКИЕ В АРГЕНТИНЕ 🇦🇷 ЧАТ | Аргентина - форум",
+     "requests30d": 50
+    },
+    {
+     "username": "argdom",
+     "title": "ARGDOM🇦🇷",
+     "requests30d": 40
+    }
+   ]
+  },
+  {
+   "country": "br",
+   "niche": "services",
+   "requests7d": 104,
+   "requestsPrev7d": 134,
+   "requestsPrev7dNormalized": 150,
+   "changePct": -30.7,
+   "requests30d": 486,
+   "chats": 33,
+   "topChats": [
+    {
+     "username": "brfloripa",
+     "title": "Floripa Forum | Форум Флорипа",
+     "requests30d": 200
+    },
+    {
+     "username": "pochta_brazil",
+     "title": "Посылка Отправить/Получить",
+     "requests30d": 143
+    },
+    {
+     "username": "brazil_for_you_floripa",
+     "title": "Флорианополис чат Florianopolis - SC",
+     "requests30d": 31
+    }
+   ]
+  },
+  {
+   "country": "kz",
+   "niche": "real-estate",
+   "requests7d": 103,
+   "requestsPrev7d": 91,
+   "requestsPrev7dNormalized": 102,
+   "changePct": 1.0,
+   "requests30d": 311,
+   "chats": 71,
+   "topChats": [
+    {
+     "username": "kvartirant_kosshy",
+     "title": "Аренда квартир Косшы Лесная поляна Тайтобе на длительный срок",
+     "requests30d": 25
+    },
+    {
+     "username": "martuk",
+     "title": "• Мартук • Мартучане объединяйтесь •",
+     "requests30d": 23
+    },
+    {
+     "username": "almata_ish_taksi",
+     "title": "Almatadagi Uzbeklari 🇺🇿🇰🇿",
+     "requests30d": 23
     }
    ]
   },
   {
    "country": "ae",
    "niche": "jobs",
-   "requests7d": 120,
-   "requestsPrev7d": 114,
-   "requestsPrev7dNormalized": 136,
-   "changePct": -11.8,
-   "requests30d": 415,
-   "chats": 145,
+   "requests7d": 100,
+   "requestsPrev7d": 132,
+   "requestsPrev7dNormalized": 148,
+   "changePct": -32.4,
+   "requests30d": 418,
+   "chats": 151,
    "topChats": [
     {
      "username": "chat_dubai_group",
@@ -2427,257 +2697,41 @@
    ]
   },
   {
-   "country": "pl",
-   "niche": "jobs",
-   "requests7d": 118,
-   "requestsPrev7d": 170,
-   "requestsPrev7dNormalized": 203,
-   "changePct": -41.9,
-   "requests30d": 558,
-   "chats": 187,
-   "topChats": [
-    {
-     "username": "pol_relocation",
-     "title": "IT СV: Poland Relocation",
-     "requests30d": 26
-    },
-    {
-     "username": "robota_warsawa",
-     "title": "Варшава|Робота|Оголошення",
-     "requests30d": 16
-    },
-    {
-     "username": "polshadagiuz",
-     "title": "Polshadagi O‘zbeklar🇺🇿🇵🇱 | Узбеки в Польше",
-     "requests30d": 16
-    }
-   ]
-  },
-  {
-   "country": "by",
-   "niche": "real-estate",
-   "requests7d": 116,
-   "requestsPrev7d": 95,
-   "requestsPrev7dNormalized": 113,
-   "changePct": 2.7,
-   "requests30d": 544,
-   "chats": 60,
-   "topChats": [
-    {
-     "username": "kvartira_minsk_by",
-     "title": "Квартиры | В Минске 🏠",
-     "requests30d": 256
-    },
-    {
-     "username": "flattylocals",
-     "title": "Ищу соседа Минск | Беларусь | Flatty - 🏡",
-     "requests30d": 96
-    },
-    {
-     "username": "nedvizhimostnb",
-     "title": "Недвижимость РБ, Минск, Копище/НБ.",
-     "requests30d": 31
-    }
-   ]
-  },
-  {
-   "country": "il",
+   "country": "bg",
    "niche": "goods",
-   "requests7d": 114,
-   "requestsPrev7d": 115,
-   "requestsPrev7dNormalized": 137,
-   "changePct": -16.8,
-   "requests30d": 460,
-   "chats": 36,
+   "requests7d": 98,
+   "requestsPrev7d": 84,
+   "requestsPrev7dNormalized": 94,
+   "changePct": 4.3,
+   "requests30d": 335,
+   "chats": 58,
    "topChats": [
     {
-     "username": "haifakartasokrovish",
-     "title": "Карта сокровищ. Хайфа. Крайоты.",
-     "requests30d": 278
+     "username": "uamominvarna",
+     "title": "Мами🇺🇦 Варни 🇧🇬 Спілкування",
+     "requests30d": 108
     },
     {
-     "username": "freekarmiel",
-     "title": "Шалом, Кармиэль!",
-     "requests30d": 40
-    },
-    {
-     "username": "kryskikrasyat_rez",
-     "title": "Крыски красят Hachette 💅",
-     "requests30d": 18
-    }
-   ]
-  },
-  {
-   "country": "lk",
-   "niche": "goods",
-   "requests7d": 114,
-   "requestsPrev7d": 87,
-   "requestsPrev7dNormalized": 104,
-   "changePct": 9.6,
-   "requests30d": 344,
-   "chats": 37,
-   "topChats": [
-    {
-     "username": "shri_lanka_by_sell",
-     "title": "Купи/Продай 🇱🇰 Sri Lanka",
-     "requests30d": 113
-    },
-    {
-     "username": "shri_lanka_ru",
-     "title": "ЧАТ 🇱🇰 Шри-Ланка",
-     "requests30d": 64
-    },
-    {
-     "username": "weligamnost",
-     "title": "ВЕЛИГАМНОСТЬ 🏄‍♀️🛵🏖️ ШРИ-ЛАНКА",
-     "requests30d": 37
-    }
-   ]
-  },
-  {
-   "country": "gb",
-   "niche": "services",
-   "requests7d": 112,
-   "requestsPrev7d": 150,
-   "requestsPrev7dNormalized": 179,
-   "changePct": -37.4,
-   "requests30d": 510,
-   "chats": 98,
-   "topChats": [
-    {
-     "username": "uzbekistansocietyintheuk",
-     "title": "Uzbekistan Society in The UK",
-     "requests30d": 134
-    },
-    {
-     "username": "job_londonn",
-     "title": "JOB LONDON",
-     "requests30d": 24
-    },
-    {
-     "username": "britaniyadagiuzbeklar",
-     "title": "ANGLIYADAGI UZBEKLAR | UK | BUYUK BRITANIYADAGI UZBEKLAR | UNITED KINGDOM | АНГЛИЯДАГИ | УЗБЕКИ В АНГЛИИ | БУЮК БРИТАНИЯДАГИ",
-     "requests30d": 23
-    }
-   ]
-  },
-  {
-   "country": "kg",
-   "niche": "real-estate",
-   "requests7d": 112,
-   "requestsPrev7d": 101,
-   "requestsPrev7dNormalized": 120,
-   "changePct": -6.7,
-   "requests30d": 426,
-   "chats": 49,
-   "topChats": [
-    {
-     "username": "rent_kg_chat",
-     "title": "Совместная аренда Кыргызстан 🇰🇬 Подселение, квартира, дом, сдать, снять, жилье, посуточно | Бишкек, Ош, Каракол, Иссык-Куль",
-     "requests30d": 135
-    },
-    {
-     "username": "kvartira_bishkekkg",
-     "title": "Бишкек Квартира Аренда🇰🇬",
-     "requests30d": 122
-    },
-    {
-     "username": "delovoy_tokmok",
-     "title": "Деловой Токмок 🇰🇬 группа",
-     "requests30d": 21
-    }
-   ]
-  },
-  {
-   "country": "cn",
-   "niche": "goods",
-   "requests7d": 109,
-   "requestsPrev7d": 92,
-   "requestsPrev7dNormalized": 110,
-   "changePct": -0.9,
-   "requests30d": 413,
-   "chats": 75,
-   "topChats": [
-    {
-     "username": "hainan_kitaj",
-     "title": "Хайнань | Санья ЧАТ",
-     "requests30d": 101
-    },
-    {
-     "username": "guangzhouchina",
-     "title": "Guangzhou_ru | г. Гуанчжоу, Китай | КНР",
-     "requests30d": 97
-    },
-    {
-     "username": "hainantravelme",
-     "title": "чат Хайнань",
+     "username": "ukrainplovdiv",
+     "title": "Украинцы в Пловдив 🇺🇦",
      "requests30d": 19
-    }
-   ]
-  },
-  {
-   "country": "ar",
-   "niche": "services",
-   "requests7d": 109,
-   "requestsPrev7d": 107,
-   "requestsPrev7dNormalized": 128,
-   "changePct": -14.8,
-   "requests30d": 384,
-   "chats": 39,
-   "topChats": [
-    {
-     "username": "rodyvargentine",
-     "title": "Роды в Аргентине",
-     "requests30d": 56
     },
     {
-     "username": "russkie_v_argentine",
-     "title": "РУССКИЕ В АРГЕНТИНЕ 🇦🇷 ЧАТ | Аргентина - форум",
-     "requests30d": 49
-    },
-    {
-     "username": "argdom",
-     "title": "ARGDOM🇦🇷",
-     "requests30d": 41
-    }
-   ]
-  },
-  {
-   "country": "br",
-   "niche": "services",
-   "requests7d": 106,
-   "requestsPrev7d": 134,
-   "requestsPrev7dNormalized": 160,
-   "changePct": -33.8,
-   "requests30d": 474,
-   "chats": 33,
-   "topChats": [
-    {
-     "username": "brfloripa",
-     "title": "Floripa Forum | Форум Флорипа",
-     "requests30d": 191
-    },
-    {
-     "username": "pochta_brazil",
-     "title": "Посылка Отправить/Получить",
-     "requests30d": 146
-    },
-    {
-     "username": "brazil_for_you_floripa",
-     "title": "Флорианополис чат Florianopolis - SC",
-     "requests30d": 29
+     "username": "varna_vse_svoi",
+     "title": "Варна. ВСЕ свои 💃🕺",
+     "requests30d": 11
     }
    ]
   },
   {
    "country": "de",
    "niche": "jobs",
-   "requests7d": 102,
-   "requestsPrev7d": 114,
-   "requestsPrev7dNormalized": 136,
-   "changePct": -25.0,
-   "requests30d": 377,
-   "chats": 154,
+   "requests7d": 97,
+   "requestsPrev7d": 113,
+   "requestsPrev7dNormalized": 126,
+   "changePct": -23.0,
+   "requests30d": 372,
+   "chats": 152,
    "topChats": [
     {
      "username": "eupwork",
@@ -2687,77 +2741,104 @@
     {
      "username": "agenturfurarbeit",
      "title": "Работа в Германии по землям",
-     "requests30d": 34
+     "requests30d": 33
     },
     {
      "username": "jobinde",
      "title": "Работа в Германии",
-     "requests30d": 26
+     "requests30d": 24
     }
    ]
   },
   {
-   "country": "bg",
-   "niche": "goods",
-   "requests7d": 102,
-   "requestsPrev7d": 82,
-   "requestsPrev7dNormalized": 98,
-   "changePct": 4.1,
-   "requests30d": 329,
-   "chats": 58,
+   "country": "kr",
+   "niche": "real-estate",
+   "requests7d": 97,
+   "requestsPrev7d": 81,
+   "requestsPrev7dNormalized": 91,
+   "changePct": 6.6,
+   "requests30d": 223,
+   "chats": 57,
    "topChats": [
     {
-     "username": "uamominvarna",
-     "title": "Мами🇺🇦 Варни 🇧🇬 Спілкування",
-     "requests30d": 106
+     "username": "chonan_arbait",
+     "title": "충남(CHONAN) ARBAIT",
+     "requests30d": 32
     },
     {
-     "username": "ukrainplovdiv",
-     "title": "Украинцы в Пловдив 🇺🇦",
-     "requests30d": 19
+     "username": "yeungnamuzstudent",
+     "title": "영남대학교 🇰🇷 & 🇺🇿",
+     "requests30d": 18
     },
     {
-     "username": "uainplovdiv",
-     "title": "Пловдив Українці у Болгарії 🇺🇦🇧🇬",
-     "requests30d": 12
+     "username": "cheongjuuzbekgroup",
+     "title": "Cheongjudagi(청주) O'zbeklar🇺🇿",
+     "requests30d": 15
     }
    ]
   },
   {
-   "country": "us",
+   "country": "eg",
    "niche": "goods",
-   "requests7d": 100,
-   "requestsPrev7d": 113,
-   "requestsPrev7dNormalized": 135,
-   "changePct": -25.9,
-   "requests30d": 464,
-   "chats": 171,
+   "requests7d": 94,
+   "requestsPrev7d": 104,
+   "requestsPrev7dNormalized": 116,
+   "changePct": -19.0,
+   "requests30d": 339,
+   "chats": 49,
    "topChats": [
     {
-     "username": "arzmarket_vice",
-     "title": "arzmarket_vice",
-     "requests30d": 89
+     "username": "dahabchat",
+     "title": "ДАХАБ ЧАТ 🏝",
+     "requests30d": 88
     },
     {
-     "username": "uzbegimamerica",
-     "title": "🇺🇿UZBEGIM AMERICA🇺🇸",
-     "requests30d": 44
+     "username": "hurghadalive",
+     "title": "Гайд Хургада 🇪🇬 Египет",
+     "requests30d": 42
     },
     {
-     "username": "kyrgyzyinchicago",
-     "title": "Кыргызы в Чикаго",
-     "requests30d": 21
+     "username": "misrmaslahat",
+     "title": "MISR MASLAHAT",
+     "requests30d": 24
+    }
+   ]
+  },
+  {
+   "country": "sa",
+   "niche": "goods",
+   "requests7d": 94,
+   "requestsPrev7d": 54,
+   "requestsPrev7dNormalized": 60,
+   "changePct": 56.7,
+   "requests30d": 332,
+   "chats": 24,
+   "topChats": [
+    {
+     "username": "saudiyaxizmatlar",
+     "title": "SAUDIYADAGI XIZMATLAR",
+     "requests30d": 169
+    },
+    {
+     "username": "saudiaru",
+     "title": "Русскоязычные в Саудии",
+     "requests30d": 64
+    },
+    {
+     "username": "mekka_medina_hijaz",
+     "title": "Мекка и Медина Объявления",
+     "requests30d": 27
     }
    ]
   },
   {
    "country": "us",
    "niche": "freight",
-   "requests7d": 98,
-   "requestsPrev7d": 68,
-   "requestsPrev7dNormalized": 81,
-   "changePct": 21.0,
-   "requests30d": 267,
+   "requests7d": 94,
+   "requestsPrev7d": 76,
+   "requestsPrev7dNormalized": 85,
+   "changePct": 10.6,
+   "requests30d": 274,
    "chats": 56,
    "topChats": [
     {
@@ -2768,29 +2849,83 @@
     {
      "username": "fleetmanagers",
      "title": "FLEET MANAGERS",
-     "requests30d": 45
+     "requests30d": 44
     },
     {
-     "username": "truck_driver_us",
-     "title": "ДАЛЬНОБОЙЩИКИ США🇺🇸🛞",
-     "requests30d": 31
+     "username": "current_hot_loads",
+     "title": "Hot loads",
+     "requests30d": 34
+    }
+   ]
+  },
+  {
+   "country": "lt",
+   "niche": "services",
+   "requests7d": 92,
+   "requestsPrev7d": 87,
+   "requestsPrev7dNormalized": 97,
+   "changePct": -5.2,
+   "requests30d": 298,
+   "chats": 31,
+   "topChats": [
+    {
+     "username": "benjkoni1",
+     "title": "Граница Шальчининкай.&.Бенякони.",
+     "requests30d": 74
+    },
+    {
+     "username": "vilnius_ukr",
+     "title": "🇱🇹 Вільнюс. Ми з України 🇺🇦",
+     "requests30d": 39
+    },
+    {
+     "username": "ex_pl_lv_lt",
+     "title": "Вывоз авто из ЕС",
+     "requests30d": 24
+    }
+   ]
+  },
+  {
+   "country": "us",
+   "niche": "goods",
+   "requests7d": 91,
+   "requestsPrev7d": 112,
+   "requestsPrev7dNormalized": 125,
+   "changePct": -27.2,
+   "requests30d": 460,
+   "chats": 172,
+   "topChats": [
+    {
+     "username": "arzmarket_vice",
+     "title": "arzmarket_vice",
+     "requests30d": 81
+    },
+    {
+     "username": "uzbegimamerica",
+     "title": "🇺🇿UZBEGIM AMERICA🇺🇸",
+     "requests30d": 43
+    },
+    {
+     "username": "kyrgyzyinchicago",
+     "title": "Кыргызы в Чикаго",
+     "requests30d": 20
     }
    ]
   },
   {
    "country": "nl",
    "niche": "real-estate",
-   "requests7d": 97,
-   "requestsPrev7d": 57,
-   "requestsPrev7dNormalized": 68,
-   "changePct": 42.6,
-   "requests30d": 277,
-   "chats": 24,
+   "requests7d": 91,
+   "requestsPrev7d": 67,
+   "requestsPrev7dNormalized": 75,
+   "changePct": 21.3,
+   "requests30d": 278,
+   "chats": 25,
    "topChats": [
     {
      "username": "choyxonacommm",
      "title": "ЧАЙХАНА",
-     "requests30d": 224
+     "requests30d": 222
     },
     {
      "username": "helpuainnlv2",
@@ -2805,213 +2940,51 @@
    ]
   },
   {
-   "country": "kz",
-   "niche": "real-estate",
-   "requests7d": 94,
-   "requestsPrev7d": 101,
-   "requestsPrev7dNormalized": 120,
-   "changePct": -21.7,
-   "requests30d": 301,
-   "chats": 69,
-   "topChats": [
-    {
-     "username": "kvartirant_kosshy",
-     "title": "Аренда квартир Косшы Лесная поляна Тайтобе на длительный срок",
-     "requests30d": 26
-    },
-    {
-     "username": "almata_ish_taksi",
-     "title": "Almatadagi Uzbeklari 🇺🇿🇰🇿",
-     "requests30d": 23
-    },
-    {
-     "username": "martuk",
-     "title": "• Мартук • Мартучане объединяйтесь •",
-     "requests30d": 22
-    }
-   ]
-  },
-  {
-   "country": "lt",
+   "country": "my",
    "niche": "services",
-   "requests7d": 94,
-   "requestsPrev7d": 88,
+   "requests7d": 86,
+   "requestsPrev7d": 94,
    "requestsPrev7dNormalized": 105,
-   "changePct": -10.5,
-   "requests30d": 298,
-   "chats": 31,
+   "changePct": -18.1,
+   "requests30d": 347,
+   "chats": 26,
    "topChats": [
     {
-     "username": "benjkoni1",
-     "title": "Граница Шальчининкай.&.Бенякони.",
-     "requests30d": 74
+     "username": "wtswtbwttbybella",
+     "title": "[ 🇲🇾 ] WTS WTB WTT Concert Tickets",
+     "requests30d": 112
     },
     {
-     "username": "vilnius_ukr",
-     "title": "🇱🇹 Вільнюс. Ми з України 🇺🇦",
-     "requests30d": 38
+     "username": "yamahasniperv1v2v3",
+     "title": "Y15/Y16 SG",
+     "requests30d": 93
     },
     {
-     "username": "litvaua2023",
-     "title": "Українці в Литві",
-     "requests30d": 24
-    }
-   ]
-  },
-  {
-   "country": "sa",
-   "niche": "goods",
-   "requests7d": 93,
-   "requestsPrev7d": 59,
-   "requestsPrev7dNormalized": 70,
-   "changePct": 32.9,
-   "requests30d": 339,
-   "chats": 24,
-   "topChats": [
-    {
-     "username": "saudiyaxizmatlar",
-     "title": "SAUDIYADAGI XIZMATLAR",
-     "requests30d": 176
-    },
-    {
-     "username": "saudiaru",
-     "title": "Русскоязычные в Саудии",
-     "requests30d": 65
-    },
-    {
-     "username": "mekka_medina_hijaz",
-     "title": "Мекка и Медина Объявления",
-     "requests30d": 27
-    }
-   ]
-  },
-  {
-   "country": "kr",
-   "niche": "real-estate",
-   "requests7d": 93,
-   "requestsPrev7d": 74,
-   "requestsPrev7dNormalized": 88,
-   "changePct": 5.7,
-   "requests30d": 216,
-   "chats": 54,
-   "topChats": [
-    {
-     "username": "chonan_arbait",
-     "title": "충남(CHONAN) ARBAIT",
-     "requests30d": 32
-    },
-    {
-     "username": "yeungnamuzstudent",
-     "title": "영남대학교 🇰🇷 & 🇺🇿",
-     "requests30d": 18
-    },
-    {
-     "username": "arbaytgyeongju",
-     "title": "Кёнджу арбайт & работа 경주시",
-     "requests30d": 15
-    }
-   ]
-  },
-  {
-   "country": "eg",
-   "niche": "goods",
-   "requests7d": 89,
-   "requestsPrev7d": 99,
-   "requestsPrev7dNormalized": 118,
-   "changePct": -24.6,
-   "requests30d": 331,
-   "chats": 48,
-   "topChats": [
-    {
-     "username": "dahabchat",
-     "title": "ДАХАБ ЧАТ 🏝",
-     "requests30d": 89
-    },
-    {
-     "username": "hurghadalive",
-     "title": "Гайд Хургада 🇪🇬 Египет",
-     "requests30d": 42
-    },
-    {
-     "username": "misrmaslahat",
-     "title": "MISR MASLAHAT",
-     "requests30d": 20
-    }
-   ]
-  },
-  {
-   "country": "md",
-   "niche": "real-estate",
-   "requests7d": 85,
-   "requestsPrev7d": 87,
-   "requestsPrev7dNormalized": 104,
-   "changePct": -18.3,
-   "requests30d": 280,
-   "chats": 31,
-   "topChats": [
-    {
-     "username": "chiriechisinaurent",
-     "title": "Квартиры посуточно, помесячно, Кишинев/Chirie Chisinau",
-     "requests30d": 125
-    },
-    {
-     "username": "pmr_com",
-     "title": "Барахолка ПМР Объявления Приднестровье",
-     "requests30d": 71
-    },
-    {
-     "username": "ua_kishinev",
-     "title": "Дорогие Украинцы в Кишинёве и в Молдове",
-     "requests30d": 37
-    }
-   ]
-  },
-  {
-   "country": "cy",
-   "niche": "jobs",
-   "requests7d": 84,
-   "requestsPrev7d": 82,
-   "requestsPrev7dNormalized": 98,
-   "changePct": -14.3,
-   "requests30d": 307,
-   "chats": 29,
-   "topChats": [
-    {
-     "username": "cyprusithr",
-     "title": "CY iT HR",
-     "requests30d": 161
-    },
-    {
-     "username": "uacyprus",
-     "title": "Українці на Кіпрі",
-     "requests30d": 37
-    },
-    {
-     "username": "work_cyprus",
-     "title": "Вакансии Кипр | Работа Кипр",
-     "requests30d": 16
+     "username": "kazakhs_in_malaysia",
+     "title": "Малайзиядағы қазақтар / Казахи в Малайзии",
+     "requests30d": 33
     }
    ]
   },
   {
    "country": "tj",
    "niche": "services",
-   "requests7d": 84,
-   "requestsPrev7d": 59,
-   "requestsPrev7dNormalized": 70,
-   "changePct": 20.0,
-   "requests30d": 216,
-   "chats": 50,
+   "requests7d": 85,
+   "requestsPrev7d": 60,
+   "requestsPrev7dNormalized": 67,
+   "changePct": 26.9,
+   "requests30d": 220,
+   "chats": 48,
    "topChats": [
     {
      "username": "gulakandozliklar",
      "title": "Дунё бӯйлаб Ғӯлакандозликлар!!!",
-     "requests30d": 102
+     "requests30d": 109
     },
     {
      "username": "sokin_makon_tjm",
      "title": "Sokin Makon TJM",
-     "requests30d": 22
+     "requests30d": 23
     },
     {
      "username": "hudjandtashkenttaxi",
@@ -3021,100 +2994,19 @@
    ]
   },
   {
-   "country": "cn",
-   "niche": "freight",
-   "requests7d": 78,
-   "requestsPrev7d": 139,
-   "requestsPrev7dNormalized": 166,
-   "changePct": -53.0,
-   "requests30d": 346,
-   "chats": 59,
-   "topChats": [
-    {
-     "username": "zzzzz777777zzzz777",
-     "title": "Алашанькоу",
-     "requests30d": 80
-    },
-    {
-     "username": "gruz_china",
-     "title": "🇨🇳Китай грузы | НУР ЖОЛЫ | ДОСТЫК АВТО | АЛАШАНЬКОУ | БАХТЫ | ХОРГОС | КАЛЖАТ | 2024 🚛🚚",
-     "requests30d": 70
-    },
-    {
-     "username": "cargo75",
-     "title": "Груз Китай 🇨🇳 🇷🇺 Россия",
-     "requests30d": 51
-    }
-   ]
-  },
-  {
-   "country": "ro",
-   "niche": "goods",
-   "requests7d": 77,
-   "requestsPrev7d": 80,
-   "requestsPrev7dNormalized": 95,
-   "changePct": -18.9,
-   "requests30d": 280,
-   "chats": 47,
-   "topChats": [
-    {
-     "username": "mamaia_ua",
-     "title": "Мамая 🌴🇷🇴 и Соседи 🇺🇦",
-     "requests30d": 36
-    },
-    {
-     "username": "ukraineconstanta",
-     "title": "Констанца : Українці в Констанці, Украинцы в Констанце, Ukrainians in Constanta, Мамая, Наводари, Эфория, Румыния, Румынии",
-     "requests30d": 36
-    },
-    {
-     "username": "brasovua",
-     "title": "Брашов Український",
-     "requests30d": 34
-    }
-   ]
-  },
-  {
-   "country": "cz",
-   "niche": "goods",
-   "requests7d": 76,
-   "requestsPrev7d": 61,
-   "requestsPrev7dNormalized": 73,
-   "changePct": 4.1,
-   "requests30d": 240,
-   "chats": 56,
-   "topChats": [
-    {
-     "username": "otdamdarompraha",
-     "title": "OtdamDaromPraha",
-     "requests30d": 65
-    },
-    {
-     "username": "pruzbegim",
-     "title": "Ўзбегим маданият туризм маркази 🇺🇿 - 🇨🇿",
-     "requests30d": 22
-    },
-    {
-     "username": "bazarprague",
-     "title": "Bazar.Prague Барахолка Прага Чехия",
-     "requests30d": 21
-    }
-   ]
-  },
-  {
    "country": "am",
    "niche": "real-estate",
-   "requests7d": 75,
-   "requestsPrev7d": 77,
-   "requestsPrev7dNormalized": 92,
-   "changePct": -18.5,
-   "requests30d": 298,
-   "chats": 34,
+   "requests7d": 80,
+   "requestsPrev7d": 60,
+   "requestsPrev7dNormalized": 67,
+   "changePct": 19.4,
+   "requests30d": 297,
+   "chats": 35,
    "topChats": [
     {
      "username": "rent_comissionfree",
      "title": "Съезжаю раньше | Аренда без комиссии | Армения, Ереван | Rent fee / commission free Yerevan, Armenia",
-     "requests30d": 190
+     "requests30d": 184
     },
     {
      "username": "armeniacalling",
@@ -3122,9 +3014,63 @@
      "requests30d": 15
     },
     {
-     "username": "colivearmeniachat",
-     "title": "Coliving Armenia (коливинг Армения)",
-     "requests30d": 11
+     "username": "rusarmenia",
+     "title": "РУССКИЕ В АРМЕНИИ",
+     "requests30d": 12
+    }
+   ]
+  },
+  {
+   "country": "vn",
+   "niche": "jobs",
+   "requests7d": 79,
+   "requestsPrev7d": 66,
+   "requestsPrev7dNormalized": 74,
+   "changePct": 6.8,
+   "requests30d": 272,
+   "chats": 55,
+   "topChats": [
+    {
+     "username": "nhatrangwork",
+     "title": "Нячанг РАБОТА",
+     "requests30d": 67
+    },
+    {
+     "username": "nhatrang_rabota",
+     "title": "Нячанг 🇻🇳 Работа, вакансии",
+     "requests30d": 42
+    },
+    {
+     "username": "rabota_vietnam",
+     "title": "Работа Вьетнам 🇻🇳",
+     "requests30d": 27
+    }
+   ]
+  },
+  {
+   "country": "ro",
+   "niche": "goods",
+   "requests7d": 76,
+   "requestsPrev7d": 86,
+   "requestsPrev7dNormalized": 96,
+   "changePct": -20.8,
+   "requests30d": 289,
+   "chats": 47,
+   "topChats": [
+    {
+     "username": "mamaia_ua",
+     "title": "Мамая 🌴🇷🇴 и Соседи 🇺🇦",
+     "requests30d": 39
+    },
+    {
+     "username": "brasovua",
+     "title": "Брашов Український",
+     "requests30d": 38
+    },
+    {
+     "username": "ukraineconstanta",
+     "title": "Констанца : Українці в Констанці, Украинцы в Констанце, Ukrainians in Constanta, Мамая, Наводари, Эфория, Румыния, Румынии",
+     "requests30d": 36
     }
    ]
   },
@@ -3132,52 +3078,25 @@
    "country": "ee",
    "niche": "services",
    "requests7d": 74,
-   "requestsPrev7d": 55,
-   "requestsPrev7dNormalized": 66,
-   "changePct": 12.1,
-   "requests30d": 235,
+   "requestsPrev7d": 53,
+   "requestsPrev7dNormalized": 59,
+   "changePct": 25.4,
+   "requests30d": 242,
    "chats": 18,
    "topChats": [
     {
      "username": "otvezut",
      "title": "Чат водителей, попутчиков. Посылки, пассажиры для водителей",
-     "requests30d": 86
+     "requests30d": 87
     },
     {
      "username": "perekupchat777",
      "title": "Perekup Auto Chat",
-     "requests30d": 82
+     "requests30d": 86
     },
     {
      "username": "izrigichat",
      "title": "О границах, поездках и попутчиках: Рига, Москва, Минск, Таллин, Спб",
-     "requests30d": 12
-    }
-   ]
-  },
-  {
-   "country": "eg",
-   "niche": "real-estate",
-   "requests7d": 74,
-   "requestsPrev7d": 59,
-   "requestsPrev7dNormalized": 70,
-   "changePct": 5.7,
-   "requests30d": 218,
-   "chats": 34,
-   "topChats": [
-    {
-     "username": "hurghadalive",
-     "title": "Гайд Хургада 🇪🇬 Египет",
-     "requests30d": 48
-    },
-    {
-     "username": "dahabchat",
-     "title": "ДАХАБ ЧАТ 🏝",
-     "requests30d": 37
-    },
-    {
-     "username": "kvartiry_doma_egipet",
-     "title": "Аренда Продажа Недвижимость 🇪🇬",
      "requests30d": 14
     }
    ]
@@ -3186,11 +3105,11 @@
    "country": "in",
    "niche": "jobs",
    "requests7d": 74,
-   "requestsPrev7d": 60,
-   "requestsPrev7dNormalized": 72,
-   "changePct": 2.8,
-   "requests30d": 199,
-   "chats": 87,
+   "requestsPrev7d": 66,
+   "requestsPrev7dNormalized": 74,
+   "changePct": 0.0,
+   "requests30d": 204,
+   "chats": 89,
    "topChats": [
     {
      "username": "bangalore_jobs",
@@ -3203,26 +3122,242 @@
      "requests30d": 13
     },
     {
-     "username": "nhjobs",
-     "title": "NHS jobs for Doctors",
-     "requests30d": 12
+     "username": "jobs_in_bangalore",
+     "title": "Jobs Posting / Searching",
+     "requests30d": 11
+    }
+   ]
+  },
+  {
+   "country": "eg",
+   "niche": "real-estate",
+   "requests7d": 73,
+   "requestsPrev7d": 62,
+   "requestsPrev7dNormalized": 69,
+   "changePct": 5.8,
+   "requests30d": 220,
+   "chats": 35,
+   "topChats": [
+    {
+     "username": "hurghadalive",
+     "title": "Гайд Хургада 🇪🇬 Египет",
+     "requests30d": 45
+    },
+    {
+     "username": "dahabchat",
+     "title": "ДАХАБ ЧАТ 🏝",
+     "requests30d": 36
+    },
+    {
+     "username": "kvartiry_doma_egipet",
+     "title": "Аренда Продажа Недвижимость 🇪🇬",
+     "requests30d": 15
+    }
+   ]
+  },
+  {
+   "country": "cy",
+   "niche": "jobs",
+   "requests7d": 70,
+   "requestsPrev7d": 91,
+   "requestsPrev7dNormalized": 102,
+   "changePct": -31.4,
+   "requests30d": 302,
+   "chats": 29,
+   "topChats": [
+    {
+     "username": "cyprusithr",
+     "title": "CY iT HR",
+     "requests30d": 160
+    },
+    {
+     "username": "uacyprus",
+     "title": "Українці на Кіпрі",
+     "requests30d": 35
+    },
+    {
+     "username": "cuprushelpers",
+     "title": "CypRus Helpers Кипр",
+     "requests30d": 15
+    }
+   ]
+  },
+  {
+   "country": "by",
+   "niche": "freight",
+   "requests7d": 70,
+   "requestsPrev7d": 61,
+   "requestsPrev7dNormalized": 68,
+   "changePct": 2.9,
+   "requests30d": 257,
+   "chats": 106,
+   "topChats": [
+    {
+     "username": "www_gruzotaksi_by",
+     "title": "Попутный груз по РБ",
+     "requests30d": 39
+    },
+    {
+     "username": "travelersminsk",
+     "title": "Посылки 📦 Доставки🧳 Попутчики 🙋 Водители 🚘",
+     "requests30d": 20
+    },
+    {
+     "username": "dostawka_eu_by",
+     "title": "❗️ДОСТАВКА: EU👉BY👉EU❗️",
+     "requests30d": 15
+    }
+   ]
+  },
+  {
+   "country": "cz",
+   "niche": "goods",
+   "requests7d": 70,
+   "requestsPrev7d": 55,
+   "requestsPrev7dNormalized": 62,
+   "changePct": 12.9,
+   "requests30d": 239,
+   "chats": 55,
+   "topChats": [
+    {
+     "username": "otdamdarompraha",
+     "title": "OtdamDaromPraha",
+     "requests30d": 61
+    },
+    {
+     "username": "pruzbegim",
+     "title": "Ўзбегим маданият туризм маркази 🇺🇿 - 🇨🇿",
+     "requests30d": 24
+    },
+    {
+     "username": "bazarprague",
+     "title": "Bazar.Prague Барахолка Прага Чехия",
+     "requests30d": 22
+    }
+   ]
+  },
+  {
+   "country": "al",
+   "niche": "services",
+   "requests7d": 68,
+   "requestsPrev7d": 71,
+   "requestsPrev7dNormalized": 79,
+   "changePct": -13.9,
+   "requests30d": 312,
+   "chats": 17,
+   "topChats": [
+    {
+     "username": "albaniavlore",
+     "title": "Українці в Албанії",
+     "requests30d": 81
+    },
+    {
+     "username": "albaniaukraine",
+     "title": "Албанія для Українців",
+     "requests30d": 79
+    },
+    {
+     "username": "durres_aktual",
+     "title": "Дуррес Чат🇦🇱",
+     "requests30d": 51
+    }
+   ]
+  },
+  {
+   "country": "md",
+   "niche": "real-estate",
+   "requests7d": 67,
+   "requestsPrev7d": 99,
+   "requestsPrev7dNormalized": 111,
+   "changePct": -39.6,
+   "requests30d": 280,
+   "chats": 30,
+   "topChats": [
+    {
+     "username": "chiriechisinaurent",
+     "title": "Квартиры посуточно, помесячно, Кишинев/Chirie Chisinau",
+     "requests30d": 125
+    },
+    {
+     "username": "pmr_com",
+     "title": "Барахолка ПМР Объявления Приднестровье",
+     "requests30d": 70
+    },
+    {
+     "username": "ua_kishinev",
+     "title": "Дорогие Украинцы в Кишинёве и в Молдове",
+     "requests30d": 36
+    }
+   ]
+  },
+  {
+   "country": "tj",
+   "niche": "real-estate",
+   "requests7d": 67,
+   "requestsPrev7d": 46,
+   "requestsPrev7dNormalized": 51,
+   "changePct": 31.4,
+   "requests30d": 165,
+   "chats": 11,
+   "topChats": [
+    {
+     "username": "sokin_makon_tjm",
+     "title": "Sokin Makon TJM",
+     "requests30d": 131
+    },
+    {
+     "username": "gulakandozliklar",
+     "title": "Дунё бӯйлаб Ғӯлакандозликлар!!!",
+     "requests30d": 11
+    },
+    {
+     "username": "arendakvartirdushanbe",
+     "title": "Сдать/Снять квартиру в Душанбе без посредников",
+     "requests30d": 9
+    }
+   ]
+  },
+  {
+   "country": "fr",
+   "niche": "real-estate",
+   "requests7d": 66,
+   "requestsPrev7d": 50,
+   "requestsPrev7dNormalized": 56,
+   "changePct": 17.9,
+   "requests30d": 220,
+   "chats": 43,
+   "topChats": [
+    {
+     "username": "parisinfoexpress",
+     "title": "ПАРИЖ ЧАТ EXPRESS🇫🇷",
+     "requests30d": 58
+    },
+    {
+     "username": "russiansin_paris",
+     "title": "Русские в Париже",
+     "requests30d": 45
+    },
+    {
+     "username": "housing_in_france",
+     "title": "🇺🇦 Жильё во Франции",
+     "requests30d": 11
     }
    ]
   },
   {
    "country": "lv",
    "niche": "services",
-   "requests7d": 74,
-   "requestsPrev7d": 43,
-   "requestsPrev7dNormalized": 51,
-   "changePct": 45.1,
-   "requests30d": 148,
+   "requests7d": 65,
+   "requestsPrev7d": 53,
+   "requestsPrev7dNormalized": 59,
+   "changePct": 10.2,
+   "requests30d": 153,
    "chats": 27,
    "topChats": [
     {
      "username": "rigastudents",
      "title": "Latviyadagi Yurtdoshlar🇺🇿",
-     "requests30d": 62
+     "requests30d": 65
     },
     {
      "username": "bura4ki_trehovo",
@@ -3237,68 +3372,41 @@
    ]
   },
   {
-   "country": "my",
+   "country": "sk",
    "niche": "services",
-   "requests7d": 71,
-   "requestsPrev7d": 91,
-   "requestsPrev7dNormalized": 108,
-   "changePct": -34.3,
-   "requests30d": 330,
-   "chats": 25,
+   "requests7d": 64,
+   "requestsPrev7d": 107,
+   "requestsPrev7dNormalized": 120,
+   "changePct": -46.7,
+   "requests30d": 306,
+   "chats": 45,
    "topChats": [
     {
-     "username": "wtswtbwttbybella",
-     "title": "[ 🇲🇾 ] WTS WTB WTT Concert Tickets",
-     "requests30d": 112
+     "username": "slovakiatop1",
+     "title": "Словаччина Slovakia Словакия + Братислава",
+     "requests30d": 51
     },
     {
-     "username": "yamahasniperv1v2v3",
-     "title": "Y15/Y16 SG",
-     "requests30d": 87
+     "username": "arendabratislava",
+     "title": "Братислава Словакия Чат • Работа",
+     "requests30d": 42
     },
     {
-     "username": "kazakhs_in_malaysia",
-     "title": "Малайзиядағы қазақтар / Казахи в Малайзии",
-     "requests30d": 33
-    }
-   ]
-  },
-  {
-   "country": "al",
-   "niche": "services",
-   "requests7d": 70,
-   "requestsPrev7d": 69,
-   "requestsPrev7dNormalized": 82,
-   "changePct": -14.6,
-   "requests30d": 313,
-   "chats": 17,
-   "topChats": [
-    {
-     "username": "albaniavlore",
-     "title": "Українці в Албанії",
-     "requests30d": 82
-    },
-    {
-     "username": "albaniaukraine",
-     "title": "Албанія для Українців",
-     "requests30d": 80
-    },
-    {
-     "username": "durres_aktual",
-     "title": "Дуррес Чат🇦🇱",
-     "requests30d": 50
+     "username": "uzbeksinslovakia",
+     "title": "Узбеки в Словакии ||| Slovakiyadagi Uzbeklar Officiall",
+     "requests30d": 17
     }
    ]
   },
   {
    "country": "es",
    "niche": "jobs",
-   "requests7d": 70,
-   "requestsPrev7d": 77,
-   "requestsPrev7dNormalized": 92,
-   "changePct": -23.9,
-   "requests30d": 233,
-   "chats": 88,
+   "requests7d": 64,
+   "requestsPrev7d": 87,
+   "requestsPrev7dNormalized": 97,
+   "changePct": -34.0,
+   "requests30d": 237,
+   "chats": 87,
    "topChats": [
     {
      "username": "alicantetop",
@@ -3313,159 +3421,51 @@
     {
      "username": "spainwork",
      "title": "ИСПАНИЯ РАБОТА 🛠 ВАКАНСИИ РЕЗЮМЕ",
-     "requests30d": 22
+     "requests30d": 23
     }
    ]
   },
   {
-   "country": "by",
-   "niche": "freight",
-   "requests7d": 68,
-   "requestsPrev7d": 62,
-   "requestsPrev7dNormalized": 74,
-   "changePct": -8.1,
-   "requests30d": 251,
-   "chats": 105,
+   "country": "ch",
+   "niche": "goods",
+   "requests7d": 64,
+   "requestsPrev7d": 43,
+   "requestsPrev7dNormalized": 48,
+   "changePct": 33.3,
+   "requests30d": 156,
+   "chats": 23,
    "topChats": [
     {
-     "username": "www_gruzotaksi_by",
-     "title": "Попутный груз по РБ",
+     "username": "unkommerziellermarktplatzbasel",
+     "title": "Unkommerzieller Marktplatz Basel",
+     "requests30d": 64
+    },
+    {
+     "username": "uncommercial_bielbienne",
+     "title": "Uncommercial Market Biel/Bienne",
      "requests30d": 35
     },
     {
-     "username": "travelersminsk",
-     "title": "Посылки 📦 Доставки🧳 Попутчики 🙋 Водители 🚘",
-     "requests30d": 21
-    },
-    {
-     "username": "dostawka_eu_by",
-     "title": "❗️ДОСТАВКА: EU👉BY👉EU❗️",
-     "requests30d": 13
-    }
-   ]
-  },
-  {
-   "country": "vn",
-   "niche": "jobs",
-   "requests7d": 67,
-   "requestsPrev7d": 67,
-   "requestsPrev7dNormalized": 80,
-   "changePct": -16.2,
-   "requests30d": 266,
-   "chats": 54,
-   "topChats": [
-    {
-     "username": "nhatrangwork",
-     "title": "Нячанг РАБОТА",
-     "requests30d": 63
-    },
-    {
-     "username": "nhatrang_rabota",
-     "title": "Нячанг 🇻🇳 Работа, вакансии",
-     "requests30d": 42
-    },
-    {
-     "username": "rabota_vietnam",
-     "title": "Работа Вьетнам 🇻🇳",
-     "requests30d": 28
-    }
-   ]
-  },
-  {
-   "country": "tj",
-   "niche": "real-estate",
-   "requests7d": 67,
-   "requestsPrev7d": 37,
-   "requestsPrev7dNormalized": 44,
-   "changePct": 52.3,
-   "requests30d": 154,
-   "chats": 12,
-   "topChats": [
-    {
-     "username": "sokin_makon_tjm",
-     "title": "Sokin Makon TJM",
-     "requests30d": 122
-    },
-    {
-     "username": "gulakandozliklar",
-     "title": "Дунё бӯйлаб Ғӯлакандозликлар!!!",
-     "requests30d": 10
-    },
-    {
-     "username": "arendakvartirdushanbe",
-     "title": "Сдать/Снять квартиру в Душанбе без посредников",
-     "requests30d": 7
-    }
-   ]
-  },
-  {
-   "country": "sk",
-   "niche": "services",
-   "requests7d": 66,
-   "requestsPrev7d": 109,
-   "requestsPrev7dNormalized": 130,
-   "changePct": -49.2,
-   "requests30d": 310,
-   "chats": 44,
-   "topChats": [
-    {
-     "username": "slovakiatop1",
-     "title": "Словаччина Slovakia Словакия + Братислава",
-     "requests30d": 51
-    },
-    {
-     "username": "arendabratislava",
-     "title": "Братислава Словакия Чат • Работа",
-     "requests30d": 45
-    },
-    {
-     "username": "kosice_now",
-     "title": "🔉 Кошице NOW | Чат",
-     "requests30d": 17
-    }
-   ]
-  },
-  {
-   "country": "fr",
-   "niche": "real-estate",
-   "requests7d": 66,
-   "requestsPrev7d": 46,
-   "requestsPrev7dNormalized": 55,
-   "changePct": 20.0,
-   "requests30d": 218,
-   "chats": 43,
-   "topChats": [
-    {
-     "username": "parisinfoexpress",
-     "title": "ПАРИЖ ЧАТ EXPRESS🇫🇷",
-     "requests30d": 61
-    },
-    {
-     "username": "russiansin_paris",
-     "title": "Русские в Париже",
-     "requests30d": 45
-    },
-    {
-     "username": "housing_in_france",
-     "title": "🇺🇦 Жильё во Франции",
-     "requests30d": 12
+     "username": "unkommerziellermarktluzern",
+     "title": "LU: Unkommerzieller Markt Lozärn",
+     "requests30d": 9
     }
    ]
   },
   {
    "country": "cy",
    "niche": "real-estate",
-   "requests7d": 65,
-   "requestsPrev7d": 51,
-   "requestsPrev7dNormalized": 61,
-   "changePct": 6.6,
-   "requests30d": 250,
-   "chats": 43,
+   "requests7d": 63,
+   "requestsPrev7d": 53,
+   "requestsPrev7dNormalized": 59,
+   "changePct": 6.8,
+   "requests30d": 253,
+   "chats": 42,
    "topChats": [
     {
      "username": "uacyprus",
      "title": "Українці на Кіпрі",
-     "requests30d": 61
+     "requests30d": 63
     },
     {
      "username": "cyprusprop",
@@ -3475,18 +3475,45 @@
     {
      "username": "sharabara2026",
      "title": "🤝SHARA-БАРА🤜🤛",
-     "requests30d": 27
+     "requests30d": 26
+    }
+   ]
+  },
+  {
+   "country": "lk",
+   "niche": "real-estate",
+   "requests7d": 62,
+   "requestsPrev7d": 50,
+   "requestsPrev7dNormalized": 56,
+   "changePct": 10.7,
+   "requests30d": 264,
+   "chats": 20,
+   "topChats": [
+    {
+     "username": "shri_lanka_rent",
+     "title": "Аренда 🇱🇰 Недвижимость",
+     "requests30d": 180
+    },
+    {
+     "username": "lankacoliving",
+     "title": "Шри-Ланка: коливинг",
+     "requests30d": 26
+    },
+    {
+     "username": "rentlankagroup",
+     "title": "Аренда жилья Шри Ланка 🇱🇰 Аренда недвижимости Шри",
+     "requests30d": 12
     }
    ]
   },
   {
    "country": "al",
    "niche": "goods",
-   "requests7d": 64,
-   "requestsPrev7d": 40,
-   "requestsPrev7dNormalized": 48,
-   "changePct": 33.3,
-   "requests30d": 193,
+   "requests7d": 62,
+   "requestsPrev7d": 47,
+   "requestsPrev7dNormalized": 53,
+   "changePct": 17.0,
+   "requests30d": 197,
    "chats": 15,
    "topChats": [
     {
@@ -3495,31 +3522,31 @@
      "requests30d": 68
     },
     {
-     "username": "albaniaukraine",
-     "title": "Албанія для Українців",
-     "requests30d": 33
-    },
-    {
      "username": "durres_aktual",
      "title": "Дуррес Чат🇦🇱",
-     "requests30d": 33
+     "requests30d": 36
+    },
+    {
+     "username": "albaniaukraine",
+     "title": "Албанія для Українців",
+     "requests30d": 36
     }
    ]
   },
   {
    "country": "ie",
    "niche": "services",
-   "requests7d": 62,
-   "requestsPrev7d": 62,
-   "requestsPrev7dNormalized": 74,
-   "changePct": -16.2,
-   "requests30d": 228,
+   "requests7d": 61,
+   "requestsPrev7d": 59,
+   "requestsPrev7dNormalized": 66,
+   "changePct": -7.6,
+   "requests30d": 231,
    "chats": 49,
    "topChats": [
     {
      "username": "ukrainian_in_ireland",
      "title": "Українці в Ірландії",
-     "requests30d": 50
+     "requests30d": 52
     },
     {
      "username": "irlandiya_pidtrymka",
@@ -3536,11 +3563,11 @@
   {
    "country": "rs",
    "niche": "real-estate",
-   "requests7d": 60,
-   "requestsPrev7d": 47,
-   "requestsPrev7dNormalized": 56,
-   "changePct": 7.1,
-   "requests30d": 180,
+   "requests7d": 59,
+   "requestsPrev7d": 49,
+   "requestsPrev7dNormalized": 55,
+   "changePct": 7.3,
+   "requests30d": 181,
    "chats": 46,
    "topChats": [
     {
@@ -3556,78 +3583,24 @@
     {
      "username": "supersubotica",
      "title": "Полезная Суботица",
-     "requests30d": 11
-    }
-   ]
-  },
-  {
-   "country": "lk",
-   "niche": "real-estate",
-   "requests7d": 58,
-   "requestsPrev7d": 46,
-   "requestsPrev7dNormalized": 55,
-   "changePct": 5.5,
-   "requests30d": 259,
-   "chats": 21,
-   "topChats": [
-    {
-     "username": "shri_lanka_rent",
-     "title": "Аренда 🇱🇰 Недвижимость",
-     "requests30d": 171
-    },
-    {
-     "username": "lankacoliving",
-     "title": "Шри-Ланка: коливинг",
-     "requests30d": 27
-    },
-    {
-     "username": "rentlankagroup",
-     "title": "Аренда жилья Шри Ланка 🇱🇰 Аренда недвижимости Шри",
      "requests30d": 12
-    }
-   ]
-  },
-  {
-   "country": "ch",
-   "niche": "goods",
-   "requests7d": 57,
-   "requestsPrev7d": 33,
-   "requestsPrev7dNormalized": 39,
-   "changePct": 46.2,
-   "requests30d": 138,
-   "chats": 22,
-   "topChats": [
-    {
-     "username": "unkommerziellermarktplatzbasel",
-     "title": "Unkommerzieller Marktplatz Basel",
-     "requests30d": 48
-    },
-    {
-     "username": "uncommercial_bielbienne",
-     "title": "Uncommercial Market Biel/Bienne",
-     "requests30d": 34
-    },
-    {
-     "username": "unkommerziellermarktluzern",
-     "title": "LU: Unkommerzieller Markt Lozärn",
-     "requests30d": 9
     }
    ]
   },
   {
    "country": "pl",
    "niche": "real-estate",
-   "requests7d": 55,
-   "requestsPrev7d": 41,
-   "requestsPrev7dNormalized": 49,
-   "changePct": 12.2,
-   "requests30d": 177,
-   "chats": 70,
+   "requests7d": 58,
+   "requestsPrev7d": 48,
+   "requestsPrev7dNormalized": 54,
+   "changePct": 7.4,
+   "requests30d": 190,
+   "chats": 73,
    "topChats": [
     {
      "username": "warszawakvartira",
      "title": "Аренда Жильё Варшава Комнаты Квартиры Wynajem",
-     "requests30d": 31
+     "requests30d": 33
     },
     {
      "username": "belastok_chat",
@@ -3637,51 +3610,132 @@
     {
      "username": "ukrainians_in_torun",
      "title": "Українці в Торуні (Torun Ukraine Торунь)",
-     "requests30d": 7
+     "requests30d": 8
     }
    ]
   },
   {
-   "country": "ch",
+   "country": "ca",
    "niche": "services",
-   "requests7d": 54,
-   "requestsPrev7d": 60,
-   "requestsPrev7dNormalized": 72,
-   "changePct": -25.0,
-   "requests30d": 237,
-   "chats": 44,
+   "requests7d": 56,
+   "requestsPrev7d": 75,
+   "requestsPrev7dNormalized": 84,
+   "changePct": -33.3,
+   "requests30d": 228,
+   "chats": 53,
    "topChats": [
     {
-     "username": "stgallenukraine",
-     "title": "Українці в Санкт-Галлен 🇨🇭🇺🇦. Украинцы в St. Gallen (Sankt Gallen). Кантон Ст. Ґаллен (Ст. Галлен).",
-     "requests30d": 25
+     "username": "uu_calgary",
+     "title": "UU Calgary - Українці в Калгарі 🇺🇦🇨🇦",
+     "requests30d": 33
     },
     {
-     "username": "bernukraine",
-     "title": "Українці у Берні 🇨🇭🇺🇦. Украинцы в Берне. Кантон Берн (Bern).",
-     "requests30d": 20
+     "username": "firstukrnl",
+     "title": "Ukrainians in Newfoundland and Labrador / Українці Ньюфаундленда та Лабрадору",
+     "requests30d": 17
     },
     {
-     "username": "refugeesinswitzerland",
-     "title": "Помощь украинцам в Швейцарии🇨🇭",
-     "requests30d": 19
+     "username": "prcuaet",
+     "title": "PR CUAET PRCUAET КУАЕТ",
+     "requests30d": 17
+    }
+   ]
+  },
+  {
+   "country": "cn",
+   "niche": "freight",
+   "requests7d": 55,
+   "requestsPrev7d": 149,
+   "requestsPrev7dNormalized": 167,
+   "changePct": -67.1,
+   "requests30d": 347,
+   "chats": 59,
+   "topChats": [
+    {
+     "username": "zzzzz777777zzzz777",
+     "title": "Алашанькоу",
+     "requests30d": 82
+    },
+    {
+     "username": "gruz_china",
+     "title": "🇨🇳Китай грузы | НУР ЖОЛЫ | ДОСТЫК АВТО | АЛАШАНЬКОУ | БАХТЫ | ХОРГОС | КАЛЖАТ | 2024 🚛🚚",
+     "requests30d": 70
+    },
+    {
+     "username": "cargo75",
+     "title": "Груз Китай 🇨🇳 🇷🇺 Россия",
+     "requests30d": 52
+    }
+   ]
+  },
+  {
+   "country": "it",
+   "niche": "goods",
+   "requests7d": 54,
+   "requestsPrev7d": 40,
+   "requestsPrev7dNormalized": 45,
+   "changePct": 20.0,
+   "requests30d": 215,
+   "chats": 58,
+   "topChats": [
+    {
+     "username": "studentlazio",
+     "title": "СТУДЕНТЫ Лацио (Рим)",
+     "requests30d": 61
+    },
+    {
+     "username": "mtg_ita",
+     "title": "Magic: The Gathering ITA",
+     "requests30d": 16
+    },
+    {
+     "username": "cianfrusacci",
+     "title": "CIANFRUSACCI 💬 Supporto e Ricerca Offerte",
+     "requests30d": 11
+    }
+   ]
+  },
+  {
+   "country": "ph",
+   "niche": "goods",
+   "requests7d": 53,
+   "requestsPrev7d": 23,
+   "requestsPrev7dNormalized": 26,
+   "changePct": 103.8,
+   "requests30d": 262,
+   "chats": 73,
+   "topChats": [
+    {
+     "username": "lookmosellers",
+     "title": "LF: SELLERS GRP ONLY",
+     "requests30d": 42
+    },
+    {
+     "username": "br0wseandsearch",
+     "title": "Browse ‘N Search",
+     "requests30d": 24
+    },
+    {
+     "username": "lfbuyersmakers",
+     "title": "Looking for Buyers & Makers",
+     "requests30d": 22
     }
    ]
   },
   {
    "country": "kr",
    "niche": "goods",
-   "requests7d": 54,
-   "requestsPrev7d": 52,
-   "requestsPrev7dNormalized": 62,
-   "changePct": -12.9,
+   "requests7d": 52,
+   "requestsPrev7d": 49,
+   "requestsPrev7dNormalized": 55,
+   "changePct": -5.5,
    "requests30d": 182,
-   "chats": 33,
+   "chats": 36,
    "topChats": [
     {
      "username": "chinguru_chat",
      "title": "чат г.Ансан | Doverie",
-     "requests30d": 54
+     "requests30d": 52
     },
     {
      "username": "chonan_arbait",
@@ -3696,68 +3750,14 @@
    ]
   },
   {
-   "country": "ca",
-   "niche": "services",
-   "requests7d": 53,
-   "requestsPrev7d": 67,
-   "requestsPrev7dNormalized": 80,
-   "changePct": -33.8,
-   "requests30d": 222,
-   "chats": 50,
-   "topChats": [
-    {
-     "username": "uu_calgary",
-     "title": "UU Calgary - Українці в Калгарі 🇺🇦🇨🇦",
-     "requests30d": 35
-    },
-    {
-     "username": "firstukrnl",
-     "title": "Ukrainians in Newfoundland and Labrador / Українці Ньюфаундленда та Лабрадору",
-     "requests30d": 18
-    },
-    {
-     "username": "prcuaet",
-     "title": "PR CUAET PRCUAET КУАЕТ",
-     "requests30d": 17
-    }
-   ]
-  },
-  {
-   "country": "it",
-   "niche": "goods",
-   "requests7d": 52,
-   "requestsPrev7d": 38,
-   "requestsPrev7dNormalized": 45,
-   "changePct": 15.6,
-   "requests30d": 217,
-   "chats": 58,
-   "topChats": [
-    {
-     "username": "studentlazio",
-     "title": "СТУДЕНТЫ Лацио (Рим)",
-     "requests30d": 64
-    },
-    {
-     "username": "mtg_ita",
-     "title": "Magic: The Gathering ITA",
-     "requests30d": 17
-    },
-    {
-     "username": "cianfrusacci",
-     "title": "CIANFRUSACCI 💬 Supporto e Ricerca Offerte",
-     "requests30d": 11
-    }
-   ]
-  },
-  {
    "country": "bg",
    "niche": "real-estate",
-   "requests7d": 50,
-   "requestsPrev7d": 92,
-   "requestsPrev7dNormalized": 110,
-   "changePct": -54.5,
+   "requests7d": 51,
+   "requestsPrev7d": 91,
+   "requestsPrev7dNormalized": 102,
+   "changePct": -50.0,
    "requests30d": 296,
-   "chats": 73,
+   "chats": 75,
    "topChats": [
     {
      "username": "milashvadim",
@@ -3777,19 +3777,127 @@
    ]
   },
   {
+   "country": "ar",
+   "niche": "goods",
+   "requests7d": 50,
+   "requestsPrev7d": 37,
+   "requestsPrev7dNormalized": 41,
+   "changePct": 22.0,
+   "requests30d": 166,
+   "chats": 35,
+   "topChats": [
+    {
+     "username": "argdom",
+     "title": "ARGDOM🇦🇷",
+     "requests30d": 22
+    },
+    {
+     "username": "wuogk5nqfzthzdux",
+     "title": "Женский Клуб Аргентина 🇦🇷",
+     "requests30d": 16
+    },
+    {
+     "username": "ruargentinabuy",
+     "title": "Argentina 📦 Барахолка",
+     "requests30d": 13
+    }
+   ]
+  },
+  {
+   "country": "mv",
+   "niche": "services",
+   "requests7d": 50,
+   "requestsPrev7d": 30,
+   "requestsPrev7dNormalized": 34,
+   "changePct": 47.1,
+   "requests30d": 129,
+   "chats": 11,
+   "topChats": [
+    {
+     "username": "thoddoomaldives",
+     "title": "Тодду Мальдивы | Главный чат острова",
+     "requests30d": 35
+    },
+    {
+     "username": "thoddookingdom",
+     "title": "Тодду Мальдивы",
+     "requests30d": 32
+    },
+    {
+     "username": "maldives_hotels_travelask",
+     "title": "Отзывы об отелях Мальдив",
+     "requests30d": 18
+    }
+   ]
+  },
+  {
+   "country": "ch",
+   "niche": "services",
+   "requests7d": 49,
+   "requestsPrev7d": 66,
+   "requestsPrev7dNormalized": 74,
+   "changePct": -33.8,
+   "requests30d": 235,
+   "chats": 42,
+   "topChats": [
+    {
+     "username": "stgallenukraine",
+     "title": "Українці в Санкт-Галлен 🇨🇭🇺🇦. Украинцы в St. Gallen (Sankt Gallen). Кантон Ст. Ґаллен (Ст. Галлен).",
+     "requests30d": 23
+    },
+    {
+     "username": "bernukraine",
+     "title": "Українці у Берні 🇨🇭🇺🇦. Украинцы в Берне. Кантон Берн (Bern).",
+     "requests30d": 21
+    },
+    {
+     "username": "refugeesinswitzerland",
+     "title": "Помощь украинцам в Швейцарии🇨🇭",
+     "requests30d": 18
+    }
+   ]
+  },
+  {
+   "country": "gb",
+   "niche": "jobs",
+   "requests7d": 48,
+   "requestsPrev7d": 83,
+   "requestsPrev7dNormalized": 93,
+   "changePct": -48.4,
+   "requests30d": 278,
+   "chats": 54,
+   "topChats": [
+    {
+     "username": "uzbekistansocietyintheuk",
+     "title": "Uzbekistan Society in The UK",
+     "requests30d": 55
+    },
+    {
+     "username": "jobs_uauk",
+     "title": "Робота | Англія UA",
+     "requests30d": 27
+    },
+    {
+     "username": "job_londonn",
+     "title": "JOB LONDON",
+     "requests30d": 25
+    }
+   ]
+  },
+  {
    "country": "br",
    "niche": "goods",
-   "requests7d": 49,
-   "requestsPrev7d": 73,
-   "requestsPrev7dNormalized": 87,
-   "changePct": -43.7,
-   "requests30d": 245,
-   "chats": 30,
+   "requests7d": 47,
+   "requestsPrev7d": 64,
+   "requestsPrev7dNormalized": 72,
+   "changePct": -34.7,
+   "requests30d": 243,
+   "chats": 29,
    "topChats": [
     {
      "username": "brfloripa",
      "title": "Floripa Forum | Форум Флорипа",
-     "requests30d": 154
+     "requests30d": 152
     },
     {
      "username": "enzobrsell",
@@ -3804,95 +3912,122 @@
    ]
   },
   {
-   "country": "ar",
-   "niche": "goods",
-   "requests7d": 49,
-   "requestsPrev7d": 37,
-   "requestsPrev7dNormalized": 44,
-   "changePct": 11.4,
-   "requests30d": 163,
-   "chats": 33,
+   "country": "at",
+   "niche": "real-estate",
+   "requests7d": 45,
+   "requestsPrev7d": 46,
+   "requestsPrev7dNormalized": 51,
+   "changePct": -11.8,
+   "requests30d": 194,
+   "chats": 28,
    "topChats": [
     {
-     "username": "argdom",
-     "title": "ARGDOM🇦🇷",
-     "requests30d": 22
+     "username": "immowien",
+     "title": "Недвижимость в Вене. Сдам, сниму квартиру.",
+     "requests30d": 73
     },
     {
-     "username": "ruargentinabuy",
-     "title": "Argentina 📦 Барахолка",
+     "username": "qgzojezjescwnjzk",
+     "title": "Вена Украинцы Відень Українці.",
+     "requests30d": 27
+    },
+    {
+     "username": "wzaemodopomoga",
+     "title": "Група взаємодопомоги Відень.",
+     "requests30d": 25
+    }
+   ]
+  },
+  {
+   "country": "ro",
+   "niche": "real-estate",
+   "requests7d": 42,
+   "requestsPrev7d": 23,
+   "requestsPrev7dNormalized": 26,
+   "changePct": 61.5,
+   "requests30d": 112,
+   "chats": 32,
+   "topChats": [
+    {
+     "username": "brasovservice",
+     "title": "Брашов Услуги | Brasov Service",
+     "requests30d": 11
+    },
+    {
+     "username": "ukrainians_in_galati",
+     "title": "Українці в Галаці / Украинцы в Галац",
+     "requests30d": 11
+    },
+    {
+     "username": "romania_top1",
+     "title": "Румунія Romania Румыния + Бухарест",
+     "requests30d": 11
+    }
+   ]
+  },
+  {
+   "country": "tj",
+   "niche": "goods",
+   "requests7d": 41,
+   "requestsPrev7d": 41,
+   "requestsPrev7dNormalized": 46,
+   "changePct": -10.9,
+   "requests30d": 125,
+   "chats": 24,
+   "topChats": [
+    {
+     "username": "gulakandozliklar",
+     "title": "Дунё бӯйлаб Ғӯлакандозликлар!!!",
+     "requests30d": 78
+    },
+    {
+     "username": "freefire_ta",
+     "title": "freefire_ta",
      "requests30d": 16
     },
     {
-     "username": "wuogk5nqfzthzdux",
-     "title": "Женский Клуб Аргентина 🇦🇷",
-     "requests30d": 15
+     "username": "sarvinozzolotasam",
+     "title": "💎Sarvinoz.gold.sam💍",
+     "requests30d": 4
     }
    ]
   },
   {
-   "country": "mv",
-   "niche": "services",
-   "requests7d": 49,
-   "requestsPrev7d": 28,
-   "requestsPrev7dNormalized": 33,
-   "changePct": 48.5,
-   "requests30d": 121,
-   "chats": 11,
+   "country": "tr",
+   "niche": "freight",
+   "requests7d": 38,
+   "requestsPrev7d": 46,
+   "requestsPrev7dNormalized": 51,
+   "changePct": -25.5,
+   "requests30d": 172,
+   "chats": 80,
    "topChats": [
     {
-     "username": "thoddoomaldives",
-     "title": "Тодду Мальдивы | Главный чат острова",
-     "requests30d": 34
+     "username": "karvon2",
+     "title": "karvon. 2.",
+     "requests30d": 23
     },
     {
-     "username": "thoddookingdom",
-     "title": "Тодду Мальдивы",
-     "requests30d": 26
+     "username": "lagovb",
+     "title": "🇺🇿🇺🇿🇹🇷TiR.PARK🇹🇷🇺🇿🇹🇷. 🇹🇷LOGISTIC🌏",
+     "requests30d": 20
     },
     {
-     "username": "maldives_hotels_travelask",
-     "title": "Отзывы об отелях Мальдив",
-     "requests30d": 18
-    }
-   ]
-  },
-  {
-   "country": "ph",
-   "niche": "goods",
-   "requests7d": 48,
-   "requestsPrev7d": 25,
-   "requestsPrev7dNormalized": 30,
-   "changePct": 60.0,
-   "requests30d": 272,
-   "chats": 72,
-   "topChats": [
-    {
-     "username": "lookmosellers",
-     "title": "LF: SELLERS GRP ONLY",
-     "requests30d": 43
-    },
-    {
-     "username": "br0wseandsearch",
-     "title": "Browse ‘N Search",
-     "requests30d": 25
-    },
-    {
-     "username": "lfbuyersmakers",
-     "title": "Looking for Buyers & Makers",
-     "requests30d": 21
+     "username": "turkiya_savol",
+     "title": "TURKIYA_SAVOL",
+     "requests30d": 12
     }
    ]
   },
   {
    "country": "md",
    "niche": "jobs",
-   "requests7d": 46,
-   "requestsPrev7d": 45,
-   "requestsPrev7dNormalized": 54,
-   "changePct": -14.8,
-   "requests30d": 146,
-   "chats": 27,
+   "requests7d": 38,
+   "requestsPrev7d": 53,
+   "requestsPrev7dNormalized": 59,
+   "changePct": -35.6,
+   "requests30d": 145,
+   "chats": 28,
    "topChats": [
     {
      "username": "rabota_v_pmr",
@@ -3912,105 +4047,78 @@
    ]
   },
   {
-   "country": "at",
-   "niche": "real-estate",
-   "requests7d": 44,
-   "requestsPrev7d": 47,
-   "requestsPrev7dNormalized": 56,
-   "changePct": -21.4,
-   "requests30d": 197,
-   "chats": 30,
+   "country": "jp",
+   "niche": "services",
+   "requests7d": 37,
+   "requestsPrev7d": 19,
+   "requestsPrev7dNormalized": 21,
+   "changePct": 76.2,
+   "requests30d": 82,
+   "chats": 19,
    "topChats": [
     {
-     "username": "immowien",
-     "title": "Недвижимость в Вене. Сдам, сниму квартиру.",
-     "requests30d": 72
+     "username": "uberaccountuzb",
+     "title": "Uber driver",
+     "requests30d": 16
     },
     {
-     "username": "qgzojezjescwnjzk",
-     "title": "Вена Украинцы Відень Українці.",
-     "requests30d": 28
+     "username": "omonatservissss",
+     "title": "Omonat Servis",
+     "requests30d": 15
     },
     {
-     "username": "wzaemodopomoga",
-     "title": "Група взаємодопомоги Відень.",
-     "requests30d": 26
+     "username": "wrenjapanchat",
+     "title": "Болтовня о Японии",
+     "requests30d": 14
     }
    ]
   },
   {
-   "country": "ro",
-   "niche": "real-estate",
-   "requests7d": 44,
-   "requestsPrev7d": 27,
-   "requestsPrev7dNormalized": 32,
-   "changePct": 37.5,
-   "requests30d": 114,
-   "chats": 32,
+   "country": "th",
+   "niche": "jobs",
+   "requests7d": 36,
+   "requestsPrev7d": 38,
+   "requestsPrev7dNormalized": 43,
+   "changePct": -16.3,
+   "requests30d": 136,
+   "chats": 84,
    "topChats": [
     {
-     "username": "ukrainians_in_galati",
-     "title": "Українці в Галаці / Украинцы в Галац",
-     "requests30d": 11
+     "username": "tailand_rabota",
+     "title": "Таиланд работа вакансии Пхукет Паттайя Бангкок Самуи Панган",
+     "requests30d": 15
     },
     {
-     "username": "romania_top1",
-     "title": "Румунія Romania Румыния + Бухарест",
-     "requests30d": 11
+     "username": "phuketjob",
+     "title": "Работа на Пхукете",
+     "requests30d": 6
     },
     {
-     "username": "brasovua",
-     "title": "Брашов Український",
-     "requests30d": 10
-    }
-   ]
-  },
-  {
-   "country": "tj",
-   "niche": "goods",
-   "requests7d": 42,
-   "requestsPrev7d": 39,
-   "requestsPrev7dNormalized": 46,
-   "changePct": -8.7,
-   "requests30d": 126,
-   "chats": 25,
-   "topChats": [
-    {
-     "username": "gulakandozliklar",
-     "title": "Дунё бӯйлаб Ғӯлакандозликлар!!!",
-     "requests30d": 73
-    },
-    {
-     "username": "freefire_ta",
-     "title": "freefire_ta",
-     "requests30d": 21
-    },
-    {
-     "username": "sarvinozzolotasam",
-     "title": "💎Sarvinoz.gold.sam💍",
-     "requests30d": 4
+     "username": "thailandshopwork",
+     "title": "🇹🇭 Работа Таиланд 🇹🇭",
+     "requests30d": 6
     }
    ]
   },
   {
    "country": "kh",
    "niche": "jobs",
-   "requests7d": 40,
-   "requestsPrev7d": 28,
-   "requestsPrev7dNormalized": 33,
-   "changePct": 21.2,
-   "requests30d": 125,
+   "requests7d": 36,
+   "requestsPrev7d": 31,
+   "requestsPrev7dNormalized": 35,
+   "changePct": 2.9,
+   "requests30d": 121,
    "chats": 20,
    "topChats": [
     {
      "username": "teachingjobinphnompenh",
      "title": "Teaching Job in Phnom Penh",
-     "requests30d": 32
+     "requests30d": 31
     },
     {
      "username": "khmerworkerchat",
      "title": "សម្រាប់ កម្មករ និយោជិត",
-     "requests30d": 28
+     "requests30d": 23
     },
     {
      "username": "khmerrecruitmentpostjob",
@@ -4020,181 +4128,100 @@
    ]
   },
   {
-   "country": "tr",
-   "niche": "freight",
-   "requests7d": 39,
-   "requestsPrev7d": 49,
-   "requestsPrev7dNormalized": 58,
-   "changePct": -32.8,
-   "requests30d": 175,
-   "chats": 84,
-   "topChats": [
-    {
-     "username": "karvon2",
-     "title": "karvon. 2.",
-     "requests30d": 22
-    },
-    {
-     "username": "lagovb",
-     "title": "🇺🇿🇺🇿🇹🇷TiR.PARK🇹🇷🇺🇿🇹🇷. 🇹🇷LOGISTIC🌏",
-     "requests30d": 20
-    },
-    {
-     "username": "turkiya_savol",
-     "title": "TURKIYA_SAVOL",
-     "requests30d": 12
-    }
-   ]
-  },
-  {
-   "country": "cu",
-   "niche": "services",
-   "requests7d": 37,
-   "requestsPrev7d": 15,
-   "requestsPrev7dNormalized": 18,
-   "changePct": 105.6,
-   "requests30d": 72,
-   "chats": 19,
-   "topChats": [
-    {
-     "username": "farmacia_lahabana",
-     "title": "🇨🇺🏥 LA FARMACIA | Habana💊®️",
-     "requests30d": 26
-    },
-    {
-     "username": "viajerocomentarios",
-     "title": "Viajero_comentario",
-     "requests30d": 15
-    },
-    {
-     "username": "farmacia_lahabana2",
-     "title": "🇨🇺🏥 FARMACIA | La Habana 2 💊®️",
-     "requests30d": 7
-    }
-   ]
-  },
-  {
    "country": "gb",
-   "niche": "jobs",
-   "requests7d": 36,
-   "requestsPrev7d": 90,
-   "requestsPrev7dNormalized": 107,
-   "changePct": -66.4,
-   "requests30d": 267,
-   "chats": 53,
+   "niche": "real-estate",
+   "requests7d": 35,
+   "requestsPrev7d": 31,
+   "requestsPrev7dNormalized": 35,
+   "changePct": 0.0,
+   "requests30d": 143,
+   "chats": 39,
    "topChats": [
     {
      "username": "uzbekistansocietyintheuk",
      "title": "Uzbekistan Society in The UK",
-     "requests30d": 52
+     "requests30d": 40
     },
     {
-     "username": "jobs_uauk",
-     "title": "jobs_uauk",
-     "requests30d": 26
+     "username": "jobsinlondonua",
+     "title": "UK Робота & Житло | Українці в Лондоні + Спонсор",
+     "requests30d": 16
     },
     {
-     "username": "job_londonn",
-     "title": "JOB LONDON",
-     "requests30d": 24
+     "username": "house_uauk",
+     "title": "Житло | Англія UA",
+     "requests30d": 16
     }
    ]
   },
   {
    "country": "hu",
    "niche": "services",
-   "requests7d": 36,
-   "requestsPrev7d": 37,
-   "requestsPrev7dNormalized": 44,
-   "changePct": -18.2,
-   "requests30d": 151,
+   "requests7d": 34,
+   "requestsPrev7d": 40,
+   "requestsPrev7dNormalized": 45,
+   "changePct": -24.4,
+   "requests30d": 150,
    "chats": 19,
    "topChats": [
     {
      "username": "helpukraine_hungary",
      "title": "Українці в Будапешті",
-     "requests30d": 39
+     "requests30d": 36
     },
     {
      "username": "budapestchatik",
      "title": "Будапешт чат • Угорщина • Венгрия",
-     "requests30d": 21
+     "requests30d": 19
     },
     {
      "username": "auswandernungarnjetzt",
      "title": "🇭🇺 Auswandern Ungarn - Deutschsprachige Gemeinschaft Ungarn",
-     "requests30d": 17
+     "requests30d": 18
     }
    ]
   },
   {
-   "country": "jp",
-   "niche": "services",
-   "requests7d": 35,
-   "requestsPrev7d": 15,
-   "requestsPrev7dNormalized": 18,
-   "changePct": 94.4,
-   "requests30d": 77,
-   "chats": 20,
-   "topChats": [
-    {
-     "username": "uberaccountuzb",
-     "title": "Uber driver",
-     "requests30d": 16
-    },
-    {
-     "username": "wrenjapanchat",
-     "title": "Болтовня о Японии",
-     "requests30d": 14
-    },
-    {
-     "username": "omonatservissss",
-     "title": "Omonat Servis",
-     "requests30d": 7
-    }
-   ]
-  },
-  {
-   "country": "th",
-   "niche": "jobs",
+   "country": "nl",
+   "niche": "goods",
    "requests7d": 34,
-   "requestsPrev7d": 37,
-   "requestsPrev7dNormalized": 44,
-   "changePct": -22.7,
-   "requests30d": 144,
-   "chats": 88,
+   "requestsPrev7d": 33,
+   "requestsPrev7dNormalized": 37,
+   "changePct": -8.1,
+   "requests30d": 145,
+   "chats": 24,
    "topChats": [
     {
-     "username": "tailand_rabota",
-     "title": "Таиланд работа вакансии Пхукет Паттайя Бангкок Самуи Панган",
-     "requests30d": 16
+     "username": "choyxonacommm",
+     "title": "ЧАЙХАНА",
+     "requests30d": 55
     },
     {
-     "username": "thailandshopwork",
-     "title": "🇹🇭 Работа Таиланд 🇹🇭",
-     "requests30d": 8
+     "username": "bnl_baraholka",
+     "title": "Барахолка русскоязычного Бенилюкса",
+     "requests30d": 20
     },
     {
-     "username": "phuketjob",
-     "title": "Работа на Пхукете",
-     "requests30d": 6
+     "username": "parentsinbenelux",
+     "title": "parents inda benelux",
+     "requests30d": 9
     }
    ]
   },
   {
    "country": "pt",
    "niche": "goods",
-   "requests7d": 34,
-   "requestsPrev7d": 28,
-   "requestsPrev7dNormalized": 33,
-   "changePct": 3.0,
-   "requests30d": 123,
-   "chats": 27,
+   "requests7d": 33,
+   "requestsPrev7d": 32,
+   "requestsPrev7dNormalized": 36,
+   "changePct": -8.3,
+   "requests30d": 126,
+   "chats": 28,
    "topChats": [
     {
      "username": "baraholka_pt",
      "title": "Барахолка 🇵🇹",
-     "requests30d": 43
+     "requests30d": 40
     },
     {
      "username": "uainpt",
@@ -4209,73 +4236,73 @@
    ]
   },
   {
-   "country": "nl",
-   "niche": "goods",
-   "requests7d": 32,
-   "requestsPrev7d": 30,
-   "requestsPrev7dNormalized": 36,
-   "changePct": -11.1,
-   "requests30d": 142,
-   "chats": 25,
+   "country": "cu",
+   "niche": "services",
+   "requests7d": 33,
+   "requestsPrev7d": 26,
+   "requestsPrev7dNormalized": 29,
+   "changePct": 13.8,
+   "requests30d": 78,
+   "chats": 18,
    "topChats": [
     {
-     "username": "choyxonacommm",
-     "title": "ЧАЙХАНА",
-     "requests30d": 55
+     "username": "farmacia_lahabana",
+     "title": "🇨🇺🏥 LA FARMACIA | Habana💊®️",
+     "requests30d": 30
     },
     {
-     "username": "bnl_baraholka",
-     "title": "Барахолка русскоязычного Бенилюкса",
-     "requests30d": 18
+     "username": "viajerocomentarios",
+     "title": "Viajero_comentario",
+     "requests30d": 15
     },
     {
-     "username": "parentsinbenelux",
-     "title": "parents inda benelux",
-     "requests30d": 9
+     "username": "farmacia_lahabana2",
+     "title": "🇨🇺🏥 FARMACIA | La Habana 2 💊®️",
+     "requests30d": 8
     }
    ]
   },
   {
-   "country": "gb",
-   "niche": "real-estate",
-   "requests7d": 32,
-   "requestsPrev7d": 34,
-   "requestsPrev7dNormalized": 41,
-   "changePct": -22.0,
-   "requests30d": 140,
-   "chats": 38,
+   "country": "gr",
+   "niche": "services",
+   "requests7d": 31,
+   "requestsPrev7d": 36,
+   "requestsPrev7dNormalized": 40,
+   "changePct": -22.5,
+   "requests30d": 120,
+   "chats": 15,
    "topChats": [
     {
-     "username": "uzbekistansocietyintheuk",
-     "title": "Uzbekistan Society in The UK",
-     "requests30d": 42
+     "username": "ukrainianshelp",
+     "title": "Українці в Греції - перша з темами 🇺🇦 🇬🇷",
+     "requests30d": 67
     },
     {
-     "username": "jobsinlondonua",
-     "title": "UK Робота & Житло | Українці в Лондоні + Спонсор",
+     "username": "onlinegreece",
+     "title": "Прямой эфир 🇬🇷 Вся Греция",
      "requests30d": 17
     },
     {
-     "username": "house_uauk",
-     "title": "Житло | Англія UA",
-     "requests30d": 16
+     "username": "greecetop1",
+     "title": "Греція Greece Греция + Афины Афіни",
+     "requests30d": 13
     }
    ]
   },
   {
    "country": "ie",
    "niche": "goods",
-   "requests7d": 32,
-   "requestsPrev7d": 33,
-   "requestsPrev7dNormalized": 39,
-   "changePct": -17.9,
-   "requests30d": 108,
-   "chats": 34,
+   "requests7d": 31,
+   "requestsPrev7d": 32,
+   "requestsPrev7dNormalized": 36,
+   "changePct": -13.9,
+   "requests30d": 110,
+   "chats": 35,
    "topChats": [
     {
      "username": "airsoftbuyselltrade",
      "title": "Airsoft Buy/Sell & Trade - Ireland & UK",
-     "requests30d": 22
+     "requests30d": 24
     },
     {
      "username": "garage_sale_ie",
@@ -4290,29 +4317,56 @@
    ]
   },
   {
-   "country": "gr",
-   "niche": "services",
+   "country": "cz",
+   "niche": "real-estate",
    "requests7d": 30,
-   "requestsPrev7d": 37,
-   "requestsPrev7dNormalized": 44,
-   "changePct": -31.8,
-   "requests30d": 122,
-   "chats": 17,
+   "requestsPrev7d": 52,
+   "requestsPrev7dNormalized": 58,
+   "changePct": -48.3,
+   "requests30d": 148,
+   "chats": 42,
    "topChats": [
     {
-     "username": "ukrainianshelp",
-     "title": "Українці в Греції - перша з темами 🇺🇦 🇬🇷",
-     "requests30d": 67
+     "username": "pruzbegim",
+     "title": "Ўзбегим маданият туризм маркази 🇺🇿 - 🇨🇿",
+     "requests30d": 57
     },
     {
-     "username": "onlinegreece",
-     "title": "Прямой эфир 🇬🇷 Вся Греция",
-     "requests30d": 15
+     "username": "prahachatik",
+     "title": "Прага чатик 🇨🇿 | CHATIK",
+     "requests30d": 6
     },
     {
-     "username": "greecetop1",
-     "title": "Греція Greece Греция + Афины Афіни",
-     "requests30d": 14
+     "username": "realitka_chat",
+     "title": "Ищу тебя, жилье | Прага | Чат",
+     "requests30d": 6
+    }
+   ]
+  },
+  {
+   "country": "sk",
+   "niche": "goods",
+   "requests7d": 30,
+   "requestsPrev7d": 32,
+   "requestsPrev7dNormalized": 36,
+   "changePct": -16.7,
+   "requests30d": 125,
+   "chats": 26,
+   "topChats": [
+    {
+     "username": "kosice_hack",
+     "title": "Кошице | Словаччина | Українці в Кошицях",
+     "requests30d": 17
+    },
+    {
+     "username": "slovakiatop1",
+     "title": "Словаччина Slovakia Словакия + Братислава",
+     "requests30d": 13
+    },
+    {
+     "username": "arendabratislava",
+     "title": "Братислава Словакия Чат • Работа",
+     "requests30d": 13
     }
    ]
   },
@@ -4320,11 +4374,11 @@
    "country": "bg",
    "niche": "jobs",
    "requests7d": 30,
-   "requestsPrev7d": 34,
-   "requestsPrev7dNormalized": 41,
-   "changePct": -26.8,
-   "requests30d": 116,
-   "chats": 46,
+   "requestsPrev7d": 41,
+   "requestsPrev7dNormalized": 46,
+   "changePct": -34.8,
+   "requests30d": 123,
+   "chats": 47,
    "topChats": [
     {
      "username": "lifeinsofia",
@@ -4337,117 +4391,36 @@
      "requests30d": 8
     },
     {
-     "username": "ukraina_bulgaria",
-     "title": "🇺🇦 Украина - Болгария 🇧🇬",
+     "username": "banskofree",
+     "title": "Банско - Болгария 🇧🇬",
      "requests30d": 7
     }
    ]
   },
   {
-   "country": "sk",
-   "niche": "goods",
-   "requests7d": 29,
-   "requestsPrev7d": 35,
-   "requestsPrev7dNormalized": 42,
-   "changePct": -31.0,
-   "requests30d": 128,
-   "chats": 26,
+   "country": "id",
+   "niche": "jobs",
+   "requests7d": 30,
+   "requestsPrev7d": 48,
+   "requestsPrev7dNormalized": 54,
+   "changePct": -44.4,
+   "requests30d": 114,
+   "chats": 57,
    "topChats": [
     {
-     "username": "kosice_hack",
-     "title": "Кошице | Словаччина | Українці в Кошицях",
-     "requests30d": 17
+     "username": "lowongankerjait",
+     "title": "Lowongan Kerja IT",
+     "requests30d": 16
     },
     {
-     "username": "arendabratislava",
-     "title": "Братислава Словакия Чат • Работа",
-     "requests30d": 15
+     "username": "lowongan_indonesia",
+     "title": "LOWONGAN INDONESIA🇲🇨",
+     "requests30d": 8
     },
     {
-     "username": "baraholka_kosice_presov",
-     "title": "Барахолка Прешов/Кошице Словаччина",
-     "requests30d": 14
-    }
-   ]
-  },
-  {
-   "country": "cz",
-   "niche": "real-estate",
-   "requests7d": 27,
-   "requestsPrev7d": 52,
-   "requestsPrev7dNormalized": 62,
-   "changePct": -56.5,
-   "requests30d": 147,
-   "chats": 41,
-   "topChats": [
-    {
-     "username": "pruzbegim",
-     "title": "Ўзбегим маданият туризм маркази 🇺🇿 - 🇨🇿",
-     "requests30d": 57
-    },
-    {
-     "username": "realitka_chat",
-     "title": "Ищу тебя, жилье | Прага | Чат",
+     "username": "jobsbali",
+     "title": "Работа на Бали 🏝 | CHATIK",
      "requests30d": 6
-    },
-    {
-     "username": "pragarobota",
-     "title": "Прага Фушки",
-     "requests30d": 6
-    }
-   ]
-  },
-  {
-   "country": "bd",
-   "niche": "services",
-   "requests7d": 27,
-   "requestsPrev7d": 14,
-   "requestsPrev7dNormalized": 17,
-   "changePct": 58.8,
-   "requests30d": 74,
-   "chats": 34,
-   "topChats": [
-    {
-     "username": "premium_buy_sell",
-     "title": "Premium MEGA-SHOP 🛍",
-     "requests30d": 10
-    },
-    {
-     "username": "rav_dva_buy_sell",
-     "title": "𝐑𝐀𝐕 𝐃𝐕𝐀 𝐁𝐔𝐘 𝐒𝐄𝐋𝐋",
-     "requests30d": 10
-    },
-    {
-     "username": "rs_buy_sell_grp",
-     "title": "𝐑𝐒 𝐁𝐔𝐘 & 𝐒𝐄𝐋𝐋 𝐆𝐑𝐎𝐔𝐏 𝐁𝐃™",
-     "requests30d": 5
-    }
-   ]
-  },
-  {
-   "country": "be",
-   "niche": "services",
-   "requests7d": 26,
-   "requestsPrev7d": 54,
-   "requestsPrev7dNormalized": 64,
-   "changePct": -59.4,
-   "requests30d": 152,
-   "chats": 18,
-   "topChats": [
-    {
-     "username": "ukraine_anwerp",
-     "title": "Українці в Антверпені Chat",
-     "requests30d": 27
-    },
-    {
-     "username": "ukraincy_v_belgiyy",
-     "title": "Українці в Бельгії",
-     "requests30d": 26
-    },
-    {
-     "username": "ua_belgium",
-     "title": "Українці в Бельгії",
-     "requests30d": 14
     }
    ]
   },
@@ -4456,20 +4429,20 @@
    "niche": "jobs",
    "requests7d": 26,
    "requestsPrev7d": 22,
-   "requestsPrev7dNormalized": 26,
-   "changePct": 0.0,
-   "requests30d": 82,
+   "requestsPrev7dNormalized": 25,
+   "changePct": 4.0,
+   "requests30d": 81,
    "chats": 7,
    "topChats": [
     {
      "username": "rabota_pr_az",
      "title": "VAKANSIYA BAKU, AZERBAYCAN",
-     "requests30d": 62
+     "requests30d": 60
     },
     {
      "username": "rabota_vbaku",
      "title": "Новая. РАБОТА В БАКУ. ОБЩЕПИТ, ОТЕЛЬ, ТУРИЗМ",
-     "requests30d": 10
+     "requests30d": 11
     },
     {
      "username": "bakurabota",
@@ -4482,16 +4455,16 @@
    "country": "fr",
    "niche": "goods",
    "requests7d": 25,
-   "requestsPrev7d": 24,
-   "requestsPrev7dNormalized": 29,
-   "changePct": -13.8,
-   "requests30d": 101,
+   "requestsPrev7d": 28,
+   "requestsPrev7dNormalized": 31,
+   "changePct": -19.4,
+   "requests30d": 104,
    "chats": 36,
    "topChats": [
     {
      "username": "parisinfoexpress",
      "title": "ПАРИЖ ЧАТ EXPRESS🇫🇷",
-     "requests30d": 18
+     "requests30d": 19
     },
     {
      "username": "russiansin_paris",
@@ -4501,17 +4474,179 @@
     {
      "username": "provence_cotedazur",
      "title": "🇫🇷 Лазурный берег 🇺🇦",
-     "requests30d": 7
+     "requests30d": 8
+    }
+   ]
+  },
+  {
+   "country": "ph",
+   "niche": "jobs",
+   "requests7d": 24,
+   "requestsPrev7d": 27,
+   "requestsPrev7dNormalized": 30,
+   "changePct": -20.0,
+   "requests30d": 105,
+   "chats": 25,
+   "topChats": [
+    {
+     "username": "utopiaofmjobs",
+     "title": "UTOPIA OFM Hiring & Jobs",
+     "requests30d": 32
+    },
+    {
+     "username": "pogojobhunting2026",
+     "title": "POGO JOB HUNTING",
+     "requests30d": 12
+    },
+    {
+     "username": "pogojobhuntph",
+     "title": "POGO JOB HUNTING philippines 🇵🇭",
+     "requests30d": 11
+    }
+   ]
+  },
+  {
+   "country": "bd",
+   "niche": "services",
+   "requests7d": 24,
+   "requestsPrev7d": 16,
+   "requestsPrev7dNormalized": 18,
+   "changePct": 33.3,
+   "requests30d": 74,
+   "chats": 34,
+   "topChats": [
+    {
+     "username": "rav_dva_buy_sell",
+     "title": "𝐑𝐀𝐕 𝐃𝐕𝐀 𝐁𝐔𝐘 𝐒𝐄𝐋𝐋",
+     "requests30d": 10
+    },
+    {
+     "username": "premium_buy_sell",
+     "title": "Premium MEGA-SHOP 🛍",
+     "requests30d": 9
+    },
+    {
+     "username": "buy_sell_santo",
+     "title": "𝐁𝐔𝐘 & 𝐒𝐄𝐋𝐋 𝐒𝐀𝐍𝐓𝐎 𝐆𝐑𝐎𝐔𝐏ʳˢ",
+     "requests30d": 6
+    }
+   ]
+  },
+  {
+   "country": "be",
+   "niche": "services",
+   "requests7d": 23,
+   "requestsPrev7d": 56,
+   "requestsPrev7dNormalized": 63,
+   "changePct": -63.5,
+   "requests30d": 153,
+   "chats": 18,
+   "topChats": [
+    {
+     "username": "ukraine_anwerp",
+     "title": "Українці в Антверпені Chat",
+     "requests30d": 28
+    },
+    {
+     "username": "ukraincy_v_belgiyy",
+     "title": "Українці в Бельгії",
+     "requests30d": 25
+    },
+    {
+     "username": "belgiumforall",
+     "title": "Брюссель Чат | Услуги, Объявления, Работа Бельгия",
+     "requests30d": 15
+    }
+   ]
+  },
+  {
+   "country": "pt",
+   "niche": "real-estate",
+   "requests7d": 23,
+   "requestsPrev7d": 23,
+   "requestsPrev7dNormalized": 26,
+   "changePct": -11.5,
+   "requests30d": 83,
+   "chats": 22,
+   "topChats": [
+    {
+     "username": "uainpt",
+     "title": "Українці в Португалії. Єдиний Чат 🇵🇹 🇺🇦",
+     "requests30d": 18
+    },
+    {
+     "username": "madeiraukr",
+     "title": "Українці на Мадейрі 2.0",
+     "requests30d": 12
+    },
+    {
+     "username": "lisboa_ua",
+     "title": "Українці в Лісабоні. 🇺🇦🇵🇹",
+     "requests30d": 9
+    }
+   ]
+  },
+  {
+   "country": "dk",
+   "niche": "services",
+   "requests7d": 23,
+   "requestsPrev7d": 19,
+   "requestsPrev7dNormalized": 21,
+   "changePct": 9.5,
+   "requests30d": 77,
+   "chats": 9,
+   "topChats": [
+    {
+     "username": "denmarktop1",
+     "title": "Данія Denmark Дания + Копенгаген",
+     "requests30d": 22
+    },
+    {
+     "username": "denmark_ukraine",
+     "title": "Допомога Українцям у Данії",
+     "requests30d": 13
+    },
+    {
+     "username": "spedit2",
+     "title": "Speditørvej 10 | Купівля, продажа, послуги",
+     "requests30d": 11
+    }
+   ]
+  },
+  {
+   "country": "hu",
+   "niche": "real-estate",
+   "requests7d": 23,
+   "requestsPrev7d": 10,
+   "requestsPrev7dNormalized": 11,
+   "changePct": 109.1,
+   "requests30d": 76,
+   "chats": 12,
+   "topChats": [
+    {
+     "username": "kazakmagyar",
+     "title": "Kazakhs in Hungary",
+     "requests30d": 30
+    },
+    {
+     "username": "sh_kg",
+     "title": "Kyrgyzstanis in Hungary",
+     "requests30d": 11
+    },
+    {
+     "username": "helpukraine_hungary",
+     "title": "Українці в Будапешті",
+     "requests30d": 11
     }
    ]
   },
   {
    "country": "lt",
    "niche": "goods",
-   "requests7d": 25,
-   "requestsPrev7d": 28,
-   "requestsPrev7dNormalized": 33,
-   "changePct": -24.2,
+   "requests7d": 23,
+   "requestsPrev7d": 26,
+   "requestsPrev7dNormalized": 29,
+   "changePct": -20.7,
    "requests30d": 75,
    "chats": 14,
    "topChats": [
@@ -4533,154 +4668,19 @@
    ]
   },
   {
-   "country": "id",
-   "niche": "jobs",
-   "requests7d": 23,
-   "requestsPrev7d": 49,
-   "requestsPrev7dNormalized": 58,
-   "changePct": -60.3,
-   "requests30d": 106,
-   "chats": 54,
-   "topChats": [
-    {
-     "username": "lowongankerjait",
-     "title": "Lowongan Kerja IT",
-     "requests30d": 13
-    },
-    {
-     "username": "lowongan_indonesia",
-     "title": "LOWONGAN INDONESIA🇲🇨",
-     "requests30d": 8
-    },
-    {
-     "username": "jobsbali",
-     "title": "Работа на Бали 🏝 | CHATIK",
-     "requests30d": 6
-    }
-   ]
-  },
-  {
-   "country": "pt",
-   "niche": "real-estate",
-   "requests7d": 23,
-   "requestsPrev7d": 25,
-   "requestsPrev7dNormalized": 30,
-   "changePct": -23.3,
-   "requests30d": 83,
-   "chats": 22,
-   "topChats": [
-    {
-     "username": "uainpt",
-     "title": "Українці в Португалії. Єдиний Чат 🇵🇹 🇺🇦",
-     "requests30d": 19
-    },
-    {
-     "username": "madeiraukr",
-     "title": "Українці на Мадейрі 2.0",
-     "requests30d": 12
-    },
-    {
-     "username": "lisboa_ua",
-     "title": "Українці в Лісабоні. 🇺🇦🇵🇹",
-     "requests30d": 9
-    }
-   ]
-  },
-  {
-   "country": "ph",
-   "niche": "jobs",
-   "requests7d": 21,
-   "requestsPrev7d": 28,
-   "requestsPrev7dNormalized": 33,
-   "changePct": -36.4,
-   "requests30d": 109,
-   "chats": 25,
-   "topChats": [
-    {
-     "username": "utopiaofmjobs",
-     "title": "UTOPIA OFM Hiring & Jobs",
-     "requests30d": 36
-    },
-    {
-     "username": "pogojobhuntph",
-     "title": "POGO JOB HUNTING philippines 🇵🇭",
-     "requests30d": 12
-    },
-    {
-     "username": "pogojobhunting2026",
-     "title": "POGO JOB HUNTING",
-     "requests30d": 12
-    }
-   ]
-  },
-  {
-   "country": "tz",
-   "niche": "services",
-   "requests7d": 20,
-   "requestsPrev7d": 26,
-   "requestsPrev7dNormalized": 31,
-   "changePct": -35.5,
-   "requests30d": 96,
-   "chats": 7,
-   "topChats": [
-    {
-     "username": "zanzibar_island",
-     "title": "Занзибар Чат",
-     "requests30d": 46
-    },
-    {
-     "username": "zanzibar4",
-     "title": "Танзания Занзибар Чат",
-     "requests30d": 26
-    },
-    {
-     "username": "proshezanzibar",
-     "title": "🌍Проще говоря. Занзибар | Танзания",
-     "requests30d": 18
-    }
-   ]
-  },
-  {
-   "country": "hu",
-   "niche": "real-estate",
-   "requests7d": 20,
-   "requestsPrev7d": 9,
-   "requestsPrev7dNormalized": 11,
-   "changePct": 81.8,
-   "requests30d": 74,
-   "chats": 11,
-   "topChats": [
-    {
-     "username": "kazakmagyar",
-     "title": "Kazakhs in Hungary",
-     "requests30d": 29
-    },
-    {
-     "username": "helpukraine_hungary",
-     "title": "Українці в Будапешті",
-     "requests30d": 11
-    },
-    {
-     "username": "sh_kg",
-     "title": "Kyrgyzstanis in Hungary",
-     "requests30d": 10
-    }
-   ]
-  },
-  {
    "country": "it",
    "niche": "jobs",
-   "requests7d": 20,
+   "requests7d": 22,
    "requestsPrev7d": 18,
-   "requestsPrev7dNormalized": 21,
-   "changePct": -4.8,
-   "requests30d": 61,
+   "requestsPrev7dNormalized": 20,
+   "changePct": 10.0,
+   "requests30d": 63,
    "chats": 29,
    "topChats": [
     {
      "username": "riminiukraine",
      "title": "Людоньки Порадьте! 👌 Громада Ріміні 🇮🇹",
-     "requests30d": 14
+     "requests30d": 16
     },
     {
      "username": "infojobinrome",
@@ -4690,72 +4690,18 @@
     {
      "username": "ita_ua777",
      "title": "УКРАИНЦЫ В ИТАЛИИ / УКРАЇНЦІ В ІТАЛІЇ / РАБОТА / ОБЪЯВЛЕНИЯ",
-     "requests30d": 5
-    }
-   ]
-  },
-  {
-   "country": "ie",
-   "niche": "real-estate",
-   "requests7d": 19,
-   "requestsPrev7d": 26,
-   "requestsPrev7dNormalized": 31,
-   "changePct": -38.7,
-   "requests30d": 108,
-   "chats": 27,
-   "topChats": [
-    {
-     "username": "ukrainian_in_ireland",
-     "title": "ukrainian_in_ireland",
-     "requests30d": 20
-    },
-    {
-     "username": "houseandwork",
-     "title": "Житло та робота в Ірландії",
-     "requests30d": 13
-    },
-    {
-     "username": "orendaireland",
-     "title": "Оренда жилье Ирландия",
-     "requests30d": 12
-    }
-   ]
-  },
-  {
-   "country": "dk",
-   "niche": "services",
-   "requests7d": 19,
-   "requestsPrev7d": 20,
-   "requestsPrev7dNormalized": 24,
-   "changePct": -20.8,
-   "requests30d": 76,
-   "chats": 8,
-   "topChats": [
-    {
-     "username": "denmarktop1",
-     "title": "Данія Denmark Дания + Копенгаген",
-     "requests30d": 24
-    },
-    {
-     "username": "denmark_ukraine",
-     "title": "Допомога Українцям у Данії",
-     "requests30d": 12
-    },
-    {
-     "username": "ukrainiandenmark",
-     "title": "Українці в Даніі 🇺🇦 🇩🇰",
-     "requests30d": 12
+     "requests30d": 4
     }
    ]
   },
   {
    "country": "gb",
    "niche": "goods",
-   "requests7d": 18,
-   "requestsPrev7d": 17,
-   "requestsPrev7dNormalized": 20,
-   "changePct": -10.0,
-   "requests30d": 74,
+   "requests7d": 21,
+   "requestsPrev7d": 16,
+   "requestsPrev7dNormalized": 18,
+   "changePct": 16.7,
+   "requests30d": 75,
    "chats": 38,
    "topChats": [
     {
@@ -4764,79 +4710,79 @@
      "requests30d": 24
     },
     {
-     "username": "aberde",
-     "title": "aberde",
-     "requests30d": 5
-    },
-    {
      "username": "russiansin_london",
      "title": "Русские в Лондоне",
      "requests30d": 4
-    }
-   ]
-  },
-  {
-   "country": "sk",
-   "niche": "real-estate",
-   "requests7d": 17,
-   "requestsPrev7d": 17,
-   "requestsPrev7dNormalized": 20,
-   "changePct": -15.0,
-   "requests30d": 67,
-   "chats": 20,
-   "topChats": [
-    {
-     "username": "arendabratislava",
-     "title": "Братислава Словакия Чат • Работа",
-     "requests30d": 14
     },
     {
-     "username": "kosice_hack",
-     "title": "Кошице | Словаччина | Українці в Кошицях",
-     "requests30d": 8
-    },
-    {
-     "username": "tuke_hack",
-     "title": "TUKE | Кошице/Прешов",
-     "requests30d": 8
-    }
-   ]
-  },
-  {
-   "country": "rs",
-   "niche": "jobs",
-   "requests7d": 17,
-   "requestsPrev7d": 12,
-   "requestsPrev7dNormalized": 14,
-   "changePct": 21.4,
-   "requests30d": 60,
-   "chats": 41,
-   "topChats": [
-    {
-     "username": "serbia_jobs",
-     "title": "Serbia IT Jobs [RU/UA/ENG]",
-     "requests30d": 5
-    },
-    {
-     "username": "rabotaserbian1",
-     "title": "rabotaserbian1",
+     "username": "aberde",
+     "title": "aberde",
      "requests30d": 4
+    }
+   ]
+  },
+  {
+   "country": "hu",
+   "niche": "goods",
+   "requests7d": 19,
+   "requestsPrev7d": 6,
+   "requestsPrev7dNormalized": 7,
+   "changePct": 171.4,
+   "requests30d": 50,
+   "chats": 10,
+   "topChats": [
+    {
+     "username": "kazakmagyar",
+     "title": "Kazakhs in Hungary",
+     "requests30d": 11
     },
     {
-     "username": "rabotavnovisade",
-     "title": "Работа в Нови Саде",
-     "requests30d": 3
+     "username": "hungarywoman",
+     "title": "ЖЕНСКИЙ ЧАТ ВЕНГРИЯ БУДАПЕШТ",
+     "requests30d": 10
+    },
+    {
+     "username": "helpukraine_hungary",
+     "title": "Українці в Будапешті",
+     "requests30d": 10
+    }
+   ]
+  },
+  {
+   "country": "se",
+   "niche": "services",
+   "requests7d": 18,
+   "requestsPrev7d": 33,
+   "requestsPrev7dNormalized": 37,
+   "changePct": -51.4,
+   "requests30d": 99,
+   "chats": 12,
+   "topChats": [
+    {
+     "username": "swework",
+     "title": "Дошка оголошень Швеція | Робота/Послуги/Речі",
+     "requests30d": 22
+    },
+    {
+     "username": "ukrgbg",
+     "title": "Українці у Гетеборзі | Украинцы в Гётеборге | Ukrainare i Göteborg | Ukrainian in Gothenburg",
+     "requests30d": 16
+    },
+    {
+     "username": "ukr_in_stockholm",
+     "title": "Украинцы в Стокгольме | Украинцы в Швеции | Українці в Швеції",
+     "requests30d": 15
     }
    ]
   },
   {
    "country": "ae",
    "niche": "freight",
-   "requests7d": 17,
+   "requests7d": 18,
    "requestsPrev7d": 16,
-   "requestsPrev7dNormalized": 19,
-   "changePct": -10.5,
-   "requests30d": 58,
+   "requestsPrev7dNormalized": 18,
+   "changePct": 0.0,
+   "requests30d": 60,
    "chats": 19,
    "topChats": [
     {
@@ -4847,61 +4793,61 @@
     {
      "username": "kazakhindubai",
      "title": "Казахи в Дубай",
-     "requests30d": 13
+     "requests30d": 14
     },
     {
-     "username": "uzbeksuae",
-     "title": "🇺🇿UZBEKS IN UAE🇦🇪",
+     "username": "chat_dubai_group",
+     "title": "Русские в Дубае 🇦🇪",
      "requests30d": 4
     }
    ]
   },
   {
-   "country": "at",
-   "niche": "goods",
+   "country": "ie",
+   "niche": "real-estate",
    "requests7d": 17,
-   "requestsPrev7d": 12,
-   "requestsPrev7dNormalized": 14,
-   "changePct": 21.4,
-   "requests30d": 52,
-   "chats": 20,
+   "requestsPrev7d": 26,
+   "requestsPrev7dNormalized": 29,
+   "changePct": -41.4,
+   "requests30d": 109,
+   "chats": 27,
    "topChats": [
     {
-     "username": "qgzojezjescwnjzk",
-     "title": "Вена Украинцы Відень Українці.",
-     "requests30d": 8
+     "username": "ukrainian_in_ireland",
+     "title": "ukrainian_in_ireland",
+     "requests30d": 20
     },
     {
-     "username": "spelten",
-     "title": "St.Pölten - NÖ Нижня Австрія, Санкт Пельтен, St.Polten",
-     "requests30d": 6
+     "username": "orendaireland",
+     "title": "Оренда жилье Ирландия",
+     "requests30d": 13
     },
     {
-     "username": "austriachat",
-     "title": "Австрия на связи!",
-     "requests30d": 4
+     "username": "houseandwork",
+     "title": "Житло та робота в Ірландії",
+     "requests30d": 12
     }
    ]
   },
   {
    "country": "cn",
    "niche": "real-estate",
-   "requests7d": 16,
+   "requests7d": 17,
    "requestsPrev7d": 18,
-   "requestsPrev7dNormalized": 21,
-   "changePct": -23.8,
-   "requests30d": 75,
-   "chats": 13,
+   "requestsPrev7dNormalized": 20,
+   "changePct": -15.0,
+   "requests30d": 76,
+   "chats": 14,
    "topChats": [
     {
      "username": "guangzhouchina",
      "title": "Guangzhou_ru | г. Гуанчжоу, Китай | КНР",
-     "requests30d": 39
+     "requests30d": 38
     },
     {
      "username": "hainan_kitaj",
      "title": "Хайнань | Санья ЧАТ",
-     "requests30d": 8
+     "requests30d": 10
     },
     {
      "username": "guangzhougroupchat",
@@ -4911,46 +4857,19 @@
    ]
   },
   {
-   "country": "no",
-   "niche": "services",
-   "requests7d": 16,
-   "requestsPrev7d": 19,
-   "requestsPrev7dNormalized": 23,
-   "changePct": -30.4,
-   "requests30d": 57,
-   "chats": 13,
-   "topChats": [
-    {
-     "username": "norway_top1",
-     "title": "Норвегія Norway Норвегия + Осло Берген",
-     "requests30d": 15
-    },
-    {
-     "username": "barakholka_norway",
-     "title": "Барахолка Норвегия",
-     "requests30d": 7
-    },
-    {
-     "username": "uainnorway",
-     "title": "UkrHelp🇳🇴🇺🇦 / Українці в Норвегії / Украинцы в Норвегии",
-     "requests30d": 7
-    }
-   ]
-  },
-  {
    "country": "am",
    "niche": "jobs",
-   "requests7d": 16,
-   "requestsPrev7d": 16,
-   "requestsPrev7dNormalized": 19,
-   "changePct": -15.8,
-   "requests30d": 52,
-   "chats": 28,
+   "requests7d": 17,
+   "requestsPrev7d": 15,
+   "requestsPrev7dNormalized": 17,
+   "changePct": 0.0,
+   "requests30d": 56,
+   "chats": 30,
    "topChats": [
     {
      "username": "armenia_rabota",
      "title": "Армения работа вакансии Ереван",
-     "requests30d": 8
+     "requests30d": 9
     },
     {
      "username": "rusarmenia",
@@ -4965,132 +4884,105 @@
    ]
   },
   {
-   "country": "se",
+   "country": "tz",
    "niche": "services",
-   "requests7d": 15,
-   "requestsPrev7d": 33,
-   "requestsPrev7dNormalized": 39,
-   "changePct": -61.5,
-   "requests30d": 101,
-   "chats": 12,
+   "requests7d": 16,
+   "requestsPrev7d": 26,
+   "requestsPrev7dNormalized": 29,
+   "changePct": -44.8,
+   "requests30d": 93,
+   "chats": 7,
    "topChats": [
     {
-     "username": "swework",
-     "title": "Дошка оголошень Швеція | Робота/Послуги/Речі",
-     "requests30d": 23
+     "username": "zanzibar_island",
+     "title": "Занзибар Чат",
+     "requests30d": 44
     },
     {
-     "username": "ukr_in_stockholm",
-     "title": "Украинцы в Стокгольме | Украинцы в Швеции | Українці в Швеції",
-     "requests30d": 15
+     "username": "zanzibar4",
+     "title": "Танзания Занзибар Чат",
+     "requests30d": 26
     },
     {
-     "username": "ukrgbg",
-     "title": "Українці у Гетеборзі | Украинцы в Гётеборге | Ukrainare i Göteborg | Ukrainian in Gothenburg",
-     "requests30d": 15
+     "username": "proshezanzibar",
+     "title": "🌍Проще говоря. Занзибар | Танзания",
+     "requests30d": 17
     }
    ]
   },
   {
-   "country": "il",
-   "niche": "real-estate",
-   "requests7d": 15,
-   "requestsPrev7d": 20,
-   "requestsPrev7dNormalized": 24,
-   "changePct": -37.5,
-   "requests30d": 68,
-   "chats": 18,
+   "country": "ee",
+   "niche": "goods",
+   "requests7d": 16,
+   "requestsPrev7d": 10,
+   "requestsPrev7dNormalized": 11,
+   "changePct": 45.5,
+   "requests30d": 51,
+   "chats": 9,
    "topChats": [
     {
-     "username": "snyat_kvartiruy",
-     "title": "Аренда в Израиле, Саблет",
-     "requests30d": 14
+     "username": "baraholkaestonia",
+     "title": "Куплю/продам. Estonia, Tallinn. Market",
+     "requests30d": 25
     },
     {
-     "username": "sublet_israel",
-     "title": "Саблет Израиль | Аренда квартир в Израиле",
+     "username": "tallinnopencity1",
+     "title": "TALLINN | Estonia",
      "requests30d": 13
     },
     {
-     "username": "eilat_house",
-     "title": "Эйлат - Жилье",
-     "requests30d": 11
+     "username": "perekupchat777",
+     "title": "Perekup Auto Chat",
+     "requests30d": 5
     }
    ]
   },
   {
-   "country": "me",
-   "niche": "real-estate",
-   "requests7d": 15,
-   "requestsPrev7d": 15,
-   "requestsPrev7dNormalized": 18,
-   "changePct": -16.7,
-   "requests30d": 57,
+   "country": "at",
+   "niche": "goods",
+   "requests7d": 16,
+   "requestsPrev7d": 13,
+   "requestsPrev7dNormalized": 15,
+   "changePct": 6.7,
+   "requests30d": 51,
    "chats": 20,
    "topChats": [
     {
-     "username": "saleme_realty",
-     "title": "Черногория Недвижимость Аренда, Продажа",
-     "requests30d": 9
+     "username": "qgzojezjescwnjzk",
+     "title": "Вена Украинцы Відень Українці.",
+     "requests30d": 7
     },
     {
-     "username": "aarenda",
-     "title": "Черногория аренда, продажа, недвижимость.",
-     "requests30d": 9
-    },
-    {
-     "username": "vhercegnovi",
-     "title": "Херцег-Нови. Черногория l Главный чат",
-     "requests30d": 8
-    }
-   ]
-  },
-  {
-   "country": "nl",
-   "niche": "jobs",
-   "requests7d": 15,
-   "requestsPrev7d": 13,
-   "requestsPrev7dNormalized": 15,
-   "changePct": 0.0,
-   "requests30d": 55,
-   "chats": 18,
-   "topChats": [
-    {
-     "username": "choyxonacommm",
-     "title": "ЧАЙХАНА",
-     "requests30d": 15
-    },
-    {
-     "username": "niderlandy_pidtrymka",
-     "title": "Нідерланди 🇳🇱 | Оголошення, Спілкування, Допомога",
-     "requests30d": 13
-    },
-    {
-     "username": "robotanl",
-     "title": "РОБОТА 🍊НІДЕРЛАНДИ / РАБОТА В НИДЕРЛАНДАХ / WERK IN NEDERLAND",
+     "username": "spelten",
+     "title": "St.Pölten - NÖ Нижня Австрія, Санкт Пельтен, St.Polten",
      "requests30d": 6
+    },
+    {
+     "username": "austriachat",
+     "title": "Австрия на связи!",
+     "requests30d": 4
     }
    ]
   },
   {
    "country": "sg",
    "niche": "jobs",
-   "requests7d": 14,
-   "requestsPrev7d": 20,
-   "requestsPrev7dNormalized": 24,
-   "changePct": -41.7,
-   "requests30d": 70,
+   "requests7d": 15,
+   "requestsPrev7d": 19,
+   "requestsPrev7dNormalized": 21,
+   "changePct": -28.6,
+   "requests30d": 72,
    "chats": 11,
    "topChats": [
     {
      "username": "sgparcels",
      "title": "🚚🛵 SG Parcel Delivery Jobs 🛵🚚",
-     "requests30d": 49
+     "requests30d": 48
     },
     {
      "username": "sgparttimepro",
      "title": "PART TIME JOBS SINGAPORE",
-     "requests30d": 10
+     "requests30d": 13
     },
     {
      "username": "sgclubbing",
@@ -5100,13 +4992,94 @@
    ]
   },
   {
+   "country": "il",
+   "niche": "real-estate",
+   "requests7d": 15,
+   "requestsPrev7d": 22,
+   "requestsPrev7dNormalized": 25,
+   "changePct": -40.0,
+   "requests30d": 70,
+   "chats": 19,
+   "topChats": [
+    {
+     "username": "sublet_israel",
+     "title": "Саблет Израиль | Аренда квартир в Израиле",
+     "requests30d": 14
+    },
+    {
+     "username": "snyat_kvartiruy",
+     "title": "Аренда в Израиле, Саблет",
+     "requests30d": 14
+    },
+    {
+     "username": "eilat_house",
+     "title": "Эйлат - Жилье",
+     "requests30d": 10
+    }
+   ]
+  },
+  {
+   "country": "sk",
+   "niche": "real-estate",
+   "requests7d": 15,
+   "requestsPrev7d": 18,
+   "requestsPrev7dNormalized": 20,
+   "changePct": -25.0,
+   "requests30d": 64,
+   "chats": 20,
+   "topChats": [
+    {
+     "username": "arendabratislava",
+     "title": "Братислава Словакия Чат • Работа",
+     "requests30d": 12
+    },
+    {
+     "username": "kosice_hack",
+     "title": "Кошице | Словаччина | Українці в Кошицях",
+     "requests30d": 8
+    },
+    {
+     "username": "tuke_hack",
+     "title": "TUKE | Кошице/Прешов",
+     "requests30d": 8
+    }
+   ]
+  },
+  {
+   "country": "nl",
+   "niche": "jobs",
+   "requests7d": 15,
+   "requestsPrev7d": 15,
+   "requestsPrev7dNormalized": 17,
+   "changePct": -11.8,
+   "requests30d": 54,
+   "chats": 18,
+   "topChats": [
+    {
+     "username": "choyxonacommm",
+     "title": "ЧАЙХАНА",
+     "requests30d": 16
+    },
+    {
+     "username": "niderlandy_pidtrymka",
+     "title": "Нідерланди 🇳🇱 | Оголошення, Спілкування, Допомога",
+     "requests30d": 12
+    },
+    {
+     "username": "robotanl",
+     "title": "РОБОТА 🍊НІДЕРЛАНДИ / РАБОТА В НИДЕРЛАНДАХ / WERK IN NEDERLAND",
+     "requests30d": 6
+    }
+   ]
+  },
+  {
    "country": "mx",
    "niche": "services",
-   "requests7d": 14,
-   "requestsPrev7d": 10,
-   "requestsPrev7dNormalized": 12,
-   "changePct": 16.7,
-   "requests30d": 51,
+   "requests7d": 15,
+   "requestsPrev7d": 12,
+   "requestsPrev7dNormalized": 13,
+   "changePct": 15.4,
+   "requests30d": 50,
    "chats": 16,
    "topChats": [
     {
@@ -5127,14 +5100,122 @@
    ]
   },
   {
+   "country": "rs",
+   "niche": "jobs",
+   "requests7d": 13,
+   "requestsPrev7d": 17,
+   "requestsPrev7dNormalized": 19,
+   "changePct": -31.6,
+   "requests30d": 60,
+   "chats": 42,
+   "topChats": [
+    {
+     "username": "serbia_jobs",
+     "title": "Serbia IT Jobs [RU/UA/ENG]",
+     "requests30d": 5
+    },
+    {
+     "username": "rabotaserbian1",
+     "title": "rabotaserbian1",
+     "requests30d": 4
+    },
+    {
+     "username": "rabotavnovisade",
+     "title": "Работа в Нови Саде",
+     "requests30d": 3
+    }
+   ]
+  },
+  {
+   "country": "me",
+   "niche": "real-estate",
+   "requests7d": 13,
+   "requestsPrev7d": 16,
+   "requestsPrev7dNormalized": 18,
+   "changePct": -27.8,
+   "requests30d": 59,
+   "chats": 21,
+   "topChats": [
+    {
+     "username": "saleme_realty",
+     "title": "Черногория Недвижимость Аренда, Продажа",
+     "requests30d": 9
+    },
+    {
+     "username": "aarenda",
+     "title": "Черногория аренда, продажа, недвижимость.",
+     "requests30d": 9
+    },
+    {
+     "username": "vhercegnovi",
+     "title": "Херцег-Нови. Черногория l Главный чат",
+     "requests30d": 8
+    }
+   ]
+  },
+  {
+   "country": "no",
+   "niche": "services",
+   "requests7d": 13,
+   "requestsPrev7d": 22,
+   "requestsPrev7dNormalized": 25,
+   "changePct": -48.0,
+   "requests30d": 54,
+   "chats": 13,
+   "topChats": [
+    {
+     "username": "norway_top1",
+     "title": "Норвегія Norway Норвегия + Осло Берген",
+     "requests30d": 13
+    },
+    {
+     "username": "barakholka_norway",
+     "title": "Барахолка Норвегия",
+     "requests30d": 7
+    },
+    {
+     "username": "ua24no",
+     "title": "Українці в Норвегії",
+     "requests30d": 7
+    }
+   ]
+  },
+  {
+   "country": "be",
+   "niche": "real-estate",
+   "requests7d": 12,
+   "requestsPrev7d": 22,
+   "requestsPrev7dNormalized": 25,
+   "changePct": -52.0,
+   "requests30d": 94,
+   "chats": 16,
+   "topChats": [
+    {
+     "username": "belgiumforall",
+     "title": "belgiumforall",
+     "requests30d": 18
+    },
+    {
+     "username": "refugeesinbelgium",
+     "title": "Допомога українцям в Бельгії 🇺🇦 🇧🇪",
+     "requests30d": 14
+    },
+    {
+     "username": "ukraincy_v_belgiyy",
+     "title": "Українці в Бельгії",
+     "requests30d": 10
+    }
+   ]
+  },
+  {
    "country": "de",
    "niche": "freight",
-   "requests7d": 13,
+   "requests7d": 11,
    "requestsPrev7d": 14,
-   "requestsPrev7dNormalized": 17,
-   "changePct": -23.5,
-   "requests30d": 57,
-   "chats": 50,
+   "requestsPrev7dNormalized": 16,
+   "changePct": -31.2,
+   "requests30d": 54,
+   "chats": 48,
    "topChats": [
     {
      "username": "hannoverukrain",
@@ -5154,67 +5235,40 @@
    ]
   },
   {
-   "country": "ee",
-   "niche": "goods",
-   "requests7d": 13,
-   "requestsPrev7d": 10,
-   "requestsPrev7dNormalized": 12,
-   "changePct": 8.3,
-   "requests30d": 50,
-   "chats": 8,
+   "country": "sa",
+   "niche": "freight",
+   "requests7d": 9,
+   "requestsPrev7d": 25,
+   "requestsPrev7dNormalized": 28,
+   "changePct": -67.9,
+   "requests30d": 62,
+   "chats": 14,
    "topChats": [
     {
-     "username": "baraholkaestonia",
-     "title": "Куплю/продам. Estonia, Tallinn. Market",
-     "requests30d": 23
+     "username": "saudiyaxizmatlar",
+     "title": "SAUDIYADAGI XIZMATLAR",
+     "requests30d": 31
     },
     {
-     "username": "tallinnopencity1",
-     "title": "TALLINN | Estonia",
-     "requests30d": 15
+     "username": "saudiaru",
+     "title": "Русскоязычные в Саудии",
+     "requests30d": 7
     },
     {
-     "username": "perekupchat777",
-     "title": "Perekup Auto Chat",
-     "requests30d": 5
-    }
-   ]
-  },
-  {
-   "country": "be",
-   "niche": "real-estate",
-   "requests7d": 12,
-   "requestsPrev7d": 24,
-   "requestsPrev7dNormalized": 29,
-   "changePct": -58.6,
-   "requests30d": 103,
-   "chats": 17,
-   "topChats": [
-    {
-     "username": "belgiumforall",
-     "title": "belgiumforall",
-     "requests30d": 20
-    },
-    {
-     "username": "refugeesinbelgium",
-     "title": "Допомога українцям в Бельгії 🇺🇦 🇧🇪",
-     "requests30d": 16
-    },
-    {
-     "username": "ukraincy_v_belgiyy",
-     "title": "Українці в Бельгії",
-     "requests30d": 11
+     "username": "courier_vsa",
+     "title": "Чат КУРЬЕРЫ vKSA",
+     "requests30d": 7
     }
    ]
   },
   {
    "country": "at",
    "niche": "jobs",
-   "requests7d": 11,
-   "requestsPrev7d": 16,
-   "requestsPrev7dNormalized": 19,
-   "changePct": -42.1,
-   "requests30d": 50,
+   "requests7d": 7,
+   "requestsPrev7d": 20,
+   "requestsPrev7dNormalized": 22,
+   "changePct": -68.2,
+   "requests30d": 51,
    "chats": 25,
    "topChats": [
     {
@@ -5228,73 +5282,19 @@
      "requests30d": 4
     },
     {
-     "username": "pracawien",
-     "title": "🇦🇹Робота Австрія | Відень",
+     "username": "ukraincy_v_avstriyy",
+     "title": "Українці в Австрії 🇦🇹| Відень",
      "requests30d": 3
-    }
-   ]
-  },
-  {
-   "country": "sa",
-   "niche": "freight",
-   "requests7d": 9,
-   "requestsPrev7d": 24,
-   "requestsPrev7dNormalized": 29,
-   "changePct": -69.0,
-   "requests30d": 62,
-   "chats": 14,
-   "topChats": [
-    {
-     "username": "saudiyaxizmatlar",
-     "title": "SAUDIYADAGI XIZMATLAR",
-     "requests30d": 32
-    },
-    {
-     "username": "courier_vsa",
-     "title": "Чат КУРЬЕРЫ vKSA",
-     "requests30d": 7
-    },
-    {
-     "username": "saudiaru",
-     "title": "saudiaru",
-     "requests30d": 6
-    }
-   ]
-  },
-  {
-   "country": "my",
-   "niche": "goods",
-   "requests7d": 9,
-   "requestsPrev7d": 12,
-   "requestsPrev7dNormalized": 14,
-   "changePct": -35.7,
-   "requests30d": 51,
-   "chats": 18,
-   "topChats": [
-    {
-     "username": "malayziyadagiuzbeklar_rasmiy",
-     "title": "MALAYZIYADAGI UZBEKLAR 🇲🇾🇺🇿 | МАЛАЙЗИЯДАГИ УЗБЕКЛАР | MALAYSIA | УЗБЕКИ В МАЛАЙЗИИ",
-     "requests30d": 11
-    },
-    {
-     "username": "chatlangkawi",
-     "title": "Лангкави чат 🐒🌴🦜",
-     "requests30d": 10
-    },
-    {
-     "username": "kazakhs_in_malaysia",
-     "title": "kazakhs_in_malaysia",
-     "requests30d": 6
     }
    ]
   },
   {
    "country": "kg",
    "niche": "freight",
-   "requests7d": 8,
-   "requestsPrev7d": 16,
-   "requestsPrev7dNormalized": 19,
-   "changePct": -57.9,
+   "requests7d": 6,
+   "requestsPrev7d": 14,
+   "requestsPrev7dNormalized": 16,
+   "changePct": -62.5,
    "requests30d": 65,
    "chats": 51,
    "topChats": [
